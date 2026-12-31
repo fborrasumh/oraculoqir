@@ -1,0 +1,10 @@
+@microbiologia-01|Elemento|Composición|Lo altera|Efecto
+a1=Pared bacteriana; a2=Plásmido; a3=Muestra de agua
+b1=Peptidoglucano; b2=DNA circular; b3=Microorganismos
+c1=Lisozima; c2=Penicilina; c3=Conjugación; c4=Frío
+d1=Rompe enlaces β(1→4); d2=Impide los puentes; d3=Transmite resistencia; d4=Menos actividad
+a1>b1 contiene 4; a2>b2 es 2; a3>b3 lleva 3; b1>c1 es atacado por la 5; b1>c2 no se completa con 5; b2>c3 pasa por 7; b3>c4 se frenan con 3
+c1>d1 porque 5; c2>d2 porque 5; c3>d3 así 7; c4>d4 produce 3
+T Pared según la tinción de Gram|Peptidoglucano|Otro componente
+r Gram positiva|Capa gruesa|Ácidos teicoicos|6
+r Gram negativa|Capa fina|Lipopolisacárido|6

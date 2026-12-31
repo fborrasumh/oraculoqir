@@ -1,0 +1,584 @@
+{
+ "asig": "estadistica",
+ "temas": [
+  {
+   "id": "estadistica-01",
+   "nombre": "Pruebas diagnósticas: sensibilidad, especificidad y valores predictivos",
+   "resumen": "Fórmulas a partir de verdaderos y falsos positivos y negativos.",
+   "hechos": [
+    {
+     "texto": "Sensibilidad = VP/(VP + FN). Hacen falta los verdaderos positivos y los falsos negativos.",
+     "preguntas": [
+      "2026-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Especificidad = VN/(VN + FP).",
+     "preguntas": [
+      "2025-162",
+      "2016-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Valor predictivo positivo = VP/(VP + FP).",
+     "preguntas": [
+      "2021-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los valores predictivos dependen de la prevalencia.",
+     "preguntas": [
+      "2022-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una curva ROC sobre la diagonal indica una discriminación igual al azar.",
+     "preguntas": [
+      "2025-165"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Interpretación",
+     "puntos": [
+      "La sensibilidad y la especificidad son propias de la prueba y no dependen de la prevalencia.",
+      "Si sube la prevalencia, sube el valor predictivo positivo y baja el negativo.",
+      "Una prueba muy sensible sirve para descartar; una muy específica, para confirmar."
+     ]
+    },
+    {
+     "titulo": "Curva ROC",
+     "puntos": [
+      "Representa la sensibilidad frente a 1 − especificidad. Área 0,5: azar. Área 1: prueba perfecta.",
+      "Al bajar el punto de corte sube la sensibilidad y baja la especificidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué valores dependen de la prevalencia?",
+     "r": "Los valores predictivos."
+    },
+    {
+     "p": "¿Cuál es la fórmula de la especificidad?",
+     "r": "VN/(VN + FP)."
+    },
+    {
+     "p": "¿Qué área ROC tiene una prueba al azar?",
+     "r": "0,5."
+    },
+    {
+     "p": "¿Para qué sirve una prueba muy sensible?",
+     "r": "Para descartar la enfermedad."
+    },
+    {
+     "p": "¿Qué se representa en el eje x de la curva ROC?",
+     "r": "1 − especificidad."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-02",
+   "nombre": "Errores, dispersión y calidad del método",
+   "resumen": "Error sistemático y aleatorio, precisión, exactitud y validación. La definición de desviación estándar se ha repetido tres años.",
+   "hechos": [
+    {
+     "texto": "La desviación estándar es la raíz cuadrada de la varianza.",
+     "preguntas": [
+      "2016-159",
+      "2019-087",
+      "2017-162",
+      "2016-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La varianza es una medida de dispersión. La suma de las desviaciones respecto a la media es siempre 0.",
+     "preguntas": [
+      "2026-195",
+      "2016-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los errores aleatorios pueden ser positivos o negativos con igual probabilidad.",
+     "preguntas": [
+      "2015-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los errores sistemáticos van siempre en el mismo sentido y causan un sesgo.",
+     "preguntas": [
+      "2023-209",
+      "2026-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un error proporcional crece con la concentración.",
+     "preguntas": [
+      "2016-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La precisión se mide con la dispersión de medidas repetidas.",
+     "preguntas": [
+      "2017-047",
+      "2020-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Repetibilidad: mismo laboratorio, equipo, operador y sesión.",
+     "preguntas": [
+      "2018-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reproducibilidad: distintos laboratorios y profesionales.",
+     "preguntas": [
+      "2025-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exactitud se calcula frente al valor considerado verdadero y se verifica con un material de referencia.",
+     "preguntas": [
+      "2026-120",
+      "2026-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La trazabilidad se demuestra con un método de referencia o con materiales certificados.",
+     "preguntas": [
+      "2014-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La validación abarca todo el proceso, el intervalo de concentraciones y cada matriz.",
+     "preguntas": [
+      "2015-059",
+      "2014-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gráfico de Levey-Jennings es el mejor para detectar errores en el control de calidad.",
+     "preguntas": [
+      "2019-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gráfico de Bland-Altman compara dos métodos y muestra diferencias sistemáticas proporcionales.",
+     "preguntas": [
+      "2025-163"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Control interno",
+     "puntos": [
+      "Levey-Jennings representa cada control frente al tiempo con límites de ±2 y ±3 desviaciones.",
+      "Las reglas de Westgard, como 1-3s o 2-2s, deciden si se rechaza una serie."
+     ]
+    },
+    {
+     "titulo": "Relaciones",
+     "puntos": [
+      "Coeficiente de variación = (s/media)·100.",
+      "Un método puede ser preciso e inexacto a la vez si tiene un sesgo constante."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la desviación estándar?",
+     "r": "La raíz cuadrada de la varianza."
+    },
+    {
+     "p": "¿Qué error produce un sesgo?",
+     "r": "El sistemático."
+    },
+    {
+     "p": "¿Qué cambia en la reproducibilidad?",
+     "r": "El laboratorio, el operador y el equipo."
+    },
+    {
+     "p": "¿Qué gráfico compara dos métodos?",
+     "r": "El de Bland-Altman."
+    },
+    {
+     "p": "¿Qué gráfico se usa en el control de calidad diario?",
+     "r": "El de Levey-Jennings."
+    },
+    {
+     "p": "¿Con qué se verifica la exactitud?",
+     "r": "Con un material de referencia certificado."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-03",
+   "nombre": "Contraste de hipótesis y elección de la prueba",
+   "resumen": "Errores de tipo I y II y qué test usar según los datos. Es el bloque con más peso reciente.",
+   "hechos": [
+    {
+     "texto": "Error de tipo I: rechazar la hipótesis nula cuando es verdadera. El nivel α se fija antes del estudio.",
+     "preguntas": [
+      "2026-197",
+      "2025-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hipótesis nula atribuye la diferencia observada al error aleatorio.",
+     "preguntas": [
+      "2018-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un intervalo de confianza es el rango en que se espera el valor verdadero con cierta probabilidad.",
+     "preguntas": [
+      "2026-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos medias, normalidad y varianzas iguales: t de Student.",
+     "preguntas": [
+      "2026-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una media frente a un valor certificado: t de Student.",
+     "preguntas": [
+      "2021-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La misma muestra antes y después de un fármaco: t para datos emparejados.",
+     "preguntas": [
+      "2022-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos medias emparejadas sin normalidad: Wilcoxon.",
+     "preguntas": [
+      "2026-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tres grupos independientes sin normalidad: Kruskal-Wallis.",
+     "preguntas": [
+      "2025-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Igualdad de dos varianzas: F de Snedecor.",
+     "preguntas": [
+      "2026-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba de Levene no contrasta la normalidad, sino la igualdad de varianzas.",
+     "preguntas": [
+      "2025-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un posible dato anómalo se evalúa con la Q de Dixon.",
+     "preguntas": [
+      "2023-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los métodos no paramétricos no suponen una distribución concreta de los datos.",
+     "preguntas": [
+      "2016-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla de 2025 elige ji-cuadrado para comparar un porcentaje antes y después.",
+     "preguntas": [
+      "2025-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una gaussiana, la probabilidad de superar la media en más de una desviación es 0,1587.",
+     "preguntas": [
+      "2025-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de curtosis describe la forma de una distribución.",
+     "preguntas": [
+      "2026-198"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Elección rápida",
+     "puntos": [
+      "Más de dos grupos con normalidad: ANOVA. Dos grupos independientes sin normalidad: Mann-Whitney.",
+      "Normalidad: Shapiro-Wilk o Kolmogorov-Smirnov. Proporciones independientes: ji-cuadrado. Proporciones emparejadas: McNemar."
+     ]
+    },
+    {
+     "titulo": "Conceptos",
+     "puntos": [
+      "Error de tipo II (β): no rechazar una hipótesis nula falsa. Potencia = 1 − β.",
+      "En una normal, ±1 s abarca el 68,3 %, ±1,96 s el 95 % y ±3 s el 99,7 %."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es el error de tipo I?",
+     "r": "Rechazar una hipótesis nula verdadera."
+    },
+    {
+     "p": "¿Qué test compara tres grupos sin normalidad?",
+     "r": "Kruskal-Wallis."
+    },
+    {
+     "p": "¿Qué test compara dos medias emparejadas sin normalidad?",
+     "r": "Wilcoxon."
+    },
+    {
+     "p": "¿Qué contrasta la prueba de Levene?",
+     "r": "La igualdad de varianzas."
+    },
+    {
+     "p": "¿Qué test se usa para una muestra antes y después, con normalidad?",
+     "r": "t de datos emparejados."
+    },
+    {
+     "p": "¿Cuándo se fija α?",
+     "r": "Antes de hacer la prueba."
+    }
+   ]
+  },
+  {
+   "id": "estadistica-04",
+   "nombre": "Regresión, quimiometría y diseño de experimentos",
+   "resumen": "Correlación, residuos y técnicas multivariantes.",
+   "hechos": [
+    {
+     "texto": "El coeficiente de Pearson va de −1 a 1. Si vale 0, no hay correlación lineal.",
+     "preguntas": [
+      "2014-022",
+      "2026-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Residual es la diferencia entre el valor medido y el predicho por la recta.",
+     "preguntas": [
+      "2018-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Homocedasticidad: la varianza no cambia con la concentración. Heterocedasticidad: sí cambia.",
+     "preguntas": [
+      "2021-119",
+      "2025-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis de componentes principales reduce el número de datos.",
+     "preguntas": [
+      "2016-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En ese análisis, las cargas informan de las variables y las puntuaciones, de las muestras.",
+     "preguntas": [
+      "2019-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis de conglomerados es no supervisado. El jerárquico se representa con dendrogramas.",
+     "preguntas": [
+      "2017-074",
+      "2020-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un factorial completo de cinco factores a dos niveles necesita 32 experimentos.",
+     "preguntas": [
+      "2017-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un factorial de media fracción reduce el número de experimentos.",
+     "preguntas": [
+      "2019-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diseño experimental busca identificar los factores que influyen.",
+     "preguntas": [
+      "2014-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla de 2017 clasifica el análisis discriminante lineal como «regresión simple».",
+     "preguntas": [
+      "2017-070"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Quimiometría",
+     "puntos": [
+      "El análisis discriminante lineal es, en realidad, una técnica supervisada de clasificación.",
+      "PLS es una calibración multivariante, útil en infrarrojo cercano."
+     ]
+    },
+    {
+     "titulo": "Diseños",
+     "puntos": [
+      "Número de experimentos: niveles elevado a factores (2ᵏ). Media fracción: 2ᵏ⁻¹, es decir, 8 con cuatro factores.",
+      "Para optimizar con curvatura se usan diseños central compuesto o Box-Behnken."
+     ]
+    },
+    {
+     "titulo": "Correlación",
+     "puntos": [
+      "r² es la fracción de la variabilidad que explica la recta. Correlación no implica causalidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántos experimentos pide un factorial 2⁵?",
+     "r": "32."
+    },
+    {
+     "p": "¿Qué hace el análisis de componentes principales?",
+     "r": "Reduce la dimensión de los datos."
+    },
+    {
+     "p": "¿Qué gráfico usa el análisis jerárquico?",
+     "r": "El dendrograma."
+    },
+    {
+     "p": "¿Qué significa r",
+     "r": "0? = Que no hay relación lineal."
+    },
+    {
+     "p": "¿Qué es la heterocedasticidad?",
+     "r": "Una varianza que cambia con la concentración."
+    },
+    {
+     "p": "¿Es supervisado el análisis de conglomerados?",
+     "r": "No."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2026-194": "estadistica-01",
+  "2025-162": "estadistica-01",
+  "2016-158": "estadistica-01",
+  "2021-176": "estadistica-01",
+  "2022-109": "estadistica-01",
+  "2025-165": "estadistica-01",
+  "2016-159": "estadistica-02",
+  "2019-087": "estadistica-02",
+  "2017-162": "estadistica-02",
+  "2016-054": "estadistica-02",
+  "2026-195": "estadistica-02",
+  "2016-042": "estadistica-02",
+  "2015-035": "estadistica-02",
+  "2023-209": "estadistica-02",
+  "2026-098": "estadistica-02",
+  "2016-154": "estadistica-02",
+  "2017-047": "estadistica-02",
+  "2020-019": "estadistica-02",
+  "2018-040": "estadistica-02",
+  "2025-134": "estadistica-02",
+  "2026-120": "estadistica-02",
+  "2026-099": "estadistica-02",
+  "2014-035": "estadistica-02",
+  "2015-059": "estadistica-02",
+  "2014-033": "estadistica-02",
+  "2019-053": "estadistica-02",
+  "2025-163": "estadistica-02",
+  "2026-197": "estadistica-03",
+  "2025-164": "estadistica-03",
+  "2018-008": "estadistica-03",
+  "2026-100": "estadistica-03",
+  "2026-193": "estadistica-03",
+  "2021-181": "estadistica-03",
+  "2022-087": "estadistica-03",
+  "2026-200": "estadistica-03",
+  "2025-161": "estadistica-03",
+  "2026-199": "estadistica-03",
+  "2025-166": "estadistica-03",
+  "2023-031": "estadistica-03",
+  "2016-177": "estadistica-03",
+  "2025-158": "estadistica-03",
+  "2025-160": "estadistica-03",
+  "2026-198": "estadistica-03",
+  "2014-022": "estadistica-04",
+  "2026-196": "estadistica-04",
+  "2018-004": "estadistica-04",
+  "2021-119": "estadistica-04",
+  "2025-159": "estadistica-04",
+  "2016-032": "estadistica-04",
+  "2019-207": "estadistica-04",
+  "2017-074": "estadistica-04",
+  "2020-029": "estadistica-04",
+  "2017-053": "estadistica-04",
+  "2019-158": "estadistica-04",
+  "2014-030": "estadistica-04",
+  "2017-070": "estadistica-04"
+ }
+}

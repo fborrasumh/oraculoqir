@@ -1,0 +1,108 @@
+{
+ "asig": "farmacologia",
+ "temas": [
+  {
+   "id": "farmacologia-01",
+   "nombre": "Xenobióticos, tóxicos y fármacos",
+   "resumen": "Metabolismo hepático y tóxicos clásicos. Son seis preguntas sueltas en trece exámenes.",
+   "hechos": [
+    {
+     "texto": "El citocromo P-450 del hígado interviene en hidroxilaciones.",
+     "preguntas": [
+      "2014-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los xenobióticos unidos a glutatión acaban como ácidos mercaptúricos.",
+     "preguntas": [
+      "2015-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aspirina inhibe la síntesis de prostaglandinas.",
+     "preguntas": [
+      "2017-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CO es tóxico porque se une al hemo con más afinidad que el O₂.",
+     "preguntas": [
+      "2015-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metilmercurio es la forma ambiental de mercurio más tóxica.",
+     "preguntas": [
+      "2020-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El código UFI identifica un producto en una llamada al centro toxicológico.",
+     "preguntas": [
+      "2023-206"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Metabolismo de fármacos",
+     "puntos": [
+      "Fase I: oxidación, reducción e hidrólisis, sobre todo con citocromo P-450. Fase II: conjugación.",
+      "Conjugaciones: glucurónido, sulfato, glutatión, acetilo, metilo y glicina.",
+      "El citocromo P-450 usa O₂ y NADPH: R−H + O₂ + NADPH + H⁺ → R−OH + H₂O + NADP⁺."
+     ]
+    },
+    {
+     "titulo": "Fármacos y tóxicos",
+     "puntos": [
+      "La aspirina acetila de forma irreversible una serina de la ciclooxigenasa.",
+      "La intoxicación por CO se trata con oxígeno; el CO une la hemoglobina unas 200 veces mejor que el O₂.",
+      "El metilmercurio se acumula en la cadena trófica y afecta al sistema nervioso."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué reacción típica cataliza el citocromo P-450?",
+     "r": "La hidroxilación."
+    },
+    {
+     "p": "¿Qué producto final deja la conjugación con glutatión?",
+     "r": "Un ácido mercaptúrico."
+    },
+    {
+     "p": "¿Qué enzima inhibe la aspirina?",
+     "r": "La ciclooxigenasa."
+    },
+    {
+     "p": "¿Por qué es tóxico el CO?",
+     "r": "Porque desplaza al O₂ del hemo."
+    },
+    {
+     "p": "¿Qué forma de mercurio es más tóxica en el ambiente?",
+     "r": "El metilmercurio."
+    },
+    {
+     "p": "¿Para qué sirve el código UFI?",
+     "r": "Para identificar el producto en una urgencia toxicológica."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2014-162": "farmacologia-01",
+  "2015-233": "farmacologia-01",
+  "2017-188": "farmacologia-01",
+  "2015-131": "farmacologia-01",
+  "2020-114": "farmacologia-01",
+  "2023-206": "farmacologia-01"
+ }
+}

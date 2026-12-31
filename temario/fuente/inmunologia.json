@@ -1,0 +1,134 @@
+{
+ "asig": "inmunologia",
+ "temas": [
+  {
+   "id": "inmunologia-01",
+   "nombre": "Antígenos, anticuerpos y su reacción",
+   "resumen": "Definiciones básicas y efecto de la temperatura en la unión. Es toda la Inmunología que ha preguntado el QIR.",
+   "hechos": [
+    {
+     "texto": "Al subir la temperatura, la reacción antígeno-anticuerpo es más rápida, pero la afinidad baja.",
+     "preguntas": [
+      "2014-166",
+      "2023-199",
+      "2022-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El epítopo es la parte del antígeno que reconoce el anticuerpo.",
+     "preguntas": [
+      "2015-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un hapteno es una molécula pequeña que solo es inmunogénica unida a una proteína portadora.",
+     "preguntas": [
+      "2014-178",
+      "2017-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inmunoglobulina M es la de mayor peso molecular.",
+     "preguntas": [
+      "2017-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cadenas ligeras y pesadas se unen por enlaces disulfuro.",
+     "preguntas": [
+      "2022-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diversidad de las inmunoglobulinas se debe a la recombinación de exones.",
+     "preguntas": [
+      "2014-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las inmunoglobulinas son proteínas solubles, base de la respuesta inmune humoral.",
+     "preguntas": [
+      "2020-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los neutrófilos generan radicales libres en la fagocitosis y la inflamación.",
+     "preguntas": [
+      "2016-230"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estructura del anticuerpo",
+     "puntos": [
+      "Dos cadenas pesadas y dos ligeras. Los fragmentos Fab unen el antígeno; el Fc une células y complemento.",
+      "El paratopo es la zona del anticuerpo que reconoce el epítopo."
+     ]
+    },
+    {
+     "titulo": "Clases",
+     "puntos": [
+      "IgG: la más abundante y cruza la placenta. IgM: pentámero, la primera en aparecer. IgA: secreciones. IgE: alergia.",
+      "La diversidad procede de segmentos V, D y J, y de la hipermutación somática."
+     ]
+    },
+    {
+     "titulo": "Fagocitosis",
+     "puntos": [
+      "La NADPH oxidasa produce superóxido, que da H₂O₂ y, con mieloperoxidasa, hipoclorito."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué le hace el calor a la afinidad antígeno-anticuerpo?",
+     "r": "La reduce."
+    },
+    {
+     "p": "¿Qué inmunoglobulina es la más pesada?",
+     "r": "La IgM."
+    },
+    {
+     "p": "¿Qué es un hapteno?",
+     "r": "Una molécula pequeña que necesita un portador para ser inmunogénica."
+    },
+    {
+     "p": "¿Qué enlaces unen las cadenas de un anticuerpo?",
+     "r": "Los disulfuro."
+    },
+    {
+     "p": "¿Qué inmunoglobulina cruza la placenta?",
+     "r": "La IgG."
+    },
+    {
+     "p": "¿Qué enzima del neutrófilo genera superóxido?",
+     "r": "La NADPH oxidasa."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2014-166": "inmunologia-01",
+  "2023-199": "inmunologia-01",
+  "2022-142": "inmunologia-01",
+  "2015-156": "inmunologia-01",
+  "2014-178": "inmunologia-01",
+  "2017-173": "inmunologia-01",
+  "2017-190": "inmunologia-01",
+  "2022-144": "inmunologia-01",
+  "2014-129": "inmunologia-01",
+  "2020-071": "inmunologia-01",
+  "2016-230": "inmunologia-01"
+ }
+}

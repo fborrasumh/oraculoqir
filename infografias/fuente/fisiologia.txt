@@ -1,0 +1,35 @@
+@fisiologia-01|Factor|Forma de la hemoglobina|Curva|Resultado
+a1=2,3-BPG; a2=Más H⁺ y CO₂; a3=Más temperatura; a4=CO; a5=Hemoglobina fetal
+b1=Estabiliza la forma T; b2=Une peor el 2,3-BPG
+c1=A la derecha; c2=A la izquierda
+d1=P₅₀ mayor, cede O₂; d2=Más afinidad
+a1>b1 se une y 1; a2>c1 llevan la curva 2,5; a3>c1 lleva la curva 3; a4>c2 lleva la curva 5; a5>b2 porque 8
+b1>c1 desplaza 1; b2>c2 desplaza 5,8
+c1>d1 da una 4,6; c2>d2 indica 5
+T Hemoglobina y mioglobina|Subunidades|Curva
+r Hemoglobina|Cuatro, α₂β₂|Sigmoidea|7
+r Mioglobina|Una|Hiperbólica|7
+@fisiologia-02|Sistema|Energía|Sustancia|Se altera con
+a1=Na⁺-K⁺ ATPasa; a2=SGLT1; a3=GLUT4; a4=Canal de Na⁺; a5=Acuaporina
+b1=ATP; b2=Gradiente de Na⁺; b3=A favor de gradiente
+c1=3 Na⁺ y 2 K⁺; c2=Glucosa; c3=Na⁺; c4=Agua
+d1=Ouabaína y digoxina; d2=Insulina; d3=Tetrodotoxina
+a1>b1 gasta 1; a2>b2 usa el 2,12; a3>b3 funciona 3; a4>b3 funciona 5; a5>b3 funciona 6
+b1>c1 mueve 1; b2>c2 introduce 9; b3>c3 deja pasar 5; b3>c4 deja pasar 6
+c1>d1 se inhibe con 13; a3>d2 depende de 12; c3>d3 se bloquea con 7
+T Tipos de transporte|Energía|Ejemplo
+r Facilitado|Ninguna, a favor de gradiente|GLUT4|3,12
+r Activo primario|ATP|Na⁺-K⁺ ATPasa|1,10
+r Activo secundario|Gradiente iónico|SGLT1|2,12
+@fisiologia-03|Origen|Señal|Diana|Efecto
+a1=Células β; a2=Células δ; a3=Adipocito; a4=Endotelio, desde arginina; a5=Glándulas de esteroides
+b1=Insulina; b2=Somatostatina; b3=Leptina; b4=Óxido nítrico; b5=Hormonas esteroideas
+c1=Glucagón; c2=Hipotálamo; c3=Guanilato ciclasa; c4=Receptor intracelular
+d1=Inhibición; d2=Menos apetito; d3=Relajación vascular; d4=Expresión génica
+a1>b1 secretan 10; a2>b2 secretan 10; a3>b3 produce 5; a4>b4 forma 12; a5>b5 secretan 8
+b2>c1 actúa sobre 3; b3>c2 actúa en el 13; b4>c3 activa la 12; b5>c4 se unen a un 8
+c1>d1 sufre 3,9; c2>d2 da 13; c3>d3 da 6; c4>d4 regula la 1
+T Células del islote pancreático|Hormona
+r α|Glucagón|10
+r β|Insulina|10
+r δ|Somatostatina|10

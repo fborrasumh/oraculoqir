@@ -1,0 +1,151 @@
+@biologia_molecular-01|Rasgo|Dato|Efecto|Medida o uso
+a1=Pares G-C; a2=Pares A-T; a3=Forma B; a4=Forma Z; a5=Desoxirribosa sin −OH en 2'
+b1=3 puentes de hidrógeno; b2=2 puentes de hidrógeno; b3=34 Å por vuelta; b4=Gira a la izquierda
+c1=Tm más alta; c2=Tm más baja; c3=Resiste la base
+d1=Absorbancia a 260 nm; d2=Bases perpendiculares al eje
+a1>b1 se unen con 2; a2>b2 se unen con 16; a3>b3 avanza 4; a4>b4 en ella 5; a5>c3 por eso 9
+b1>c1 dan una 7; b2>c2 dan una 7
+c1>d1 se sigue con la 8,17; a3>d2 tiene las 3
+T Formas del DNA|Giro|Cuándo
+r A|Derecha|Deshidratado e híbridos con RNA|14
+r B|Derecha|La habitual|14
+r Z|Izquierda|Rica en GC alternos|5,14
+@biologia_molecular-02|Nivel|Modificación|Estado|Efecto
+a1=Nucleosoma; a2=Histonas; a3=DNA; a4=Centrómero
+b1=Octámero de histonas; b2=Acetilación de lisinas; b3=Metilación de bases; b4=DNA satélite
+c1=Eucromatina; c2=Cromatina cerrada; c3=Cinetocoro
+d1=Transcripción activa; d2=Transcripción silenciada; d3=Unión al huso
+a1>b1 contiene un 14; a2>b2 sufren 3; a3>b3 sufre 5; a4>b4 contiene 7; a4>c3 forma el 8
+b2>c1 favorece la 3; b3>c2 favorece la 5
+c1>d1 permite la 4; c2>d2 deja la 5; c3>d3 realiza la 8
+T Marcas epigenéticas|Efecto habitual
+r Acetilación de histonas|Activa|3
+r Metilación del DNA|Silencia|5
+@biologia_molecular-03|Enzima|Función|Hebra o lugar|Resultado
+a1=Helicasa; a2=Primasa; a3=DNA polimerasa III; a4=DNA polimerasa I; a5=Ligasa
+b1=Separa las hebras; b2=Hace cebadores de RNA; b3=Alarga en 5'→3'; b4=Quita el cebador; b5=Une fragmentos
+c1=Hebra adelantada; c2=Hebra retardada
+d1=Síntesis continua; d2=Fragmentos de Okazaki; d3=Hebra completa
+a1>b1 es la que 2; a2>b2 es la que 3; a3>b3 es la que 7,13; a4>b4 es la que 6; a5>b5 es la que 5
+b3>c1 avanza por la 7; b3>c2 avanza por la 7; b2>c2 una y otra vez en la 4
+c1>d1 se hace por 4; c2>d2 se hace en 4; b5>d3 deja la 5
+T Polimerasas eucariotas|Función
+r α|Cebado|10
+r β|Reparación|10
+r γ|DNA mitocondrial|10
+r δ y ε|Hebras retardada y adelantada|15
+@biologia_molecular-04|Enzima|Acción|Necesita|Inhibidor o consecuencia
+a1=Topoisomerasa I; a2=Topoisomerasa II; a3=DNA girasa; a4=Telomerasa
+b1=Corta una hebra; b2=Corta dos hebras; b3=Superenrollamiento negativo; b4=Alarga los telómeros
+c1=ATP; c2=Molde de RNA propio
+d1=Irinotecán; d2=Etopósido; d3=Quinolonas; d4=Reactivada en cáncer
+a1>b1 es la que 8; a2>b2 es la que 8; a3>b3 introduce 9; a4>b4 es la que 6
+b2>c1 gasta 8; b3>c1 gasta 9; b4>c2 usa un 11
+a1>d1 la inhibe el 10; a2>d2 la inhibe el 10; a3>d3 la inhiben las 10; a4>d4 está 7
+T Topoisomerasas|Hebras que corta|ATP
+r Tipo I|Una|No|8
+r Tipo II|Dos|Sí|8
+@biologia_molecular-05|Agente|Lesión|Sistema|Enzima o fallo
+a1=Luz ultravioleta; a2=Ácido nitroso; a3=Error de copia; a4=Expansión de tripletes
+b1=Dímeros de pirimidina; b2=Bases desaminadas; b3=Mal apareamiento
+c1=Escisión de nucleótido; c2=Escisión de base; c3=Reparación de mal apareamiento; c4=Fotorreactivación
+d1=Excinucleasa; d2=DNA glucosilasa; d3=Fotoliasa; d4=Enfermedad de Huntington; d5=Xeroderma pigmentoso
+a1>b1 forma 3; a2>b2 produce 6; a3>b3 deja un 12; a4>d4 causa la 2
+b1>c1 se corrigen por 12; b1>c4 en muchos organismos, por 5; b2>c2 se corrigen por 7; b3>c3 se corrige por 12
+c1>d1 usa una 4; c2>d2 usa una 7; c4>d3 usa la 5; c1>d5 si falla, da 14
+T Mutaciones puntuales|Efecto en la proteína
+r Silenciosa|Ninguno|10
+r De sentido erróneo|Otro aminoácido|10
+r Sin sentido|Proteína truncada: codón de parada|1,10
+@biologia_molecular-06|Polimerasa|Reconoce|Producto|Inhibidor
+a1=RNA polimerasa I; a2=RNA polimerasa II; a3=RNA polimerasa III; a4=RNA polimerasa bacteriana
+b1=Caja TATA; b2=Factor sigma y cajas −10 y −35
+c1=rRNA 18S, 5,8S y 28S; c2=mRNA; c3=tRNA y rRNA 5S; c4=Todos los RNA de la bacteria
+d1=α-Amanitina; d2=Rifampicina
+a1>c1 sintetiza 3; a2>b1 se sitúa junto a la 5; a2>c2 sintetiza 2; a3>c3 sintetiza 13; a4>b2 usa 6,15; a4>c4 sintetiza 15
+a2>d1 la inhibe la 14; a4>d2 la inhibe la 10
+b1>c2 marca el inicio del 5
+T RNA polimerasas eucariotas|Transcribe
+r I|rRNA 18S, 5,8S y 28S|3
+r II|mRNA|2
+r III|tRNA y rRNA 5S|13
+@biologia_molecular-07|Precursor|Proceso|Agente|Resultado
+a1=Pre-mRNA; a2=Intrones I y II; a3=Pre-tRNA
+b1=Caperuza y poli(A); b2=Corte y empalme; b3=Edición; b4=Adición de CCA
+c1=Espliceosoma; c2=RNA catalítico
+d1=Más estabilidad; d2=mRNA sin intrones; d3=Varios productos de un gen; d4=Apolipoproteína B-48
+a1>b1 recibe 9; a1>b2 sufre 1; a1>b3 a veces sufre 7; a3>b4 sufre 13; a2>c2 se cortan con su 3
+b2>c1 lo hace el 10; b1>d1 dan 5
+c1>d2 deja el 1; b2>d3 si es diferencial, da 8; b3>d4 da la 12
+T Maduración|mRNA|tRNA
+r Extremo 5'|Caperuza|Corte|9,13
+r Extremo 3'|Cola de poli(A)|Adición de CCA|9,13
+@biologia_molecular-08|Regulador|Se une a|Mecanismo|Efecto
+a1=Represor; a2=Factor de transcripción; a3=Receptor nuclear; a4=microRNA; a5=CAP-AMPc
+b1=Operador; b2=Secuencias cis y potenciadores; b3=Elemento de respuesta; b4=mRNA
+c1=Bloquea la RNA polimerasa; c2=Dedo de cinc; c3=Complejo RISC
+d1=Menos transcripción; d2=Más transcripción; d3=Menos traducción
+a1>b1 se une al 1; a2>b2 se une a 2,4; a3>b3 se une al 7; a4>b4 se une al 5; a5>d2 da 10
+a2>c2 suele llevar un 3; b4>c3 lo captura el 12; b1>c1 ocupado, 9
+c1>d1 da 9; c3>d3 da 5; b3>d2 da 7
+T RNA reguladores|Apareamiento|Efecto
+r miRNA|Parcial|Bloquea la traducción|5,12
+r siRNA|Perfecto|Corta el mRNA|12
+@biologia_molecular-09|Elemento|Propiedad|Consecuencia|Ejemplo
+a1=Código genético; a2=Anticodón; a3=Aminoacil-tRNA sintetasa; a4=Codones de parada
+b1=Degenerado; b2=No del todo universal; b3=Balanceo en su base 5'; b4=Reconoce aminoácido y tRNA
+c1=Varios codones por aminoácido; c2=Menos tRNA que codones; c3=Fidelidad de la traducción
+d1=UGA en la mitocondria; d2=Inosina con U, C y A; d3=20 en E. coli; d4=UAA, UAG y UGA
+a1>b1 es 1; a1>b2 es 3; a2>b3 permite el 4; a3>b4 es la que 6; a4>d4 son 11
+b1>c1 implica 1; b3>c2 permite 14; b4>c3 asegura la 6
+b2>d1 se ve con 12; c2>d2 se logra con 14; a3>d3 hay 7
+T Codones|Número o secuencia
+r Con aminoácido|61|2
+r De parada|UAA, UAG y UGA|11
+r De inicio|AUG|11
+@biologia_molecular-10|Etapa|Factor o señal|Lugar|Resultado
+a1=Iniciación; a2=Elongación; a3=Secreción; a4=Degradación
+b1=Shine-Dalgarno e IF-2; b2=Peptidil-transferasa; b3=Partícula de reconocimiento de la señal; b4=Ubiquitina
+c1=Subunidad pequeña, rRNA 16S; c2=Sitios A y P; c3=Retículo rugoso y Golgi; c4=Proteasoma
+d1=Empieza por metionina; d2=Crece de N a C; d3=Proteína glucosilada; d4=Péptidos cortos
+a1>b1 usa 3,4; a2>b2 usa la 5; a3>b3 usa la 9; a4>b4 usa la 18
+b1>c1 se unen a la 3; b2>c2 trabaja entre los 6; b3>c3 lleva al 8,9; b4>c4 lleva al 18
+c1>d1 y la cadena 2; c2>d2 y la cadena 1; c3>d3 da una 10; c4>d4 la reduce a 13
+T Ribosomas|Tamaño|Subunidades
+r Procariota|70S|50S y 30S|14
+r Eucariota|80S|60S y 40S|14
+@biologia_molecular-11|Herramienta|Acción|Producto|Uso
+a1=Enzima de restricción; a2=DNA ligasa; a3=Plásmido; a4=Transcriptasa inversa sobre mRNA
+b1=Corta palíndromos; b2=Une fragmentos; b3=Se replica solo
+c1=Extremos cohesivos; c2=DNA recombinante; c3=cDNA
+d1=Vector de clonación; d2=Genoteca; d3=Genes sin intrones
+a1>b1 reconoce y 9; a2>b2 es la que 4; a3>b3 porque 5; a4>c3 produce 13
+b1>c1 puede dejar 3,9; b2>c2 crea el 4
+b3>d1 por eso sirve de 11; c2>d2 muchos clones forman una 7; c3>d3 contiene 13
+T Vectores|Capacidad
+r Plásmido|Hasta 10 kb|12
+r Cósmido|45 kb|12
+r BAC|300 kb|12
+@biologia_molecular-12|Técnica|Reactivo clave|Etapa|Resultado
+a1=PCR; a2=RT-qPCR; a3=Sanger; a4=CRISPR; a5=Southern
+b1=Polimerasa termoestable; b2=Transcriptasa inversa; b3=Didesoxinucleótidos; b4=Cas9 y RNA guía; b5=Sonda de hibridación
+c1=Ciclos de 3 etapas; c2=Fin de la elongación; c3=Corte y reparación
+d1=Copias exponenciales; d2=Ciclo umbral Ct; d3=Secuencia; d4=Inserción de un gen; d5=Detecta DNA
+a1>b1 usa una 2; a2>b2 usa una 5; a3>b3 usa 6; a4>b4 usa 15; a5>b5 usa una 8
+b1>c1 resiste los 3,11; b3>c2 causan el 6,14; b4>c3 provocan 15
+c1>d1 dan 1; a2>d2 se interpreta con el 4; c2>d3 permite leer la 6; c3>d4 permite la 9; b5>d5 porque 8
+T Técnicas de transferencia|Detecta
+r Southern|DNA|8,13
+r Northern|RNA|13
+r Western|Proteína|13
+@biologia_molecular-13|Señal|Mediador|Ejecutor|Resultado
+a1=Factor de necrosis tumoral; a2=Daño mitocondrial; a3=Protooncogén mutado; a4=Integrinas
+b1=Receptor de muerte; b2=Citocromo c; b3=Oncogén; b4=Matriz extracelular
+c1=Caspasa 8; c2=Caspasa 9; c3=Caspasa 3
+d1=Apoptosis; d2=Proliferación; d3=Adhesión celular
+a1>b1 activa el 2; a2>b2 libera 5; a3>b3 se convierte en 3; a4>b4 se unen a la 9
+b1>c1 activa la 5; b2>c2 activa la 5; c1>c3 activa la 5; c2>c3 activa la 5
+c3>d1 ejecuta la 5; b3>d2 promueve la 3; b4>d3 logra la 4
+T Apoptosis y necrosis|Apoptosis|Necrosis
+r Programada|Sí|—|1
+r Inflamación|No|Sí|7

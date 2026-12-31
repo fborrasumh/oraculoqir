@@ -1,0 +1,254 @@
+{
+ "asig": "bioquimica_clinica",
+ "temas": [
+  {
+   "id": "bioquimica_clinica-01",
+   "nombre": "Interferencias, métodos y calidad en el laboratorio clínico",
+   "resumen": "Efecto gancho, hemólisis, unidades de actividad y métodos de medida.",
+   "hechos": [
+    {
+     "texto": "Una unidad internacional es la enzima que transforma 1 µmol de sustrato por minuto.",
+     "preguntas": [
+      "2016-170",
+      "2018-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto gancho o prozona aparece con concentraciones muy altas de antígeno.",
+     "preguntas": [
+      "2023-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto prozona se detecta al diluir la muestra y volver a medir.",
+     "preguntas": [
+      "2014-214",
+      "2021-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La supresión iónica no es una interferencia de los inmunoanálisis, sino de la espectrometría de masas.",
+     "preguntas": [
+      "2022-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemólisis aumenta la LDH y el potasio del suero.",
+     "preguntas": [
+      "2022-124",
+      "2021-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de Jaffé mide creatinina con ácido pícrico en medio alcalino.",
+     "preguntas": [
+      "2025-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de Winkler no mide proteínas: mide oxígeno disuelto.",
+     "preguntas": [
+      "2024-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pelo para análisis se toma de la zona occipital.",
+     "preguntas": [
+      "2025-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Especificidad clínica: resultado normal sin enfermedad. Sensibilidad clínica: resultado patológico con enfermedad.",
+     "preguntas": [
+      "2014-186",
+      "2014-164"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Preanalítica",
+     "puntos": [
+      "La hemólisis altera LDH, K⁺, AST y fosfato, porque abundan dentro del hematíe.",
+      "La lipemia y la bilirrubina alta también interfieren en medidas ópticas."
+     ]
+    },
+    {
+     "titulo": "Proteínas totales",
+     "puntos": [
+      "Biuret, Lowry, Bradford y ácido bicinconínico. El biuret es el habitual en suero.",
+      "1 katal = 1 mol/s = 6·10⁷ UI.",
+      "Con exceso de antígeno no se forman inmunocomplejos grandes y el resultado sale falsamente bajo.",
+      "Una muestra muy hemolizada se rechaza y se pide otra."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es una UI de enzima?",
+     "r": "La que transforma 1 µmol de sustrato por minuto."
+    },
+    {
+     "p": "¿Cómo se detecta el efecto prozona?",
+     "r": "Al diluir la muestra."
+    },
+    {
+     "p": "¿Qué ion sube en una muestra hemolizada?",
+     "r": "El potasio."
+    },
+    {
+     "p": "¿Qué mide la reacción de Jaffé?",
+     "r": "La creatinina."
+    },
+    {
+     "p": "¿Qué método de proteínas es el habitual en suero?",
+     "r": "El de biuret."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica_clinica-02",
+   "nombre": "Marcadores bioquímicos de enfermedad",
+   "resumen": "Biomarcadores de corazón, hígado, diabetes y lípidos.",
+   "hechos": [
+    {
+     "texto": "La troponina es el marcador del síndrome coronario agudo y del infarto agudo de miocardio.",
+     "preguntas": [
+      "2024-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hemoglobina glicosilada valora el control de la diabetes.",
+     "preguntas": [
+      "2022-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bilirrubina es un marcador de función hepática.",
+     "preguntas": [
+      "2023-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las isoenzimas de la LDH son tetrámeros y las de la creatina quinasa, dímeros. Su distribución depende del tejido.",
+     "preguntas": [
+      "2025-011",
+      "2022-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un plasma turbio tras una noche a 4 °C tiene exceso de VLDL.",
+     "preguntas": [
+      "2017-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La falta de receptores de LDL causa hipercolesterolemia.",
+     "preguntas": [
+      "2019-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una subida inicial de bicarbonato es una alcalosis metabólica.",
+     "preguntas": [
+      "2018-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La intolerancia a la lactosa se debe a no poder escindirla en glucosa y galactosa.",
+     "preguntas": [
+      "2018-134"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Isoenzimas",
+     "puntos": [
+      "Creatina quinasa: MM en músculo, MB en corazón y BB en cerebro.",
+      "LDH1 (H₄) predomina en corazón y hematíes; LDH5 (M₄), en hígado y músculo."
+     ]
+    },
+    {
+     "titulo": "Interpretación",
+     "puntos": [
+      "La hemoglobina glicosilada refleja la glucemia media de los 2-3 meses anteriores.",
+      "Trastornos: acidosis metabólica, baja HCO₃⁻; respiratoria, sube pCO₂; alcalosis respiratoria, baja pCO₂.",
+      "Si la capa superior es cremosa y el resto claro, el exceso es de quilomicrones."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué marcador es de elección en el infarto?",
+     "r": "La troponina."
+    },
+    {
+     "p": "¿Qué periodo refleja la HbA1c?",
+     "r": "Los 2-3 meses anteriores."
+    },
+    {
+     "p": "¿Cuántas subunidades tiene la LDH?",
+     "r": "Cuatro."
+    },
+    {
+     "p": "¿Qué isoenzima de CK es cardiaca?",
+     "r": "La MB."
+    },
+    {
+     "p": "¿Qué trastorno sube primero el bicarbonato?",
+     "r": "La alcalosis metabólica."
+    },
+    {
+     "p": "¿Qué lipoproteína enturbia el plasma tras una noche en frío?",
+     "r": "La VLDL."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-170": "bioquimica_clinica-01",
+  "2018-133": "bioquimica_clinica-01",
+  "2023-025": "bioquimica_clinica-01",
+  "2014-214": "bioquimica_clinica-01",
+  "2021-020": "bioquimica_clinica-01",
+  "2022-118": "bioquimica_clinica-01",
+  "2022-124": "bioquimica_clinica-01",
+  "2021-002": "bioquimica_clinica-01",
+  "2025-147": "bioquimica_clinica-01",
+  "2024-130": "bioquimica_clinica-01",
+  "2025-143": "bioquimica_clinica-01",
+  "2014-186": "bioquimica_clinica-01",
+  "2014-164": "bioquimica_clinica-01",
+  "2024-202": "bioquimica_clinica-02",
+  "2022-129": "bioquimica_clinica-02",
+  "2023-204": "bioquimica_clinica-02",
+  "2025-011": "bioquimica_clinica-02",
+  "2022-135": "bioquimica_clinica-02",
+  "2017-175": "bioquimica_clinica-02",
+  "2019-235": "bioquimica_clinica-02",
+  "2018-126": "bioquimica_clinica-02",
+  "2018-134": "bioquimica_clinica-02"
+ }
+}

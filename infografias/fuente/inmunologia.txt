@@ -1,0 +1,12 @@
+@inmunologia-01|Elemento|Parte o unión|Función|Dato
+a1=Antígeno; a2=Hapteno; a3=Anticuerpo; a4=IgM; a5=Neutrófilo
+b1=Epítopo; b2=Proteína portadora; b3=Fab y Fc; b4=Enlaces disulfuro; b5=NADPH oxidasa
+c1=Lo reconoce el paratopo; c2=Se vuelve inmunogénico; c3=Fab une el antígeno; c4=Radicales libres
+d1=Afinidad menor al calentar; d2=Mayor peso molecular; d3=Diversidad por recombinación
+a1>b1 contiene el 2; a2>b2 necesita una 3; a3>b3 tiene 9; a3>b4 se mantiene por 5; a5>b5 usa la 13
+b1>c1 porque 10; b2>c2 y así 3; b3>c3 porque 9; b5>c4 produce 8,13
+c1>d1 la unión tiene 1; a4>d2 tiene el 4; a3>d3 logra su 6,12
+T Clases de inmunoglobulinas|Rasgo
+r IgG|Más abundante; cruza la placenta|11
+r IgM|Pentámero, la más pesada|4,11
+r IgE|Alergia|11

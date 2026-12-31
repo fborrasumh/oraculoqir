@@ -1,0 +1,22 @@
+@bioquimica_clinica-01|Situación|Mecanismo|Efecto|Solución
+a1=Exceso de antígeno; a2=Hemólisis; a3=Creatinina; a4=Actividad enzimática
+b1=Efecto gancho; b2=Salida del contenido del hematíe; b3=Ácido pícrico alcalino; b4=Sustrato por minuto
+c1=Resultado falsamente bajo; c2=Suben LDH y K⁺; c3=Reacción de Jaffé; c4=Unidad internacional
+d1=Diluir la muestra; d2=Repetir la extracción
+a1>b1 causa el 2; a2>b2 supone la 10; a3>b3 reacciona con 6; a4>b4 se define por 1
+b2>c2 por eso 5; b3>c3 es la 6; b4>c4 define la 1; b1>d1 se descubre al 3
+a1>c1 da un 14; c2>d2 obliga a 15
+T Interferencias|Se altera
+r Hemólisis|LDH, K⁺, AST y fosfato|5,10
+r Exceso de antígeno|El inmunoensayo|2
+@bioquimica_clinica-02|Marcador|Origen o forma|Alteración|Enfermedad
+a1=Troponina; a2=Hemoglobina glicosilada; a3=Bilirrubina; a4=CK-MB; a5=Colesterol LDL
+b1=Corazón; b2=Glucemia de 2-3 meses; b3=Hígado; b4=Receptores de LDL
+c1=Sube en plasma; c2=Faltan receptores
+d1=Infarto; d2=Diabetes; d3=Disfunción hepática; d4=Hipercolesterolemia
+a1>b1 procede del 1; a2>b2 refleja la 11; a3>b3 evalúa el 3; a4>b1 procede del 9; a5>b4 se retira por 6
+b4>c2 si 6; a1>d1 indica 1; b2>d2 controla la 2; b3>d3 revela 3
+c2>d4 causa 6; a3>c1 si falla el hígado 3
+T Isoenzimas|Subunidades|En corazón
+r LDH|4|LDH1|4,10
+r Creatina quinasa|2|MB|4,9

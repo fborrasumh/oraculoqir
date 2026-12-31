@@ -1,0 +1,72 @@
+{
+ "asig": "hematologia",
+ "temas": [
+  {
+   "id": "hematologia-01",
+   "nombre": "Eritropoyetina y enfermedad de células falciformes",
+   "resumen": "Las dos preguntas de Hematología de la serie, con lo mínimo para entenderlas.",
+   "hechos": [
+    {
+     "texto": "Las células renales liberan eritropoyetina cuando baja la presión de oxígeno.",
+     "preguntas": [
+      "2023-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de células falciformes se debe a mutaciones de la cadena β de la hemoglobina.",
+     "preguntas": [
+      "2025-023"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Eritropoyetina",
+     "puntos": [
+      "Actúa en la médula ósea y aumenta la producción de hematíes.",
+      "Falta en la insuficiencia renal crónica, que por eso causa anemia; se trata con eritropoyetina recombinante.",
+      "La hipoxia estabiliza el factor HIF, que activa el gen de la eritropoyetina."
+     ]
+    },
+    {
+     "titulo": "Hemoglobina S",
+     "puntos": [
+      "En la posición 6 de la cadena β, el glutamato cambia por valina.",
+      "La valina crea una zona hidrófoba: la hemoglobina S desoxigenada polimeriza y deforma el hematíe.",
+      "En electroforesis a pH alcalino, la hemoglobina S avanza menos hacia el ánodo que la A, porque pierde carga negativa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué órgano produce la eritropoyetina?",
+     "r": "El riñón."
+    },
+    {
+     "p": "¿Qué estímulo la libera?",
+     "r": "La hipoxia."
+    },
+    {
+     "p": "¿Qué cadena está alterada en la drepanocitosis?",
+     "r": "La β."
+    },
+    {
+     "p": "¿Qué cambio de aminoácido hay en la hemoglobina S?",
+     "r": "Glutamato por valina en la posición 6."
+    },
+    {
+     "p": "¿Qué hemoglobina avanza más hacia el ánodo, A o S?",
+     "r": "La A."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2023-191": "hematologia-01",
+  "2025-023": "hematologia-01"
+ }
+}

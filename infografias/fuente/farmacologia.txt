@@ -1,0 +1,11 @@
+@farmacologia-01|Compuesto|Diana o enzima|Proceso|Resultado
+a1=Xenobiótico; a2=Aspirina; a3=CO; a4=Metilmercurio
+b1=Citocromo P-450; b2=Glutatión; b3=Ciclooxigenasa; b4=Hemo
+c1=Hidroxilación, fase I; c2=Conjugación, fase II; c3=Acetilación irreversible
+d1=Ácido mercaptúrico; d2=Menos prostaglandinas; d3=Menos O₂ transportado; d4=Daño nervioso
+a1>b1 se oxida con 1; a1>b2 se une a 2; a2>b3 inhibe la 10; a3>b4 se une al 4; a4>d4 causa 12
+b1>c1 cataliza la 1,7; b2>c2 hace la 8; b3>c3 sufre 10; b4>d3 ocupado, implica 4
+c2>d1 acaba en 2; c3>d2 da 3
+T Metabolismo de xenobióticos|Reacciones
+r Fase I|Oxidación, reducción, hidrólisis|7
+r Fase II|Conjugación|7,8

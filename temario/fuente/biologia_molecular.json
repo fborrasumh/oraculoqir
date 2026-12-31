@@ -1,0 +1,1869 @@
+{
+ "asig": "biologia_molecular",
+ "temas": [
+  {
+   "id": "biologia_molecular-01",
+   "nombre": "Estructura y propiedades físicas del DNA",
+   "resumen": "Doble hélice, reglas de Chargaff y temperatura de fusión. Preguntas fijas con números concretos.",
+   "hechos": [
+    {
+     "texto": "Chargaff: purinas = pirimidinas, es decir, A + G = T + C. Con un 20 % de G hay un 30 % de T.",
+     "preguntas": [
+      "2017-169",
+      "2019-070",
+      "2023-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "G y C se unen con 3 puentes de hidrógeno.",
+     "preguntas": [
+      "2022-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la forma B, las bases son perpendiculares al eje de la hélice.",
+     "preguntas": [
+      "2015-217",
+      "2021-018",
+      "2014-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la forma B, el paso es de 34 Å, cada par avanza 3,4 Å y gira unos 36°.",
+     "preguntas": [
+      "2025-047",
+      "2021-001",
+      "2019-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No toda hélice gira a la derecha: la forma Z gira a la izquierda.",
+     "preguntas": [
+      "2021-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La temperatura de fusión es aquella en la que la mitad del DNA está en cadena simple.",
+     "preguntas": [
+      "2023-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La temperatura de fusión sube con el contenido de G + C y baja con el de A + T.",
+     "preguntas": [
+      "2019-069",
+      "2024-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al desnaturalizarse, el DNA absorbe más luz ultravioleta.",
+     "preguntas": [
+      "2015-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DNA resiste la hidrólisis alcalina mejor que el RNA, porque no tiene −OH en 2'.",
+     "preguntas": [
+      "2017-167",
+      "2018-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bromuro de etidio aumenta su fluorescencia al intercalarse en la doble hélice.",
+     "preguntas": [
+      "2014-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La complementaria de una cadena se escribe en 5'→3' en sentido inverso.",
+     "preguntas": [
+      "2021-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aspartato no forma parte de los ácidos nucleicos.",
+     "preguntas": [
+      "2025-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las bases minoritarias, como las metiladas, protegen la información genética.",
+     "preguntas": [
+      "2015-128"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Formas del DNA",
+     "puntos": [
+      "A: dextrógira, ancha, en DNA deshidratado e híbridos con RNA. B: dextrógira, la habitual. Z: levógira, rica en GC alternos.",
+      "La hélice se mantiene por puentes de hidrógeno y, sobre todo, por el apilamiento de las bases."
+     ]
+    },
+    {
+     "titulo": "Datos",
+     "puntos": [
+      "A y T se unen con 2 puentes de hidrógeno.",
+      "El DNA absorbe a 260 nm; el cociente 260/280 de un DNA puro es de 1,8.",
+      "Aumentar la sal estabiliza la doble hélice y sube la temperatura de fusión."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "Con un 20 % de G, ¿cuánta T hay?",
+     "r": "Un 30 %."
+    },
+    {
+     "p": "¿Cuántos pares de bases hay por vuelta en la forma B?",
+     "r": "Unos 10."
+    },
+    {
+     "p": "¿Qué forma del DNA es levógira?",
+     "r": "La Z."
+    },
+    {
+     "p": "¿Qué DNA funde a más temperatura?",
+     "r": "El rico en G + C."
+    },
+    {
+     "p": "¿Qué pasa con la absorbancia al desnaturalizar?",
+     "r": "Aumenta."
+    },
+    {
+     "p": "¿Por qué el RNA se hidroliza en base?",
+     "r": "Por su grupo −OH en 2'."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-02",
+   "nombre": "Cromatina, cromosomas y organización del genoma",
+   "resumen": "Nucleosomas, histonas, eucromatina y genoma mitocondrial.",
+   "hechos": [
+    {
+     "texto": "La cromatina es DNA con histonas, organizados en nucleosomas. El nucleosoma es su primer nivel y su unidad repetida.",
+     "preguntas": [
+      "2018-146",
+      "2015-204",
+      "2014-204",
+      "2015-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las histonas se modifican por metilación, acetilación y fosforilación.",
+     "preguntas": [
+      "2018-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetilación de lisinas debilita la unión entre histonas y DNA, y abre la cromatina.",
+     "preguntas": [
+      "2017-163",
+      "2014-133",
+      "2014-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eucromatina es activa en transcripción.",
+     "preguntas": [
+      "2023-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metilación de las bases del DNA silencia la transcripción.",
+     "preguntas": [
+      "2016-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La impronta genética es la expresión de uno solo de los dos alelos.",
+     "preguntas": [
+      "2023-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DNA satélite se asocia a los centrómeros.",
+     "preguntas": [
+      "2017-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cinetocoro une el cromosoma al huso mitótico.",
+     "preguntas": [
+      "2017-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una translocación es el intercambio de segmentos entre cromosomas no homólogos.",
+     "preguntas": [
+      "2026-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DNA mitocondrial es circular y de cadena doble.",
+     "preguntas": [
+      "2020-075",
+      "2015-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un gen puede tener varios intrones.",
+     "preguntas": [
+      "2015-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los genes ortólogos son de especies distintas y conservan secuencia y función.",
+     "preguntas": [
+      "2016-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El proteoma es el conjunto de proteínas que produce el genoma de una célula.",
+     "preguntas": [
+      "2021-009"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Nucleosoma",
+     "puntos": [
+      "Octámero de H2A, H2B, H3 y H4 (dos de cada una) con 146-147 pares de bases; H1 sella la unión.",
+      "Las histonas son ricas en lisina y arginina, positivas a pH fisiológico."
+     ]
+    },
+    {
+     "titulo": "Diferencias",
+     "puntos": [
+      "Parálogos: genes de la misma especie surgidos por duplicación.",
+      "El DNA mitocondrial humano tiene unas 16,5 kb y 37 genes, y se hereda de la madre."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué modificación de las histonas activa la transcripción?",
+     "r": "La acetilación."
+    },
+    {
+     "p": "¿Qué hace la metilación del DNA?",
+     "r": "Silencia la transcripción."
+    },
+    {
+     "p": "¿Qué histona no forma parte del octámero?",
+     "r": "La H1."
+    },
+    {
+     "p": "¿Cómo es el DNA mitocondrial?",
+     "r": "Circular y de doble cadena."
+    },
+    {
+     "p": "¿Qué son genes ortólogos?",
+     "r": "Genes equivalentes en especies distintas."
+    },
+    {
+     "p": "¿Qué cromatina se transcribe?",
+     "r": "La eucromatina."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-03",
+   "nombre": "Replicación del DNA",
+   "resumen": "Enzimas de la horquilla, dirección de síntesis y corrección de errores. Es el tema más preguntado de Biología molecular.",
+   "hechos": [
+    {
+     "texto": "La corrección de pruebas de la DNA polimerasa es una actividad exonucleasa 3'→5'.",
+     "preguntas": [
+      "2026-190",
+      "2015-165",
+      "2014-168",
+      "2023-178",
+      "2022-155",
+      "2017-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La helicasa separa las dos hebras.",
+     "preguntas": [
+      "2023-210",
+      "2015-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primasa sintetiza los cebadores de RNA.",
+     "preguntas": [
+      "2020-094",
+      "2014-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hebra retardada se sintetiza de forma discontinua, en fragmentos de Okazaki, que contienen RNA y DNA.",
+     "preguntas": [
+      "2018-156",
+      "2017-182",
+      "2019-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ligasa une los fragmentos: forma enlaces fosfodiéster.",
+     "preguntas": [
+      "2026-181",
+      "2017-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DNA polimerasa I repara y retira el RNA cebador.",
+     "preguntas": [
+      "2019-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DNA polimerasa III tiene dos núcleos catalíticos y copia las dos hebras de forma coordinada.",
+     "preguntas": [
+      "2014-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El replisoma es el complejo que replica el DNA. El primosoma es la parte bacteriana que inicia los cebadores.",
+     "preguntas": [
+      "2026-170",
+      "2015-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Procesividad: capacidad de catalizar muchas adiciones seguidas sin soltarse del molde.",
+     "preguntas": [
+      "2015-199",
+      "2018-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En eucariotas, la polimerasa α equivale a la primasa, la β repara y la γ replica el DNA mitocondrial.",
+     "preguntas": [
+      "2016-178",
+      "2018-222",
+      "2020-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los eucariotas necesitan muchos orígenes porque su replicación es más lenta.",
+     "preguntas": [
+      "2015-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La polinucleótido fosforilasa sintetiza RNA sin molde.",
+     "preguntas": [
+      "2016-218"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas",
+     "puntos": [
+      "La síntesis va siempre en 5'→3' y necesita un extremo 3'−OH libre.",
+      "Es semiconservativa: cada molécula hija conserva una hebra vieja (Meselson y Stahl)."
+     ]
+    },
+    {
+     "titulo": "Polimerasas eucariotas",
+     "puntos": [
+      "δ sintetiza sobre todo la hebra retardada y ε, la adelantada.",
+      "La pinza deslizante (β en bacterias, PCNA en eucariotas) da procesividad.",
+      "La polimerasa I tiene además actividad exonucleasa 5'→3', con la que quita el cebador."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué actividad corrige errores?",
+     "r": "La exonucleasa 3'→5'."
+    },
+    {
+     "p": "¿Qué enzima une los fragmentos de Okazaki?",
+     "r": "La DNA ligasa."
+    },
+    {
+     "p": "¿Qué polimerasa replica el DNA mitocondrial?",
+     "r": "La γ."
+    },
+    {
+     "p": "¿Qué enzima abre la doble hélice?",
+     "r": "La helicasa."
+    },
+    {
+     "p": "¿Qué es la procesividad?",
+     "r": "Añadir muchos nucleótidos sin soltarse."
+    },
+    {
+     "p": "¿Qué polimerasa bacteriana quita el cebador?",
+     "r": "La I."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-04",
+   "nombre": "Topoisomerasas y telomerasa",
+   "resumen": "Superenrollamiento del DNA y mantenimiento de los extremos.",
+   "hechos": [
+    {
+     "texto": "Las topoisomerasas cambian el grado de enrollamiento del DNA.",
+     "preguntas": [
+      "2018-137",
+      "2018-186",
+      "2023-177",
+      "2014-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alivian la tensión que se genera al separar las hebras.",
+     "preguntas": [
+      "2017-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DNA girasa es una topoisomerasa II bacteriana.",
+     "preguntas": [
+      "2014-215",
+      "2016-184",
+      "2014-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una enzima que solo relaja un plásmido superenrollado y lo deja cerrado es una topoisomerasa.",
+     "preguntas": [
+      "2014-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número de enlace es una propiedad topológica que define el superenrollamiento.",
+     "preguntas": [
+      "2014-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La telomerasa sintetiza los telómeros. Tiene actividad retrotranscriptasa.",
+     "preguntas": [
+      "2018-175",
+      "2016-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En algunos cánceres se reactiva la telomerasa. Su defecto no favorece el cáncer.",
+     "preguntas": [
+      "2021-035",
+      "2015-190"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos",
+     "puntos": [
+      "Tipo I: corta una hebra, no usa ATP, cambia el número de enlace en 1. Tipo II: corta las dos, usa ATP, lo cambia en 2.",
+      "La girasa introduce superenrollamiento negativo con gasto de ATP."
+     ]
+    },
+    {
+     "titulo": "Fármacos",
+     "puntos": [
+      "Las quinolonas inhiben la girasa; el etopósido, la topoisomerasa II humana; el irinotecán, la I."
+     ]
+    },
+    {
+     "titulo": "Telómeros",
+     "puntos": [
+      "La telomerasa es una ribonucleoproteína: lleva su propio molde de RNA. En humanos repite TTAGGG.",
+      "Sin telomerasa, los cromosomas se acortan en cada división porque no se puede completar el extremo de la hebra retardada."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tipo de enzima es la DNA girasa?",
+     "r": "Una topoisomerasa II."
+    },
+    {
+     "p": "¿Qué actividad tiene la telomerasa?",
+     "r": "Transcriptasa inversa."
+    },
+    {
+     "p": "¿Qué antibióticos inhiben la girasa?",
+     "r": "Las quinolonas."
+    },
+    {
+     "p": "¿Qué mide el número de enlace?",
+     "r": "El grado de superenrollamiento."
+    },
+    {
+     "p": "¿Qué pasa con la telomerasa en muchos tumores?",
+     "r": "Se reactiva."
+    },
+    {
+     "p": "¿Cuántas hebras corta una topoisomerasa I?",
+     "r": "Una."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-05",
+   "nombre": "Mutaciones y reparación del DNA",
+   "resumen": "Qué lesión causa cada agente y qué sistema la corrige.",
+   "hechos": [
+    {
+     "texto": "Una mutación sin sentido convierte el codón de un aminoácido en uno de parada.",
+     "preguntas": [
+      "2016-216",
+      "2019-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enfermedad de Huntington se debe a la expansión de repeticiones de tres nucleótidos.",
+     "preguntas": [
+      "2016-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La luz ultravioleta forma dímeros de pirimidina, con un anillo de ciclobutano.",
+     "preguntas": [
+      "2025-045",
+      "2015-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una excinucleasa detecta las lesiones por ultravioleta en la piel.",
+     "preguntas": [
+      "2018-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fotoliasa repara esos dímeros con luz visible.",
+     "preguntas": [
+      "2014-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las desaminaciones ocurren de forma espontánea. El ácido nitroso también desamina las bases.",
+     "preguntas": [
+      "2017-207",
+      "2017-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reparación por escisión de base usa DNA glucosilasas.",
+     "preguntas": [
+      "2018-147",
+      "2016-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una endonucleasa que solo corta entre pirimidinas vecinas deja intacta la secuencia ATGC.",
+     "preguntas": [
+      "2025-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las exonucleasas degradan los ácidos nucleicos desde un extremo.",
+     "preguntas": [
+      "2017-222"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos de mutación puntual",
+     "puntos": [
+      "Silenciosa: mismo aminoácido. De sentido erróneo: otro aminoácido. Sin sentido: parada. De desfase: inserción o pérdida no múltiplo de 3.",
+      "Transición: purina por purina o pirimidina por pirimidina. Transversión: purina por pirimidina."
+     ]
+    },
+    {
+     "titulo": "Sistemas de reparación",
+     "puntos": [
+      "Escisión de base: bases dañadas. Escisión de nucleótido: dímeros y aductos. Mal apareamiento: errores de copia. Recombinación: roturas dobles.",
+      "La desaminación de citosina da uracilo; la de 5-metilcitosina da timina, más difícil de detectar.",
+      "El xeroderma pigmentoso es un defecto de la escisión de nucleótido. Los humanos no tienen fotoliasa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué mutación crea un codón de parada?",
+     "r": "La mutación sin sentido."
+    },
+    {
+     "p": "¿Qué lesión causa la luz ultravioleta?",
+     "r": "Dímeros de pirimidina."
+    },
+    {
+     "p": "¿Qué enzima inicia la escisión de base?",
+     "r": "Una DNA glucosilasa."
+    },
+    {
+     "p": "¿Qué sistema falla en el xeroderma pigmentoso?",
+     "r": "La escisión de nucleótido."
+    },
+    {
+     "p": "¿En qué se convierte la citosina al desaminarse?",
+     "r": "En uracilo."
+    },
+    {
+     "p": "¿Qué necesita la fotoliasa?",
+     "r": "Luz visible."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-06",
+   "nombre": "Transcripción",
+   "resumen": "RNA polimerasas, promotores y hebra codificante.",
+   "hechos": [
+    {
+     "texto": "La transcripción es la síntesis de RNA a partir de DNA. La RNA polimerasa necesita un molde de DNA.",
+     "preguntas": [
+      "2026-180",
+      "2017-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La RNA polimerasa II transcribe los genes que codifican proteínas (mRNA).",
+     "preguntas": [
+      "2018-213",
+      "2019-020",
+      "2015-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La RNA polimerasa I transcribe el precursor de los rRNA 18S, 5,8S y 28S.",
+     "preguntas": [
+      "2014-159",
+      "2016-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la RNA polimerasa IV transcriba los snRNA y el rRNA 5S.",
+     "preguntas": [
+      "2020-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El promotor es donde se inicia la transcripción. La caja TATA está cerca del inicio.",
+     "preguntas": [
+      "2015-118",
+      "2019-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La subunidad sigma reconoce los promotores bacterianos.",
+     "preguntas": [
+      "2016-167",
+      "2017-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hebra codificante tiene la misma secuencia que el transcrito, con T en lugar de U.",
+     "preguntas": [
+      "2015-153",
+      "2014-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El transcrito de AGGCCTTTACGC es UCCGGAAAUGCG.",
+     "preguntas": [
+      "2015-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De un gen se pueden generar muchas copias de RNA.",
+     "preguntas": [
+      "2018-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rifampicina se une a la subunidad β de la RNA polimerasa bacteriana.",
+     "preguntas": [
+      "2022-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El RNA ribosómico se sintetiza en el nucléolo.",
+     "preguntas": [
+      "2015-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La RNasa H degrada el RNA emparejado con DNA.",
+     "preguntas": [
+      "2014-197"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "RNA polimerasas eucariotas",
+     "puntos": [
+      "III: tRNA, rRNA 5S y RNA pequeños. Las polimerasas IV y V solo existen en plantas.",
+      "α-amanitina: inhibe sobre todo la polimerasa II."
+     ]
+    },
+    {
+     "titulo": "Bacterias",
+     "puntos": [
+      "Núcleo α₂ββ'ω más el factor σ. Cajas −10 (TATAAT) y −35 (TTGACA).",
+      "Terminación: horquilla rica en GC seguida de U, o factor ρ.",
+      "La RNA polimerasa no necesita cebador."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué polimerasa hace el mRNA?",
+     "r": "La II."
+    },
+    {
+     "p": "¿Qué polimerasa hace los tRNA?",
+     "r": "La III."
+    },
+    {
+     "p": "¿Qué reconoce el factor sigma?",
+     "r": "El promotor."
+    },
+    {
+     "p": "¿Qué hebra tiene la secuencia del mRNA?",
+     "r": "La codificante."
+    },
+    {
+     "p": "¿Qué inhibe la rifampicina?",
+     "r": "La RNA polimerasa bacteriana, subunidad β."
+    },
+    {
+     "p": "¿Necesita cebador la RNA polimerasa?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-07",
+   "nombre": "Maduración del RNA",
+   "resumen": "Corte y empalme, caperuza, cola de poli(A) y edición.",
+   "hechos": [
+    {
+     "texto": "El corte y empalme elimina los intrones y une los exones.",
+     "preguntas": [
+      "2024-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Consiste en dos transesterificaciones seguidas.",
+     "preguntas": [
+      "2014-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los intrones de los grupos I y II se cortan sin enzimas proteicas.",
+     "preguntas": [
+      "2017-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los intrones empiezan por GU y acaban en AG. Es falso que acaben en AC.",
+     "preguntas": [
+      "2025-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mRNA eucariota gana estabilidad con sus extremos 5' y 3' modificados.",
+     "preguntas": [
+      "2018-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que los tRNA no maduren. No se poliadenilan.",
+     "preguntas": [
+      "2019-076",
+      "2014-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La edición del RNA cambia su secuencia tras la transcripción.",
+     "preguntas": [
+      "2014-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La maduración diferencial permite obtener varios productos de un gen.",
+     "preguntas": [
+      "2015-166"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tres modificaciones del pre-mRNA",
+     "puntos": [
+      "Caperuza 5' de 7-metilguanosina con enlace 5'-5' trifosfato. Cola de poli(A) en 3'. Corte y empalme.",
+      "El espliceosoma lleva las ribonucleoproteínas U1, U2, U4, U5 y U6."
+     ]
+    },
+    {
+     "titulo": "Detalles",
+     "puntos": [
+      "Primera transesterificación: el −OH 2' de una adenina del intrón ataca el extremo 5' y forma un lazo.",
+      "Ejemplo de edición: la apolipoproteína B-48 del intestino sale del mismo gen que la B-100 del hígado.",
+      "El tRNA madura con corte de los extremos, adición de CCA y modificación de bases."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué secuencias marcan el intrón?",
+     "r": "GU al inicio y AG al final."
+    },
+    {
+     "p": "¿Qué reacciones hace el espliceosoma?",
+     "r": "Dos transesterificaciones."
+    },
+    {
+     "p": "¿Qué lleva el extremo 5' del mRNA eucariota?",
+     "r": "Una caperuza de 7-metilguanosina."
+    },
+    {
+     "p": "¿Qué secuencia se añade al extremo 3' del tRNA?",
+     "r": "CCA."
+    },
+    {
+     "p": "¿Qué intrones se cortan solos?",
+     "r": "Los de los grupos I y II."
+    },
+    {
+     "p": "¿Qué es la edición del RNA?",
+     "r": "Un cambio de su secuencia tras la transcripción."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-08",
+   "nombre": "Regulación de la expresión génica",
+   "resumen": "Operones, factores de transcripción y microRNA.",
+   "hechos": [
+    {
+     "texto": "Un operón es un sistema de genes regulado de forma coordinada. El operador es donde se une el represor.",
+     "preguntas": [
+      "2025-046",
+      "2016-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los factores de transcripción se unen a secuencias cis del DNA.",
+     "preguntas": [
+      "2014-188",
+      "2022-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dedo de cinc es propio de proteínas reguladoras que se unen al DNA.",
+     "preguntas": [
+      "2022-122",
+      "2014-218",
+      "2018-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un potenciador puede estar lejos del gen que regula.",
+     "preguntas": [
+      "2024-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los microRNA inhiben la traducción al unirse al mRNA. Recibieron el Nobel de Fisiología o Medicina de 2024.",
+     "preguntas": [
+      "2015-196",
+      "2025-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La «maduración del DNA» no es un punto de control de la expresión.",
+     "preguntas": [
+      "2014-157",
+      "2019-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un elemento de respuesta a hormonas es la secuencia de DNA a la que se une el complejo hormona-receptor.",
+     "preguntas": [
+      "2016-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los receptores nucleares no tienen dominio transmembrana.",
+     "preguntas": [
+      "2021-012"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Operón lac",
+     "puntos": [
+      "Sin lactosa, el represor ocupa el operador. La alolactosa lo retira.",
+      "Sin glucosa sube el AMP cíclico, y CAP-AMPc activa la transcripción."
+     ]
+    },
+    {
+     "titulo": "Motivos de unión al DNA",
+     "puntos": [
+      "Dedo de cinc, hélice-giro-hélice, cremallera de leucina y hélice-bucle-hélice."
+     ]
+    },
+    {
+     "titulo": "RNA reguladores",
+     "puntos": [
+      "miRNA: apareamiento parcial, bloquea la traducción. siRNA: apareamiento perfecto, corta el mRNA. Ambos usan el complejo RISC."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde se une el represor de un operón?",
+     "r": "En el operador."
+    },
+    {
+     "p": "¿Qué motivo indica unión al DNA?",
+     "r": "El dedo de cinc, por ejemplo."
+    },
+    {
+     "p": "¿Qué hacen los microRNA?",
+     "r": "Inhiben la traducción."
+    },
+    {
+     "p": "¿Dónde puede estar un potenciador?",
+     "r": "Lejos del gen, en cualquier orientación."
+    },
+    {
+     "p": "¿Qué retira al represor lac?",
+     "r": "La alolactosa."
+    },
+    {
+     "p": "¿Qué diferencia a un siRNA de un miRNA?",
+     "r": "El siRNA se aparea del todo y corta el mRNA."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-09",
+   "nombre": "Código genético y RNA de transferencia",
+   "resumen": "Degeneración, balanceo y carga de los tRNA.",
+   "hechos": [
+    {
+     "texto": "El código es degenerado: un aminoácido puede tener varios codones.",
+     "preguntas": [
+      "2024-016",
+      "2014-198",
+      "2025-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De los 64 codones, 61 codifican aminoácidos.",
+     "preguntas": [
+      "2026-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que el código sea totalmente universal.",
+     "preguntas": [
+      "2015-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Balanceo: la base 5' del anticodón se aparea con menos exigencia.",
+     "preguntas": [
+      "2016-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos codones de un mismo aminoácido que difieren en las dos primeras bases necesitan tRNA distintos.",
+     "preguntas": [
+      "2025-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las aminoacil-tRNA sintetasas interpretan el código: reconocen un aminoácido y sus tRNA.",
+     "preguntas": [
+      "2014-135",
+      "2015-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En E. coli hay 20 sintetasas, una por aminoácido.",
+     "preguntas": [
+      "2018-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aminoácido se une primero a AMP.",
+     "preguntas": [
+      "2016-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un aminoacil-tRNA es un tRNA cargado con el aminoácido que indica su anticodón.",
+     "preguntas": [
+      "2014-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tRNA puede contener pseudouridina e inosina.",
+     "preguntas": [
+      "2014-224"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Codones",
+     "puntos": [
+      "Inicio: AUG (metionina). Parada: UAA, UAG y UGA. Un solo codón: metionina y triptófano.",
+      "Excepciones: en la mitocondria humana, UGA codifica triptófano."
+     ]
+    },
+    {
+     "titulo": "tRNA",
+     "puntos": [
+      "Forma de hoja de trébol en dos dimensiones y de L en tres. El aminoácido va en el extremo 3', CCA.",
+      "La inosina en la primera posición del anticodón se aparea con U, C y A.",
+      "Cargar un tRNA cuesta dos enlaces de alta energía: ATP pasa a AMP + PPi."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántos codones codifican aminoácidos?",
+     "r": "61."
+    },
+    {
+     "p": "¿Qué base del anticodón permite el balanceo?",
+     "r": "La del extremo 5'."
+    },
+    {
+     "p": "¿Qué codones son de parada?",
+     "r": "UAA, UAG y UGA."
+    },
+    {
+     "p": "¿Qué enzima carga los tRNA?",
+     "r": "La aminoacil-tRNA sintetasa."
+    },
+    {
+     "p": "¿Qué aminoácidos tienen un solo codón?",
+     "r": "Metionina y triptófano."
+    },
+    {
+     "p": "¿A qué se une primero el aminoácido?",
+     "r": "Al AMP."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-10",
+   "nombre": "Traducción y destino de las proteínas",
+   "resumen": "Etapas del ribosoma, señales de localización y degradación.",
+   "hechos": [
+    {
+     "texto": "El mRNA se lee en sentido 5'→3' y la proteína crece del extremo N al C.",
+     "preguntas": [
+      "2014-221",
+      "2022-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metionina es el aminoácido iniciador de casi todas las proteínas.",
+     "preguntas": [
+      "2025-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La secuencia Shine-Dalgarno del mRNA procariota se aparea con el rRNA 16S.",
+     "preguntas": [
+      "2019-058",
+      "2016-168",
+      "2023-198",
+      "2016-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "IF-2 participa en la iniciación.",
+     "preguntas": [
+      "2017-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La peptidil-transferasa forma el enlace peptídico.",
+     "preguntas": [
+      "2016-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la elongación, el peptidil-tRNA pasa del sitio A al P con gasto de GTP.",
+     "preguntas": [
+      "2017-158",
+      "2015-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la traducción se aparean el mRNA y el tRNA.",
+     "preguntas": [
+      "2015-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas de secreción se sintetizan en el retículo endoplásmico rugoso.",
+     "preguntas": [
+      "2014-222",
+      "2023-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La partícula de reconocimiento de la señal lleva el ribosoma al retículo.",
+     "preguntas": [
+      "2014-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucosilación ocurre en el retículo y en el aparato de Golgi.",
+     "preguntas": [
+      "2014-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La señal de localización nuclear puede estar en cualquier punto de la secuencia.",
+     "preguntas": [
+      "2016-217"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El residuo N-terminal determina la vida media de una proteína.",
+     "preguntas": [
+      "2014-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El proteasoma degrada proteínas defectuosas o de vida corta.",
+     "preguntas": [
+      "2025-009"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ribosoma",
+     "puntos": [
+      "Procariota: 70S (50S + 30S). Eucariota: 80S (60S + 40S). Sitios A, P y E.",
+      "La peptidil-transferasa es una ribozima: actúa el rRNA 23S o 28S."
+     ]
+    },
+    {
+     "titulo": "Coste e inhibidores",
+     "puntos": [
+      "Cada aminoácido añadido gasta cuatro enlaces de alta energía: dos al cargar el tRNA y dos GTP.",
+      "Inhiben el ribosoma bacteriano: estreptomicina y tetraciclina (30S); cloranfenicol y eritromicina (50S).",
+      "La ubiquitina marca las proteínas que van al proteasoma."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué sentido se lee el mRNA?",
+     "r": "De 5' a 3'."
+    },
+    {
+     "p": "¿Con qué se aparea la secuencia Shine-Dalgarno?",
+     "r": "Con el rRNA 16S."
+    },
+    {
+     "p": "¿Qué cataliza el enlace peptídico?",
+     "r": "El rRNA de la subunidad grande."
+    },
+    {
+     "p": "¿Dónde se sintetizan las proteínas de secreción?",
+     "r": "En el retículo endoplásmico rugoso."
+    },
+    {
+     "p": "¿Qué marca las proteínas para el proteasoma?",
+     "r": "La ubiquitina."
+    },
+    {
+     "p": "¿Qué nucleótido gasta la translocación?",
+     "r": "GTP."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-11",
+   "nombre": "DNA recombinante, enzimas de restricción y vectores",
+   "resumen": "Herramientas de clonación. Las enzimas de restricción han salido en nueve preguntas.",
+   "hechos": [
+    {
+     "texto": "Las enzimas de restricción reconocen secuencias específicas y cortan las dos cadenas del DNA.",
+     "preguntas": [
+      "2018-182",
+      "2023-174",
+      "2022-125",
+      "2025-044",
+      "2019-030",
+      "2016-225",
+      "2016-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las de tipo II cortan dentro de su secuencia de reconocimiento.",
+     "preguntas": [
+      "2015-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hidrolizan enlaces fosfodiéster y pueden dejar extremos de cadena simple.",
+     "preguntas": [
+      "2015-194",
+      "2014-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DNA recombinante se obtiene con enzimas de restricción y DNA ligasa. Une segmentos de dos o más fuentes.",
+     "preguntas": [
+      "2021-028",
+      "2018-183",
+      "2015-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un plásmido es DNA circular extracromosómico de replicación independiente.",
+     "preguntas": [
+      "2018-179",
+      "2020-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un operón no es un vector.",
+     "preguntas": [
+      "2020-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una genoteca es una colección de los genes de un organismo clonados en un vector.",
+     "preguntas": [
+      "2021-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los aptámeros son oligómeros de ácidos nucleicos que se unen a su diana con mucha afinidad.",
+     "preguntas": [
+      "2026-169"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Enzimas de restricción",
+     "puntos": [
+      "Sus dianas suelen ser palíndromos de 4 a 8 pares de bases. EcoRI: G↓AATTC, extremos cohesivos.",
+      "En la bacteria defienden frente a fagos; su propio DNA está metilado."
+     ]
+    },
+    {
+     "titulo": "Vectores",
+     "puntos": [
+      "Un plásmido útil lleva origen de replicación, marcador de selección y sitio de clonación múltiple.",
+      "Capacidad: plásmido hasta 10 kb, fago λ 20, cósmido 45, BAC 300 y YAC hasta 1000 kb.",
+      "Una genoteca de cDNA procede de mRNA: solo contiene genes expresados y sin intrones."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué corta una enzima de restricción?",
+     "r": "Las dos cadenas del DNA en una secuencia concreta."
+    },
+    {
+     "p": "¿Qué dos enzimas crean un DNA recombinante?",
+     "r": "Una de restricción y una ligasa."
+    },
+    {
+     "p": "¿Qué es un aptámero?",
+     "r": "Un oligonucleótido con gran afinidad por su diana."
+    },
+    {
+     "p": "¿Qué tres elementos lleva un plásmido vector?",
+     "r": "Origen, marcador de selección y sitio de clonación."
+    },
+    {
+     "p": "¿Qué genoteca carece de intrones?",
+     "r": "La de cDNA."
+    },
+    {
+     "p": "¿Es un operón un vector?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-12",
+   "nombre": "PCR, secuenciación, hibridación y edición génica",
+   "resumen": "Componentes y etapas de la PCR, método de Sanger y CRISPR.",
+   "hechos": [
+    {
+     "texto": "La PCR amplifica de forma exponencial secuencias concretas de DNA.",
+     "preguntas": [
+      "2017-196",
+      "2023-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Necesita DNA molde, polimerasa termoestable, cebadores y dNTP.",
+     "preguntas": [
+      "2019-038",
+      "2022-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cada ciclo tiene desnaturalización, alineamiento y elongación.",
+     "preguntas": [
+      "2026-205",
+      "2014-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la RT-qPCR, el resultado se interpreta con el ciclo umbral, Ct.",
+     "preguntas": [
+      "2024-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transcriptasa inversa copia RNA en DNA. El proceso se llama retrotranscripción.",
+     "preguntas": [
+      "2021-023",
+      "2025-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de Sanger usa didesoxinucleótidos, que se incorporan y detienen la elongación.",
+     "preguntas": [
+      "2020-095",
+      "2015-143",
+      "2017-213",
+      "2016-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La secuenciación masiva lee grandes cantidades de DNA y detecta variantes en todo el genoma.",
+     "preguntas": [
+      "2025-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hibridación detecta secuencias concretas. El Southern detecta DNA.",
+     "preguntas": [
+      "2019-061",
+      "2025-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CRISPR permite insertar un gen en una posición concreta del genoma.",
+     "preguntas": [
+      "2026-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fragmento Klenow no es estable a temperaturas altas.",
+     "preguntas": [
+      "2023-197"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "PCR",
+     "puntos": [
+      "Temperaturas: 95 °C, 50-65 °C y 72 °C. Tras n ciclos hay 2ⁿ copias por molde.",
+      "Un Ct bajo indica mucho molde de partida: cada 3,3 ciclos equivalen a 10 veces."
+     ]
+    },
+    {
+     "titulo": "Transferencias",
+     "puntos": [
+      "Southern: DNA. Northern: RNA. Western: proteína."
+     ]
+    },
+    {
+     "titulo": "Sanger y CRISPR",
+     "puntos": [
+      "Los didesoxinucleótidos no tienen −OH en 3', y por eso no se puede añadir otro nucleótido.",
+      "Cas9 corta el DNA donde le indica un RNA guía, junto a una secuencia PAM. La célula repara por unión de extremos o por recombinación.",
+      "Klenow es la polimerasa I sin actividad exonucleasa 5'→3'."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el orden de un ciclo de PCR?",
+     "r": "Desnaturalización, alineamiento y elongación."
+    },
+    {
+     "p": "¿Por qué un ddNTP detiene la síntesis?",
+     "r": "Porque no tiene −OH en 3'."
+    },
+    {
+     "p": "¿Qué indica un Ct bajo?",
+     "r": "Mucha cantidad de molde."
+    },
+    {
+     "p": "¿Qué detecta un Southern?",
+     "r": "DNA."
+    },
+    {
+     "p": "¿Qué guía a Cas9?",
+     "r": "Un RNA guía."
+    },
+    {
+     "p": "¿Qué enzima convierte RNA en DNA?",
+     "r": "La transcriptasa inversa."
+    }
+   ]
+  },
+  {
+   "id": "biologia_molecular-13",
+   "nombre": "Apoptosis, oncogenes y adhesión celular",
+   "resumen": "Cuatro preguntas de biología celular clasificadas en este bloque.",
+   "hechos": [
+    {
+     "texto": "La apoptosis es una muerte celular programada.",
+     "preguntas": [
+      "2015-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La inician señales externas, como el factor de necrosis tumoral, o internas, por daño mitocondrial.",
+     "preguntas": [
+      "2016-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los oncogenes son versiones mutadas de protooncogenes, que promueven la proliferación o la supervivencia.",
+     "preguntas": [
+      "2015-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las integrinas son proteínas de membrana que median la adhesión celular.",
+     "preguntas": [
+      "2022-139"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Apoptosis",
+     "puntos": [
+      "Vía externa: receptor de muerte y caspasa 8. Vía interna: citocromo c, apoptosoma y caspasa 9. Ambas activan la caspasa 3.",
+      "Bcl-2 frena la apoptosis; Bax y p53 la favorecen.",
+      "A diferencia de la necrosis, no causa inflamación y fragmenta el DNA de forma ordenada."
+     ]
+    },
+    {
+     "titulo": "Cáncer",
+     "puntos": [
+      "Un oncogén actúa de forma dominante; un gen supresor de tumores, como p53 o RB, requiere perder las dos copias.",
+      "Las integrinas unen la matriz extracelular con el citoesqueleto; las cadherinas unen células entre sí y dependen de Ca²⁺."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué orgánulo inicia la vía interna?",
+     "r": "La mitocondria."
+    },
+    {
+     "p": "¿Qué proteínas ejecutan la apoptosis?",
+     "r": "Las caspasas."
+    },
+    {
+     "p": "¿De qué proceden los oncogenes?",
+     "r": "De protooncogenes mutados."
+    },
+    {
+     "p": "¿Qué unen las integrinas?",
+     "r": "La célula con la matriz extracelular."
+    },
+    {
+     "p": "¿Qué proteína frena la apoptosis?",
+     "r": "Bcl-2."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2017-169": "biologia_molecular-01",
+  "2019-070": "biologia_molecular-01",
+  "2023-193": "biologia_molecular-01",
+  "2022-126": "biologia_molecular-01",
+  "2015-217": "biologia_molecular-01",
+  "2021-018": "biologia_molecular-01",
+  "2014-225": "biologia_molecular-01",
+  "2025-047": "biologia_molecular-01",
+  "2021-001": "biologia_molecular-01",
+  "2019-002": "biologia_molecular-01",
+  "2021-022": "biologia_molecular-01",
+  "2023-181": "biologia_molecular-01",
+  "2019-069": "biologia_molecular-01",
+  "2024-008": "biologia_molecular-01",
+  "2015-169": "biologia_molecular-01",
+  "2017-167": "biologia_molecular-01",
+  "2018-167": "biologia_molecular-01",
+  "2014-061": "biologia_molecular-01",
+  "2021-004": "biologia_molecular-01",
+  "2025-001": "biologia_molecular-01",
+  "2015-128": "biologia_molecular-01",
+  "2018-146": "biologia_molecular-02",
+  "2015-204": "biologia_molecular-02",
+  "2014-204": "biologia_molecular-02",
+  "2015-124": "biologia_molecular-02",
+  "2018-219": "biologia_molecular-02",
+  "2017-163": "biologia_molecular-02",
+  "2014-133": "biologia_molecular-02",
+  "2014-136": "biologia_molecular-02",
+  "2023-182": "biologia_molecular-02",
+  "2016-164": "biologia_molecular-02",
+  "2023-195": "biologia_molecular-02",
+  "2017-164": "biologia_molecular-02",
+  "2017-143": "biologia_molecular-02",
+  "2026-171": "biologia_molecular-02",
+  "2020-075": "biologia_molecular-02",
+  "2015-213": "biologia_molecular-02",
+  "2015-159": "biologia_molecular-02",
+  "2016-209": "biologia_molecular-02",
+  "2021-009": "biologia_molecular-02",
+  "2026-190": "biologia_molecular-03",
+  "2015-165": "biologia_molecular-03",
+  "2014-168": "biologia_molecular-03",
+  "2023-178": "biologia_molecular-03",
+  "2022-155": "biologia_molecular-03",
+  "2017-165": "biologia_molecular-03",
+  "2023-210": "biologia_molecular-03",
+  "2015-187": "biologia_molecular-03",
+  "2020-094": "biologia_molecular-03",
+  "2014-137": "biologia_molecular-03",
+  "2018-156": "biologia_molecular-03",
+  "2017-182": "biologia_molecular-03",
+  "2019-072": "biologia_molecular-03",
+  "2026-181": "biologia_molecular-03",
+  "2017-226": "biologia_molecular-03",
+  "2019-045": "biologia_molecular-03",
+  "2014-207": "biologia_molecular-03",
+  "2026-170": "biologia_molecular-03",
+  "2015-150": "biologia_molecular-03",
+  "2015-199": "biologia_molecular-03",
+  "2018-177": "biologia_molecular-03",
+  "2016-178": "biologia_molecular-03",
+  "2018-222": "biologia_molecular-03",
+  "2020-079": "biologia_molecular-03",
+  "2015-144": "biologia_molecular-03",
+  "2016-218": "biologia_molecular-03",
+  "2018-137": "biologia_molecular-04",
+  "2018-186": "biologia_molecular-04",
+  "2023-177": "biologia_molecular-04",
+  "2014-124": "biologia_molecular-04",
+  "2017-195": "biologia_molecular-04",
+  "2014-215": "biologia_molecular-04",
+  "2016-184": "biologia_molecular-04",
+  "2014-226": "biologia_molecular-04",
+  "2014-156": "biologia_molecular-04",
+  "2014-200": "biologia_molecular-04",
+  "2018-175": "biologia_molecular-04",
+  "2016-211": "biologia_molecular-04",
+  "2021-035": "biologia_molecular-04",
+  "2015-190": "biologia_molecular-04",
+  "2016-216": "biologia_molecular-05",
+  "2019-073": "biologia_molecular-05",
+  "2016-213": "biologia_molecular-05",
+  "2025-045": "biologia_molecular-05",
+  "2015-211": "biologia_molecular-05",
+  "2018-184": "biologia_molecular-05",
+  "2014-220": "biologia_molecular-05",
+  "2017-207": "biologia_molecular-05",
+  "2017-209": "biologia_molecular-05",
+  "2018-147": "biologia_molecular-05",
+  "2016-180": "biologia_molecular-05",
+  "2025-041": "biologia_molecular-05",
+  "2017-222": "biologia_molecular-05",
+  "2026-180": "biologia_molecular-06",
+  "2017-180": "biologia_molecular-06",
+  "2018-213": "biologia_molecular-06",
+  "2019-020": "biologia_molecular-06",
+  "2015-121": "biologia_molecular-06",
+  "2014-159": "biologia_molecular-06",
+  "2016-185": "biologia_molecular-06",
+  "2020-104": "biologia_molecular-06",
+  "2015-118": "biologia_molecular-06",
+  "2019-014": "biologia_molecular-06",
+  "2016-167": "biologia_molecular-06",
+  "2017-216": "biologia_molecular-06",
+  "2015-153": "biologia_molecular-06",
+  "2014-143": "biologia_molecular-06",
+  "2015-207": "biologia_molecular-06",
+  "2018-139": "biologia_molecular-06",
+  "2022-207": "biologia_molecular-06",
+  "2015-184": "biologia_molecular-06",
+  "2014-197": "biologia_molecular-06",
+  "2024-007": "biologia_molecular-07",
+  "2014-219": "biologia_molecular-07",
+  "2017-210": "biologia_molecular-07",
+  "2025-039": "biologia_molecular-07",
+  "2018-169": "biologia_molecular-07",
+  "2019-076": "biologia_molecular-07",
+  "2014-167": "biologia_molecular-07",
+  "2014-181": "biologia_molecular-07",
+  "2015-166": "biologia_molecular-07",
+  "2025-046": "biologia_molecular-08",
+  "2016-162": "biologia_molecular-08",
+  "2014-188": "biologia_molecular-08",
+  "2022-149": "biologia_molecular-08",
+  "2022-122": "biologia_molecular-08",
+  "2014-218": "biologia_molecular-08",
+  "2018-171": "biologia_molecular-08",
+  "2024-015": "biologia_molecular-08",
+  "2015-196": "biologia_molecular-08",
+  "2025-048": "biologia_molecular-08",
+  "2014-157": "biologia_molecular-08",
+  "2019-024": "biologia_molecular-08",
+  "2016-125": "biologia_molecular-08",
+  "2021-012": "biologia_molecular-08",
+  "2024-016": "biologia_molecular-09",
+  "2014-198": "biologia_molecular-09",
+  "2025-035": "biologia_molecular-09",
+  "2026-188": "biologia_molecular-09",
+  "2015-226": "biologia_molecular-09",
+  "2016-121": "biologia_molecular-09",
+  "2025-040": "biologia_molecular-09",
+  "2014-135": "biologia_molecular-09",
+  "2015-228": "biologia_molecular-09",
+  "2018-224": "biologia_molecular-09",
+  "2016-175": "biologia_molecular-09",
+  "2014-190": "biologia_molecular-09",
+  "2014-224": "biologia_molecular-09",
+  "2014-221": "biologia_molecular-10",
+  "2022-141": "biologia_molecular-10",
+  "2025-022": "biologia_molecular-10",
+  "2019-058": "biologia_molecular-10",
+  "2016-168": "biologia_molecular-10",
+  "2023-198": "biologia_molecular-10",
+  "2016-138": "biologia_molecular-10",
+  "2017-176": "biologia_molecular-10",
+  "2016-145": "biologia_molecular-10",
+  "2017-158": "biologia_molecular-10",
+  "2015-149": "biologia_molecular-10",
+  "2015-230": "biologia_molecular-10",
+  "2014-222": "biologia_molecular-10",
+  "2023-166": "biologia_molecular-10",
+  "2014-211": "biologia_molecular-10",
+  "2014-161": "biologia_molecular-10",
+  "2016-217": "biologia_molecular-10",
+  "2014-120": "biologia_molecular-10",
+  "2025-009": "biologia_molecular-10",
+  "2018-182": "biologia_molecular-11",
+  "2023-174": "biologia_molecular-11",
+  "2022-125": "biologia_molecular-11",
+  "2025-044": "biologia_molecular-11",
+  "2019-030": "biologia_molecular-11",
+  "2016-225": "biologia_molecular-11",
+  "2016-212": "biologia_molecular-11",
+  "2015-163": "biologia_molecular-11",
+  "2015-194": "biologia_molecular-11",
+  "2014-132": "biologia_molecular-11",
+  "2021-028": "biologia_molecular-11",
+  "2018-183": "biologia_molecular-11",
+  "2015-164": "biologia_molecular-11",
+  "2018-179": "biologia_molecular-11",
+  "2020-096": "biologia_molecular-11",
+  "2020-098": "biologia_molecular-11",
+  "2021-025": "biologia_molecular-11",
+  "2026-169": "biologia_molecular-11",
+  "2017-196": "biologia_molecular-12",
+  "2023-176": "biologia_molecular-12",
+  "2019-038": "biologia_molecular-12",
+  "2022-160": "biologia_molecular-12",
+  "2026-205": "biologia_molecular-12",
+  "2014-131": "biologia_molecular-12",
+  "2024-037": "biologia_molecular-12",
+  "2021-023": "biologia_molecular-12",
+  "2025-036": "biologia_molecular-12",
+  "2020-095": "biologia_molecular-12",
+  "2015-143": "biologia_molecular-12",
+  "2017-213": "biologia_molecular-12",
+  "2016-221": "biologia_molecular-12",
+  "2025-034": "biologia_molecular-12",
+  "2019-061": "biologia_molecular-12",
+  "2025-043": "biologia_molecular-12",
+  "2026-173": "biologia_molecular-12",
+  "2023-197": "biologia_molecular-12",
+  "2015-212": "biologia_molecular-13",
+  "2016-133": "biologia_molecular-13",
+  "2015-147": "biologia_molecular-13",
+  "2022-139": "biologia_molecular-13"
+ }
+}

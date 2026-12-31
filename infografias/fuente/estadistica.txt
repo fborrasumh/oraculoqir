@@ -1,0 +1,46 @@
+@estadistica-01|Indicador|Fórmula|Depende de|Uso
+a1=Sensibilidad; a2=Especificidad; a3=Valor predictivo positivo; a4=Curva ROC
+b1=VP/(VP + FN); b2=VN/(VN + FP); b3=VP/(VP + FP); b4=Área bajo la curva
+c1=Solo la prueba; c2=Prevalencia
+d1=Descartar; d2=Confirmar; d3=Comparar pruebas
+a1>b1 es 1; a2>b2 es 2; a3>b3 es 3; a4>b4 se resume en 9
+b1>c1 depende de 6; b2>c1 depende de 6; b3>c2 cambia con la 4
+a1>d1 alta, sirve para 8; a2>d2 alta, sirve para 8; b4>d3 permite 5,9
+T Si sube la prevalencia|Cambio
+r Valor predictivo positivo|Sube|7
+r Valor predictivo negativo|Baja|7
+r Sensibilidad y especificidad|No cambian|6
+@estadistica-02|Error|Rasgo|Afecta a|Se detecta con
+a1=Aleatorio; a2=Sistemático; a3=Proporcional
+b1=En los dos sentidos; b2=Siempre en el mismo sentido; b3=Crece con la concentración
+c1=Precisión; c2=Exactitud
+d1=Medidas repetidas; d2=Material de referencia; d3=Bland-Altman
+a1>b1 actúa 3; a2>b2 actúa 4; a3>b3 además 5
+b1>c1 empeora la 6; b2>c2 empeora la 9,17; b3>d3 se ve en 13
+c1>d1 se evalúa con 6; c2>d2 se evalúa con 9
+T Precisión según las condiciones|Condiciones
+r Repetibilidad|Mismo laboratorio, operador y sesión|7
+r Reproducibilidad|Distintos laboratorios y operadores|8
+@estadistica-03|Datos|Distribución|Diseño|Prueba
+a1=Dos medias; a2=Tres o más grupos; a3=Varianzas; a4=Dato anómalo
+b1=Normal; b2=No normal
+c1=Independientes; c2=Emparejados
+d1=t de Student; d2=t emparejada; d3=Wilcoxon; d4=Mann-Whitney; d5=ANOVA; d6=Kruskal-Wallis; d7=F de Snedecor; d8=Q de Dixon
+a1>b1 pueden ser 4; a1>b2 pueden ser 7; a2>d5 con normalidad 16; a2>d6 sin normalidad 8; a3>d7 se comparan con 9; a4>d8 se evalúa con 11
+b1>c1 en grupos 4; b1>c2 en grupos 6; b2>c2 en grupos 7; b2>c1 en grupos 16
+c1>d1 si hay normalidad 4; c2>d2 si hay normalidad 6; c2>d3 si no la hay 7; c1>d4 si no la hay 16
+T Qué prueba usar|Normal|No normal
+r Dos grupos independientes|t de Student|Mann-Whitney|4,16
+r Datos emparejados|t emparejada|Wilcoxon|6,7
+r Tres o más grupos|ANOVA|Kruskal-Wallis|8,16
+@estadistica-04|Objetivo|Técnica|Tipo|Salida
+a1=Reducir datos; a2=Agrupar muestras; a3=Clasificar en grupos conocidos; a4=Elegir factores; a5=Relacionar dos variables
+b1=Componentes principales; b2=Conglomerados; b3=Análisis discriminante; b4=Factorial completo; b5=Regresión lineal
+c1=No supervisada; c2=Supervisada; c3=2ᵏ experimentos; c4=Coeficiente de Pearson
+d1=Cargas y puntuaciones; d2=Dendrograma; d3=Residuales
+a1>b1 se hace con 4; a2>b2 se hace con 6; a3>b3 se hace con 11; a4>b4 se hace con 9,13; a5>b5 se hace con 2
+b2>c1 es 6; b3>c2 es 11; b4>c3 necesita 13; b5>c4 se acompaña del 1
+b1>d1 da 5; c1>d2 en el jerárquico da un 6; b5>d3 deja 2
+T Diseños a dos niveles|Experimentos
+r Cinco factores, completo|32|7
+r Cuatro factores, media fracción|8|13

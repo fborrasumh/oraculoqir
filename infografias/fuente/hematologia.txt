@@ -1,0 +1,11 @@
+@hematologia-01|Causa|Mediador|Proceso|Resultado
+a1=Hipoxia renal; a2=Mutación de la cadena β; a3=Insuficiencia renal crónica
+b1=Factor HIF; b2=Glutamato por valina; b3=Falta de eritropoyetina
+c1=Eritropoyetina; c2=Polimerización de la hemoglobina S
+d1=Más hematíes; d2=Hematíe falciforme; d3=Anemia
+a1>b1 estabiliza el 5; a2>b2 produce el cambio 2,6; a3>b3 provoca 4; a1>c1 libera 1
+b1>c1 activa el gen de la 5; b2>c2 favorece la 7
+c1>d1 produce 3; c2>d2 da un 7; b3>d3 causa 4
+T Hemoglobinas A y S|Posición 6 de la cadena β|Avance hacia el ánodo
+r Hemoglobina A|Glutamato|Mayor|6,8
+r Hemoglobina S|Valina|Menor|6,8

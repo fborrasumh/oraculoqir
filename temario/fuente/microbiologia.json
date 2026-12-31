@@ -1,0 +1,79 @@
+{
+ "asig": "microbiologia",
+ "temas": [
+  {
+   "id": "microbiologia-01",
+   "nombre": "Pared bacteriana, plásmidos y conservación de muestras",
+   "resumen": "Las tres preguntas de Microbiología de la serie, con su contexto básico.",
+   "hechos": [
+    {
+     "texto": "El peptidoglucano contiene N-acetilglucosamina.",
+     "preguntas": [
+      "2018-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los plásmidos son DNA circular que se replica con independencia del cromosoma.",
+     "preguntas": [
+      "2023-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Enfriar la muestra durante el transporte reduce la actividad de los microorganismos.",
+     "preguntas": [
+      "2022-084"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Pared bacteriana",
+     "puntos": [
+      "El peptidoglucano alterna N-acetilglucosamina y N-acetilmurámico, unidos por enlaces β(1→4) y con puentes peptídicos.",
+      "La lisozima rompe esos enlaces β(1→4); la penicilina impide formar los puentes.",
+      "Gram positivas: capa gruesa y ácidos teicoicos. Gram negativas: capa fina y membrana externa con lipopolisacárido."
+     ]
+    },
+    {
+     "titulo": "Plásmidos y muestras",
+     "puntos": [
+      "Los plásmidos suelen llevar genes de resistencia y pasan de una bacteria a otra por conjugación.",
+      "La temperatura de transporte habitual para aguas es de 2 a 8 °C, sin congelar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué azúcares forman el peptidoglucano?",
+     "r": "N-acetilglucosamina y N-acetilmurámico."
+    },
+    {
+     "p": "¿Qué enzima rompe el peptidoglucano?",
+     "r": "La lisozima."
+    },
+    {
+     "p": "¿Cómo se reduce la actividad microbiana en una muestra?",
+     "r": "Con frío."
+    },
+    {
+     "p": "¿Qué es un plásmido?",
+     "r": "Un DNA circular de replicación independiente."
+    },
+    {
+     "p": "¿Qué antibiótico impide los puentes del peptidoglucano?",
+     "r": "La penicilina."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2018-214": "microbiologia-01",
+  "2023-200": "microbiologia-01",
+  "2022-084": "microbiologia-01"
+ }
+}
