@@ -1,0 +1,1563 @@
+{
+ "asig": "quimica_analitica",
+ "temas": [
+  {
+   "id": "quimica_analitica-01",
+   "nombre": "Calibración: patrón externo, patrón interno y adiciones estándar",
+   "resumen": "Cuándo usar cada método de calibración. Es el tema más repetido de Química analítica.",
+   "hechos": [
+    {
+     "texto": "La curva de calibración representa la respuesta analítica frente a la concentración del analito.",
+     "preguntas": [
+      "2026-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El patrón interno compensa las fluctuaciones de la respuesta y de la cantidad de muestra. En cromatografía de gases corrige la inyección.",
+     "preguntas": [
+      "2024-139",
+      "2019-152",
+      "2014-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con patrón interno, la señal es el cociente entre la del analito y la del patrón.",
+     "preguntas": [
+      "2026-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La extrapolación al eje x donde la señal es cero es de las adiciones estándar, no del patrón interno.",
+     "preguntas": [
+      "2023-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las adiciones estándar se usan cuando hay un efecto de matriz que no se puede corregir.",
+     "preguntas": [
+      "2017-071",
+      "2018-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En adiciones estándar, todos los patrones llevan el mismo volumen de muestra.",
+     "preguntas": [
+      "2025-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que las adiciones estándar corrijan las pérdidas de la preparación de la muestra.",
+     "preguntas": [
+      "2021-107",
+      "2023-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la absorbancia supera la del patrón más concentrado, se diluye la muestra y se aplica el factor de dilución.",
+     "preguntas": [
+      "2019-190"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Comparación",
+     "puntos": [
+      "El patrón interno debe ser una especie parecida al analito, ausente en la muestra y añadida en cantidad fija a todo.",
+      "Las adiciones estándar exigen respuesta lineal y consumen más muestra.",
+      "La recta de adiciones y la de patrón externo tienen distinta pendiente si hay efecto de matriz."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué método corrige el efecto de matriz?",
+     "r": "Las adiciones estándar."
+    },
+    {
+     "p": "¿Qué método corrige la variación del volumen de inyección?",
+     "r": "El patrón interno."
+    },
+    {
+     "p": "¿Qué se representa con patrón interno?",
+     "r": "El cociente de señales analito/patrón."
+    },
+    {
+     "p": "¿Dónde se lee la concentración en adiciones estándar?",
+     "r": "En la extrapolación a señal cero."
+    },
+    {
+     "p": "¿Qué se hace si la señal se sale de la recta?",
+     "r": "Diluir la muestra."
+    }
+   ]
+  },
+  {
+   "id": "quimica_analitica-02",
+   "nombre": "Parámetros de calidad y proceso analítico",
+   "resumen": "Exactitud, precisión, sensibilidad, selectividad y límites de detección y cuantificación.",
+   "hechos": [
+    {
+     "texto": "Orden del proceso: problema, método, muestra, tratamiento, medida y evaluación.",
+     "preguntas": [
+      "2026-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La exactitud se evalúa con un material de referencia certificado.",
+     "preguntas": [
+      "2025-156",
+      "2020-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La precisión se obtiene de la dispersión de medidas repetidas. El ruido la empeora.",
+     "preguntas": [
+      "2019-180",
+      "2025-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sensibilidad es la pendiente de la recta de calibración, no su ordenada en el origen.",
+     "preguntas": [
+      "2024-147",
+      "2023-024",
+      "2026-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El límite de detección es la menor concentración distinguible del ruido o del blanco.",
+     "preguntas": [
+      "2026-101",
+      "2022-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El límite de cuantificación es la menor concentración que se mide con una fiabilidad fijada.",
+     "preguntas": [
+      "2022-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El intervalo dinámico va del límite de cuantificación al de linealidad.",
+     "preguntas": [
+      "2026-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un resultado solo es fiable si está entre esos dos límites.",
+     "preguntas": [
+      "2026-115",
+      "2020-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La selectividad es el grado de interferencia de los demás compuestos de la muestra.",
+     "preguntas": [
+      "2024-140",
+      "2026-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El blanco contiene los reactivos y disolventes, sin analito.",
+     "preguntas": [
+      "2026-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La representatividad es la coherencia del resultado con el problema planteado.",
+     "preguntas": [
+      "2022-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En agua, 1 ppm equivale a 1 mg/L.",
+     "preguntas": [
+      "2015-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un cribado de tóxicos, el error más grave es el falso negativo.",
+     "preguntas": [
+      "2021-184"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas",
+     "puntos": [
+      "Límite de detección = 3·s(blanco)/pendiente. Límite de cuantificación = 10·s(blanco)/pendiente."
+     ]
+    },
+    {
+     "titulo": "Diferencias",
+     "puntos": [
+      "Exactitud: cercanía al valor verdadero, afectada por errores sistemáticos. Precisión: afectada por errores aleatorios.",
+      "Robustez: resistencia a cambios pequeños de las condiciones."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué se evalúa la exactitud?",
+     "r": "Con un material de referencia certificado."
+    },
+    {
+     "p": "¿Qué es la sensibilidad?",
+     "r": "La pendiente de la recta de calibrado."
+    },
+    {
+     "p": "¿Cuántas desviaciones del blanco definen el límite de cuantificación?",
+     "r": "10."
+    },
+    {
+     "p": "¿Entre qué límites va el intervalo dinámico?",
+     "r": "Entre el de cuantificación y el de linealidad."
+    },
+    {
+     "p": "¿Qué error es peor al buscar un tóxico?",
+     "r": "El falso negativo."
+    },
+    {
+     "p": "¿Qué lleva el blanco?",
+     "r": "Todo menos el analito."
+    }
+   ]
+  },
+  {
+   "id": "quimica_analitica-03",
+   "nombre": "Balances, fuerza iónica y equilibrios en disolución",
+   "resumen": "Balances de masa y de protones, y especies que predominan a cada pH.",
+   "hechos": [
+    {
+     "texto": "Fuerza iónica: I = ½ Σ c·z². KNO₃ 0,05 M más Na₂SO₄ 0,1 M dan 0,35 M.",
+     "preguntas": [
+      "2024-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una mezcla de una sal M₃X₃ de carga 3 y KCl, a concentración c, tiene I = 10c.",
+     "preguntas": [
+      "2023-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un electrolito inerte no cambia el producto de solubilidad termodinámico del AgCl.",
+     "preguntas": [
+      "2021-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Balance de masa de KHA: [K⁺] = [H₂A] + [HA⁻] + [A²⁻]. En K₂SO₃, [K⁺] es el doble de la suma.",
+     "preguntas": [
+      "2023-003",
+      "2022-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Balance de masa de Ag₃PO₄ saturado: [Ag⁺] es el triple de la suma de los fosfatos.",
+     "preguntas": [
+      "2020-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Balance protónico de NaHA: [H₂A] + [H₃O⁺] = [A²⁻] + [OH⁻].",
+     "preguntas": [
+      "2022-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ácido triprótico con pKa₁ de 2,2 está como H₃A a pH 1.",
+     "preguntas": [
+      "2017-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ácido débil 0,1 M con pH 4 tiene pKa 7.",
+     "preguntas": [
+      "2023-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un disolvente más básico que el agua, los ácidos son más fuertes.",
+     "preguntas": [
+      "2022-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SrCO₃ es más soluble a pH ácido, porque el carbonato se protona.",
+     "preguntas": [
+      "2022-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El yodo se disuelve en agua con yoduro de potasio.",
+     "preguntas": [
+      "2014-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que el pH no afecte a la concentración libre de un ligando protonable.",
+     "preguntas": [
+      "2026-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una mezcla reguladora no cambia de pH al diluirla 5 veces.",
+     "preguntas": [
+      "2022-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "HCl sobre un exceso de NaCN deja un tampón HCN/CN⁻. Se calcula con Henderson-Hasselbalch: pH 9,4 en el ejemplo.",
+     "preguntas": [
+      "2025-133"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Método",
+     "puntos": [
+      "Balance de masa: suma de todas las formas de una especie. Balance de cargas: cargas positivas = negativas.",
+      "Predominio: si pH < pKa domina la forma protonada; si pH > pKa, la desprotonada."
+     ]
+    },
+    {
+     "titulo": "Constantes condicionales",
+     "puntos": [
+      "K' incluye las reacciones parásitas del ligando con H⁺ y del metal con OH⁻.",
+      "Efecto nivelador: en agua, el ácido más fuerte que puede existir es H₃O⁺."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la fórmula de la fuerza iónica?",
+     "r": "I = ½ Σ c·z²."
+    },
+    {
+     "p": "¿Qué forma domina si pH < pKa?",
+     "r": "La protonada."
+    },
+    {
+     "p": "¿Cambia el pH de un tampón al diluirlo?",
+     "r": "Casi nada."
+    },
+    {
+     "p": "¿Por qué SrCO₃ se disuelve en ácido?",
+     "r": "Porque el carbonato se protona."
+    },
+    {
+     "p": "¿Qué es un balance protónico?",
+     "r": "Protones ganados = protones perdidos."
+    }
+   ]
+  },
+  {
+   "id": "quimica_analitica-04",
+   "nombre": "Gravimetría y formación de precipitados",
+   "resumen": "Condiciones para obtener cristales grandes y puros, y tipos de contaminación.",
+   "hechos": [
+    {
+     "texto": "En gravimetría se mide de forma indirecta la masa del analito.",
+     "preguntas": [
+      "2026-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los mejores precipitados tienen partículas grandes. Se obtienen con sobresaturación baja.",
+     "preguntas": [
+      "2021-127",
+      "2025-138",
+      "2024-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Trabajar con volumen pequeño y concentraciones altas no favorece el crecimiento.",
+     "preguntas": [
+      "2018-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tamaño depende de la solubilidad, la temperatura, la concentración y la velocidad de mezcla.",
+     "preguntas": [
+      "2026-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La digestión del precipitado produce cristales más grandes.",
+     "preguntas": [
+      "2017-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oclusión es el atrapamiento de impurezas dentro del cristal.",
+     "preguntas": [
+      "2016-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La peptización es la vuelta de un coloide coagulado a su estado disperso.",
+     "preguntas": [
+      "2025-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los precipitados coloidales se coagulan con calor o con un electrolito.",
+     "preguntas": [
+      "2016-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En electrogravimetría, el aumento de masa del electrodo da la cantidad de analito.",
+     "preguntas": [
+      "2015-070"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sobresaturación de Von Weimarn",
+     "puntos": [
+      "Sobresaturación relativa = (Q − S)/S. Si es alta domina la nucleación (coloide); si es baja, el crecimiento (cristal).",
+      "Para reducirla: disoluciones diluidas, calientes, reactivo lento y agitación."
+     ]
+    },
+    {
+     "titulo": "Contaminación",
+     "puntos": [
+      "Coprecipitación: adsorción superficial, oclusión, inclusión y atrapamiento mecánico.",
+      "La peptización se evita lavando con un electrolito volátil, no con agua pura.",
+      "La precipitación homogénea genera el reactivo en la disolución, por ejemplo con urea."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué sobresaturación da cristales grandes?",
+     "r": "La baja."
+    },
+    {
+     "p": "¿Qué es la peptización?",
+     "r": "La redispersión de un coloide coagulado."
+    },
+    {
+     "p": "¿Con qué se lava un precipitado coloidal?",
+     "r": "Con un electrolito volátil."
+    },
+    {
+     "p": "¿Para qué se digiere un precipitado?",
+     "r": "Para obtener cristales más grandes y puros."
+    },
+    {
+     "p": "¿Qué es la oclusión?",
+     "r": "Impurezas atrapadas dentro del cristal."
+    }
+   ]
+  },
+  {
+   "id": "quimica_analitica-05",
+   "nombre": "Valoraciones ácido-base",
+   "resumen": "pH en cada punto de la curva y qué lo determina.",
+   "hechos": [
+    {
+     "texto": "Ácido fuerte con base fuerte: el pH de equivalencia es 7 y lo fija la disociación del agua.",
+     "preguntas": [
+      "2022-090",
+      "2023-002",
+      "2015-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ácido débil con base fuerte: el pH de equivalencia es mayor que 7, por la hidrólisis del anión.",
+     "preguntas": [
+      "2025-118",
+      "2021-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Base débil con ácido fuerte: el pH de equivalencia es menor que 7.",
+     "preguntas": [
+      "2022-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la semineutralización, el pH es igual al pKa.",
+     "preguntas": [
+      "2019-155",
+      "2015-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto menor es el pKa del ácido, mayor es el salto de pH en la equivalencia.",
+     "preguntas": [
+      "2021-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un ácido diprótico, tres puntos dependen solo de las constantes: las dos semineutralizaciones y la primera equivalencia.",
+     "preguntas": [
+      "2014-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una mezcla de ácido fuerte y débil, el primer punto de equivalencia lo fija la disociación del débil.",
+     "preguntas": [
+      "2016-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al virar la fenolftaleína en NaOH carbonatada con HCl, quedan sodio y bicarbonato.",
+     "preguntas": [
+      "2016-041"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas",
+     "puntos": [
+      "Primera equivalencia de un ácido H₂A: pH ≈ ½ (pKa₁ + pKa₂).",
+      "Para distinguir dos ácidos hacen falta unas 4 unidades de diferencia de pKa."
+     ]
+    },
+    {
+     "titulo": "Carbonatos",
+     "puntos": [
+      "Con fenolftaleína (pH 8,3) se valora OH⁻ y CO₃²⁻ hasta HCO₃⁻; con naranja de metilo, hasta H₂CO₃.",
+      "El salto de pH crece también con la concentración de los reactivos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué pH hay en la equivalencia ácido débil-base fuerte?",
+     "r": "Mayor que 7."
+    },
+    {
+     "p": "¿Cómo se lee el pKa en la curva?",
+     "r": "Es el pH a mitad del volumen de equivalencia."
+    },
+    {
+     "p": "¿Qué pH tiene la primera equivalencia de H₂A?",
+     "r": "La media de los dos pKa."
+    },
+    {
+     "p": "¿Qué ácido da un salto mayor, pKa 3 o pKa 7?",
+     "r": "El de pKa 3."
+    },
+    {
+     "p": "¿Hasta dónde valora la fenolftaleína un carbonato?",
+     "r": "Hasta bicarbonato."
+    }
+   ]
+  },
+  {
+   "id": "quimica_analitica-06",
+   "nombre": "Indicadores y patrones primarios",
+   "resumen": "Intervalo de viraje, elección del indicador y sustancias patrón.",
+   "hechos": [
+    {
+     "texto": "El viraje del indicador debe estar cerca del punto de equivalencia.",
+     "preguntas": [
+      "2026-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El intervalo es de unas dos unidades de pH, porque hace falta un exceso de una forma para ver su color.",
+     "preguntas": [
+      "2016-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un indicador con Ka de 10⁻⁵ vira aproximadamente entre 4,2 y 6,3 (rojo de metilo).",
+     "preguntas": [
+      "2024-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fenolftaleína es incolora a pH 4.",
+     "preguntas": [
+      "2018-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla no considera adecuado el naranja de metilo (3,1-4,4) para ácido fuerte con base fuerte.",
+     "preguntas": [
+      "2026-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con púrpura de bromocresol (5,2-6,8) y equivalencia a 5,54, el punto final al añadir ácido se ve a 5,2, con un error por exceso.",
+     "preguntas": [
+      "2015-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un indicador redox cambia de color en E° ± 0,059/n.",
+     "preguntas": [
+      "2014-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El HCl se normaliza con carbonato de sodio. El tetraborato de sodio también es patrón para ácidos fuertes.",
+     "preguntas": [
+      "2016-063",
+      "2018-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El yodato de potasio no es patrón para ácidos.",
+     "preguntas": [
+      "2020-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El permanganato no es patrón primario: se estandariza con oxalato de sodio.",
+     "preguntas": [
+      "2017-038",
+      "2026-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un patrón primario no debe dar reacciones secundarias.",
+     "preguntas": [
+      "2015-063"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Requisitos de un patrón primario",
+     "puntos": [
+      "Pureza alta, estable, no higroscópico, masa molar alta y reacción rápida y completa."
+     ]
+    },
+    {
+     "titulo": "Ejemplos",
+     "puntos": [
+      "Para bases: ftalato ácido de potasio. Para tiosulfato: yodato o dicromato de potasio. Para AgNO₃: NaCl.",
+      "El NaOH tampoco es patrón: absorbe agua y CO₂."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué se normaliza el HCl?",
+     "r": "Con carbonato de sodio."
+    },
+    {
+     "p": "¿Con qué se normaliza el permanganato?",
+     "r": "Con oxalato de sodio."
+    },
+    {
+     "p": "¿De qué color es la fenolftaleína en medio ácido?",
+     "r": "Incolora."
+    },
+    {
+     "p": "¿En qué intervalo vira un indicador ácido-base?",
+     "r": "En pKa ± 1."
+    },
+    {
+     "p": "¿Por qué NaOH no es patrón primario?",
+     "r": "Porque absorbe agua y CO₂."
+    },
+    {
+     "p": "¿Con qué se normaliza el NaOH?",
+     "r": "Con ftalato ácido de potasio."
+    }
+   ]
+  },
+  {
+   "id": "quimica_analitica-07",
+   "nombre": "Complexometría y volumetrías de precipitación",
+   "resumen": "EDTA y dureza del agua, y los métodos de Mohr, Volhard y Fajans. Los indicadores se preguntan casi cada año.",
+   "hechos": [
+    {
+     "texto": "La dureza del agua se determina con EDTA. Es una volumetría de formación de complejos.",
+     "preguntas": [
+      "2015-071",
+      "2017-077",
+      "2019-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A pH 12 con murexida, el EDTA valora solo el Ca²⁺, porque el Mg²⁺ precipita como hidróxido.",
+     "preguntas": [
+      "2023-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El EDTA reacciona 1:1 con los metales. Con 0,1 mL de EDTA 0,001 M para 0,1 mL de suero, el Ca es 0,001 M.",
+     "preguntas": [
+      "2025-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La valoración por retroceso conviene cuando no hay indicador metalocrómico adecuado.",
+     "preguntas": [
+      "2022-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La neutralización no es un tipo de valoración con EDTA.",
+     "preguntas": [
+      "2024-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calcio en orina se puede precipitar con oxalato, redisolver y valorar con EDTA.",
+     "preguntas": [
+      "2016-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Método de Mohr: indicador cromato de potasio. El precipitado rojo es cromato de plata.",
+     "preguntas": [
+      "2025-141",
+      "2018-234",
+      "2020-025",
+      "2016-044",
+      "2015-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Método de Volhard: indicador Fe³⁺, con tiocianato como valorante.",
+     "preguntas": [
+      "2022-114",
+      "2024-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Método de Fajans: indicador de adsorción, como la difluoresceína.",
+     "preguntas": [
+      "2025-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nitrato de plata sirve para determinar haluros.",
+     "preguntas": [
+      "2026-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De una mezcla de haluros precipita antes el AgI, por su menor producto de solubilidad.",
+     "preguntas": [
+      "2022-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Método de Liebig para cianuro: se añade plata hasta que empieza a precipitar AgCN.",
+     "preguntas": [
+      "2014-026"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Condiciones",
+     "puntos": [
+      "Mohr necesita pH 7-10: en ácido se forma dicromato y en base precipita óxido de plata.",
+      "Volhard trabaja en medio ácido, para que no precipite Fe(OH)₃; el punto final es rojo por FeSCN²⁺."
+     ]
+    },
+    {
+     "titulo": "EDTA",
+     "puntos": [
+      "El negro de eriocromo T a pH 10 sirve para Ca²⁺ + Mg²⁺ (dureza total).",
+      "Tipos: directa, por retroceso, por desplazamiento e indirecta.",
+      "A pH bajo, el EDTA está protonado y sus complejos son menos estables."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué indicador usa Mohr?",
+     "r": "Cromato de potasio."
+    },
+    {
+     "p": "¿Qué indicador usa Volhard?",
+     "r": "Fe³⁺."
+    },
+    {
+     "p": "¿Qué indicador usa Fajans?",
+     "r": "Uno de adsorción, como la difluoresceína."
+    },
+    {
+     "p": "¿Qué se valora con EDTA a pH 12 y murexida?",
+     "r": "Solo el calcio."
+    },
+    {
+     "p": "¿A qué pH se mide la dureza total?",
+     "r": "A pH 10, con negro de eriocromo T."
+    },
+    {
+     "p": "¿En qué proporción reacciona el EDTA?",
+     "r": "1:1."
+    }
+   ]
+  },
+  {
+   "id": "quimica_analitica-08",
+   "nombre": "Volumetrías redox y métodos con nombre",
+   "resumen": "Permanganimetría, yodometría, Karl Fischer, Kjeldahl y Winkler.",
+   "hechos": [
+    {
+     "texto": "En la permanganimetría el punto final es la primera tonalidad rosa o púrpura persistente.",
+     "preguntas": [
+      "2021-130",
+      "2019-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El almidón señala el punto final con yodo: forma un complejo azul.",
+     "preguntas": [
+      "2026-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la yodometría el punto final es la desaparición del azul, no su aparición.",
+     "preguntas": [
+      "2023-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiosulfato pasa a tetrationato: 2 S₂O₃²⁻ → S₄O₆²⁻ + 2 e⁻.",
+     "preguntas": [
+      "2021-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la valoración con Ce⁴⁺, el Fe²⁺ es el reductor. En la equivalencia, E es la media de los dos E°.",
+     "preguntas": [
+      "2020-009",
+      "2022-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El peróxido de hidrógeno reduce el ferricianuro a ferrocianuro, que da azul con Fe³⁺.",
+     "preguntas": [
+      "2015-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Karl Fischer determina agua. El reactivo lleva yodo, SO₂, piridina y metanol.",
+     "preguntas": [
+      "2025-139",
+      "2023-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Kjeldahl determina nitrógeno: primero lo convierte en NH₄⁺.",
+     "preguntas": [
+      "2024-204",
+      "2023-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Winkler determina oxígeno disuelto: oxida Mn(II) a Mn(IV) en medio alcalino.",
+     "preguntas": [
+      "2015-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los métodos cinéticos se pueden usar reacciones lentas.",
+     "preguntas": [
+      "2015-051"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Yodo",
+     "puntos": [
+      "Yodimetría: el yodo es el valorante (directa). Yodometría: se valora con tiosulfato el yodo liberado (indirecta).",
+      "El almidón se añade cerca del final en la yodometría, para que no retenga yodo."
+     ]
+    },
+    {
+     "titulo": "Kjeldahl y equivalencia",
+     "puntos": [
+      "Kjeldahl: digestión con H₂SO₄ y catalizador, destilación de NH₃ en base y valoración.",
+      "Si n₁ ≠ n₂, E de equivalencia = (n₁E₁° + n₂E₂°)/(n₁ + n₂).",
+      "Proteína ≈ nitrógeno × 6,25."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué determina Karl Fischer?",
+     "r": "El agua."
+    },
+    {
+     "p": "¿Qué determina Kjeldahl?",
+     "r": "El nitrógeno."
+    },
+    {
+     "p": "¿Qué determina Winkler?",
+     "r": "El oxígeno disuelto."
+    },
+    {
+     "p": "¿Cómo es el punto final en la yodometría?",
+     "r": "Desaparece el color azul."
+    },
+    {
+     "p": "¿En qué se transforma el tiosulfato?",
+     "r": "En tetrationato."
+    },
+    {
+     "p": "¿Necesita indicador el permanganato?",
+     "r": "No, su propio color lo señala."
+    }
+   ]
+  },
+  {
+   "id": "quimica_analitica-09",
+   "nombre": "Potenciometría, electrodos y culombimetría",
+   "resumen": "Tipos de electrodo, error alcalino, uniones líquidas y valoraciones electroquímicas.",
+   "hechos": [
+    {
+     "texto": "En una valoración potenciométrica se mide el potencial de un electrodo indicador frente al volumen añadido.",
+     "preguntas": [
+      "2019-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No siempre se trabaja con corriente nula: también hay valoraciones a corriente constante.",
+     "preguntas": [
+      "2015-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se puede valorar sin electrodo de referencia con dos indicadores distintos.",
+     "preguntas": [
+      "2018-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrodo de vidrio puede servir de referencia en un medio tamponado.",
+     "preguntas": [
+      "2015-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrodo de calomelanos es de referencia y contiene Hg₂Cl₂.",
+     "preguntas": [
+      "2015-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un electrodo de segunda clase responde a un anión que precipita o compleja al metal.",
+     "preguntas": [
+      "2024-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los electrodos de membrana cristalina no son metálicos.",
+     "preguntas": [
+      "2020-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error alcalino o de sodio aparece a pH muy básico: el electrodo responde al Na⁺ como si fuera H⁺.",
+     "preguntas": [
+      "2020-030",
+      "2015-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial de unión líquida nace en el contacto de dos disoluciones de electrolitos. Hay celdas sin unión, si comparten electrolito.",
+     "preguntas": [
+      "2020-032",
+      "2018-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El puente salino cierra el circuito con migración de iones. El electrodo combinado de pH tiene uno.",
+     "preguntas": [
+      "2019-205",
+      "2018-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial se relaciona con la energía libre. Baja si un ligando compleja la forma oxidada.",
+     "preguntas": [
+      "2018-021",
+      "2022-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En culombimetría, el valorante se genera por electrólisis y se controla la corriente.",
+     "preguntas": [
+      "2015-054",
+      "2014-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Segunda ley de Faraday: la masa depositada es proporcional al peso equivalente.",
+     "preguntas": [
+      "2019-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la redisolución potenciométrica, la reoxidación se hace con un agente oxidante.",
+     "preguntas": [
+      "2015-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ultramicroelectrodos se pueden usar en medios resistivos, porque su producto iR es pequeño e independiente del radio en estado estacionario.",
+     "preguntas": [
+      "2020-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conductividad límite de un electrolito es la suma de las de sus iones.",
+     "preguntas": [
+      "2018-002"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clases de electrodos",
+     "puntos": [
+      "Primera clase: metal con su catión. Segunda: metal con una sal insoluble suya, como Ag/AgCl. Inerte o redox: platino.",
+      "Membrana de vidrio: selectiva a H⁺; la de LaF₃, selectiva a F⁻."
+     ]
+    },
+    {
+     "titulo": "Errores del electrodo de vidrio",
+     "puntos": [
+      "Error ácido: a pH menor de 0,5 da un valor más alto que el real. Error alcalino: da un valor más bajo que el real.",
+      "La respuesta ideal es de 59 mV por unidad de pH a 25 °C."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué pH aparece el error de sodio?",
+     "r": "A pH muy alcalino."
+    },
+    {
+     "p": "¿Qué clase de electrodo es Ag/AgCl?",
+     "r": "De segunda clase."
+    },
+    {
+     "p": "¿Cuánto responde un electrodo de vidrio por unidad de pH?",
+     "r": "59 mV a 25 °C."
+    },
+    {
+     "p": "¿Cómo se añade el valorante en culombimetría?",
+     "r": "Se genera por electrólisis."
+    },
+    {
+     "p": "¿Qué sal contiene el electrodo de calomelanos?",
+     "r": "Hg₂Cl₂."
+    },
+    {
+     "p": "¿Qué mueve la carga en un puente salino?",
+     "r": "La migración de iones."
+    }
+   ]
+  },
+  {
+   "id": "quimica_analitica-10",
+   "nombre": "Separaciones: extracción y fundamentos de cromatografía",
+   "resumen": "Coeficiente de distribución, fuerza eluyente y eficacia de columna.",
+   "hechos": [
+    {
+     "texto": "Un ácido orgánico se extrae mejor a pH muy ácido, en su forma neutra.",
+     "preguntas": [
+      "2017-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fracción extraída no depende de la concentración inicial. Aumenta con el volumen de fase orgánica.",
+     "preguntas": [
+      "2017-059",
+      "2018-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La extracción en fase sólida preconcentra muestras de gran volumen.",
+     "preguntas": [
+      "2014-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de distribución informa del reparto de fármacos y contaminantes entre agua y un disolvente orgánico.",
+     "preguntas": [
+      "2015-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un coeficiente de distribución de 1 indica reparto igual entre las dos fases.",
+     "preguntas": [
+      "2024-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En adsorción (fase normal), la fuerza eluyente crece con la polaridad de la fase móvil.",
+     "preguntas": [
+      "2018-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En fase inversa, crece con el contenido en disolvente orgánico.",
+     "preguntas": [
+      "2018-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficacia crece con el número de platos teóricos.",
+     "preguntas": [
+      "2018-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Altura de plato: H = σ²/x.",
+     "preguntas": [
+      "2020-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de difusión influye más en gases que en líquidos.",
+     "preguntas": [
+      "2018-013"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Extracción",
+     "puntos": [
+      "Varias extracciones con volúmenes pequeños extraen más que una sola con el volumen total.",
+      "Una base débil se extrae mejor a pH básico."
+     ]
+    },
+    {
+     "titulo": "Cromatografía",
+     "puntos": [
+      "N = 16·(t_R/W)² = 5,54·(t_R/W½)². H = L/N.",
+      "Van Deemter: H = A + B/u + C·u. B es la difusión longitudinal, que importa sobre todo en gases.",
+      "Resolución: Rs ≥ 1,5 indica separación completa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿A qué pH se extrae mejor un ácido débil?",
+     "r": "A pH menor que su pKa."
+    },
+    {
+     "p": "¿Qué aumenta la fuerza eluyente en fase inversa?",
+     "r": "Más disolvente orgánico."
+    },
+    {
+     "p": "¿Qué relación da la altura de plato con la banda?",
+     "r": "H = σ²/x."
+    },
+    {
+     "p": "¿Qué resolución indica separación completa?",
+     "r": "1,5."
+    },
+    {
+     "p": "¿Es mejor una extracción grande o varias pequeñas?",
+     "r": "Varias pequeñas."
+    }
+   ]
+  },
+  {
+   "id": "quimica_analitica-11",
+   "nombre": "Muestra, análisis cualitativo y espectrofotometría básica",
+   "resumen": "Tratamiento previo de la muestra, reacciones de identificación y límites de la ley de Beer.",
+   "hechos": [
+    {
+     "texto": "Para trazas inorgánicas en matriz orgánica se calcina la muestra entre 400 y 700 °C.",
+     "preguntas": [
+      "2014-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tejidos se guardan congelados a −20 °C para analizar volátiles.",
+     "preguntas": [
+      "2024-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis cualitativo clásico provoca en la sustancia un cambio fácil de observar.",
+     "preguntas": [
+      "2026-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La materia orgánica fija deja al calentar un residuo negro insoluble en ácido.",
+     "preguntas": [
+      "2026-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ley de Beer se aplica, en general, hasta 0,01 M. Es falso que falle en disoluciones diluidas.",
+     "preguntas": [
+      "2026-105",
+      "2023-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de absorción molar se mide en M⁻¹·cm⁻¹. Depende de la longitud de onda y del disolvente.",
+     "preguntas": [
+      "2014-228",
+      "2015-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de las variaciones continuas (Job) da la estequiometría de un complejo.",
+     "preguntas": [
+      "2015-065"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tratamiento",
+     "puntos": [
+      "Vía seca: calcinación en mufla; se pueden perder elementos volátiles como Hg, As o Cd. Vía húmeda: ácidos oxidantes, a menudo con microondas.",
+      "El Hg y el As piden digestión en recipiente cerrado."
+     ]
+    },
+    {
+     "titulo": "Ley de Beer",
+     "puntos": [
+      "A = ε·b·c = −log T. La absorbancia es aditiva para varias especies.",
+      "Desviaciones: concentración alta, equilibrios químicos, radiación policromática y luz parásita.",
+      "En el método de Job, la absorbancia es máxima en la fracción molar que coincide con la estequiometría."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Hasta qué concentración vale la ley de Beer?",
+     "r": "Hasta 0,01 M, más o menos."
+    },
+    {
+     "p": "¿Qué unidades tiene ε?",
+     "r": "M⁻¹·cm⁻¹."
+    },
+    {
+     "p": "¿Para qué sirve el método de Job?",
+     "r": "Para hallar la estequiometría de un complejo."
+    },
+    {
+     "p": "¿Qué inconveniente tiene la vía seca?",
+     "r": "Se pierden elementos volátiles."
+    },
+    {
+     "p": "¿Cómo se guarda un tejido para analizar volátiles?",
+     "r": "Congelado a −20 °C."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2026-094": "quimica_analitica-01",
+  "2024-139": "quimica_analitica-01",
+  "2019-152": "quimica_analitica-01",
+  "2014-067": "quimica_analitica-01",
+  "2026-128": "quimica_analitica-01",
+  "2023-005": "quimica_analitica-01",
+  "2017-071": "quimica_analitica-01",
+  "2018-019": "quimica_analitica-01",
+  "2025-131": "quimica_analitica-01",
+  "2021-107": "quimica_analitica-01",
+  "2023-022": "quimica_analitica-01",
+  "2019-190": "quimica_analitica-01",
+  "2026-091": "quimica_analitica-02",
+  "2025-156": "quimica_analitica-02",
+  "2020-012": "quimica_analitica-02",
+  "2019-180": "quimica_analitica-02",
+  "2025-144": "quimica_analitica-02",
+  "2024-147": "quimica_analitica-02",
+  "2023-024": "quimica_analitica-02",
+  "2026-129": "quimica_analitica-02",
+  "2026-101": "quimica_analitica-02",
+  "2022-107": "quimica_analitica-02",
+  "2022-205": "quimica_analitica-02",
+  "2026-106": "quimica_analitica-02",
+  "2026-115": "quimica_analitica-02",
+  "2020-015": "quimica_analitica-02",
+  "2024-140": "quimica_analitica-02",
+  "2026-092": "quimica_analitica-02",
+  "2026-095": "quimica_analitica-02",
+  "2022-091": "quimica_analitica-02",
+  "2015-060": "quimica_analitica-02",
+  "2021-184": "quimica_analitica-02",
+  "2024-121": "quimica_analitica-03",
+  "2023-102": "quimica_analitica-03",
+  "2021-157": "quimica_analitica-03",
+  "2023-003": "quimica_analitica-03",
+  "2022-081": "quimica_analitica-03",
+  "2020-185": "quimica_analitica-03",
+  "2022-085": "quimica_analitica-03",
+  "2017-048": "quimica_analitica-03",
+  "2023-006": "quimica_analitica-03",
+  "2022-086": "quimica_analitica-03",
+  "2022-083": "quimica_analitica-03",
+  "2014-025": "quimica_analitica-03",
+  "2026-210": "quimica_analitica-03",
+  "2022-095": "quimica_analitica-03",
+  "2025-133": "quimica_analitica-03",
+  "2026-086": "quimica_analitica-04",
+  "2021-127": "quimica_analitica-04",
+  "2025-138": "quimica_analitica-04",
+  "2024-155": "quimica_analitica-04",
+  "2018-045": "quimica_analitica-04",
+  "2026-130": "quimica_analitica-04",
+  "2017-067": "quimica_analitica-04",
+  "2016-069": "quimica_analitica-04",
+  "2025-140": "quimica_analitica-04",
+  "2016-037": "quimica_analitica-04",
+  "2015-070": "quimica_analitica-04",
+  "2022-090": "quimica_analitica-05",
+  "2023-002": "quimica_analitica-05",
+  "2015-075": "quimica_analitica-05",
+  "2025-118": "quimica_analitica-05",
+  "2021-122": "quimica_analitica-05",
+  "2022-105": "quimica_analitica-05",
+  "2019-155": "quimica_analitica-05",
+  "2015-047": "quimica_analitica-05",
+  "2021-123": "quimica_analitica-05",
+  "2014-032": "quimica_analitica-05",
+  "2016-047": "quimica_analitica-05",
+  "2016-041": "quimica_analitica-05",
+  "2026-108": "quimica_analitica-06",
+  "2016-070": "quimica_analitica-06",
+  "2024-132": "quimica_analitica-06",
+  "2018-233": "quimica_analitica-06",
+  "2026-127": "quimica_analitica-06",
+  "2015-052": "quimica_analitica-06",
+  "2014-028": "quimica_analitica-06",
+  "2016-063": "quimica_analitica-06",
+  "2018-232": "quimica_analitica-06",
+  "2020-031": "quimica_analitica-06",
+  "2017-038": "quimica_analitica-06",
+  "2026-116": "quimica_analitica-06",
+  "2015-063": "quimica_analitica-06",
+  "2015-071": "quimica_analitica-07",
+  "2017-077": "quimica_analitica-07",
+  "2019-148": "quimica_analitica-07",
+  "2023-001": "quimica_analitica-07",
+  "2025-116": "quimica_analitica-07",
+  "2022-106": "quimica_analitica-07",
+  "2024-154": "quimica_analitica-07",
+  "2016-068": "quimica_analitica-07",
+  "2025-141": "quimica_analitica-07",
+  "2018-234": "quimica_analitica-07",
+  "2020-025": "quimica_analitica-07",
+  "2016-044": "quimica_analitica-07",
+  "2015-050": "quimica_analitica-07",
+  "2022-114": "quimica_analitica-07",
+  "2024-141": "quimica_analitica-07",
+  "2025-154": "quimica_analitica-07",
+  "2026-131": "quimica_analitica-07",
+  "2022-101": "quimica_analitica-07",
+  "2014-026": "quimica_analitica-07",
+  "2021-130": "quimica_analitica-08",
+  "2019-172": "quimica_analitica-08",
+  "2026-109": "quimica_analitica-08",
+  "2023-007": "quimica_analitica-08",
+  "2021-110": "quimica_analitica-08",
+  "2020-009": "quimica_analitica-08",
+  "2022-120": "quimica_analitica-08",
+  "2015-010": "quimica_analitica-08",
+  "2025-139": "quimica_analitica-08",
+  "2023-009": "quimica_analitica-08",
+  "2024-204": "quimica_analitica-08",
+  "2023-016": "quimica_analitica-08",
+  "2015-068": "quimica_analitica-08",
+  "2015-051": "quimica_analitica-08",
+  "2019-220": "quimica_analitica-09",
+  "2015-066": "quimica_analitica-09",
+  "2018-003": "quimica_analitica-09",
+  "2015-045": "quimica_analitica-09",
+  "2015-041": "quimica_analitica-09",
+  "2024-138": "quimica_analitica-09",
+  "2020-027": "quimica_analitica-09",
+  "2020-030": "quimica_analitica-09",
+  "2015-061": "quimica_analitica-09",
+  "2020-032": "quimica_analitica-09",
+  "2018-020": "quimica_analitica-09",
+  "2019-205": "quimica_analitica-09",
+  "2018-029": "quimica_analitica-09",
+  "2018-021": "quimica_analitica-09",
+  "2022-110": "quimica_analitica-09",
+  "2015-054": "quimica_analitica-09",
+  "2014-040": "quimica_analitica-09",
+  "2019-211": "quimica_analitica-09",
+  "2015-232": "quimica_analitica-09",
+  "2020-026": "quimica_analitica-09",
+  "2018-002": "quimica_analitica-09",
+  "2017-065": "quimica_analitica-10",
+  "2017-059": "quimica_analitica-10",
+  "2018-039": "quimica_analitica-10",
+  "2014-055": "quimica_analitica-10",
+  "2015-023": "quimica_analitica-10",
+  "2024-151": "quimica_analitica-10",
+  "2018-018": "quimica_analitica-10",
+  "2018-035": "quimica_analitica-10",
+  "2018-011": "quimica_analitica-10",
+  "2020-028": "quimica_analitica-10",
+  "2018-013": "quimica_analitica-10",
+  "2014-047": "quimica_analitica-11",
+  "2024-208": "quimica_analitica-11",
+  "2026-117": "quimica_analitica-11",
+  "2026-204": "quimica_analitica-11",
+  "2026-105": "quimica_analitica-11",
+  "2023-019": "quimica_analitica-11",
+  "2014-228": "quimica_analitica-11",
+  "2015-043": "quimica_analitica-11",
+  "2015-065": "quimica_analitica-11"
+ }
+}

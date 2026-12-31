@@ -1,0 +1,2924 @@
+{
+ "asig": "fisicoquimica",
+ "temas": [
+  {
+   "id": "fisicoquimica-01",
+   "nombre": "Orden de reacción, ecuación de velocidad y vida media",
+   "resumen": "Reconocer el orden por su gráfica, sus unidades o su semivida. Es el tema de cálculo más constante de Fisicoquímica.",
+   "hechos": [
+    {
+     "texto": "En primer orden, la vida media no depende de la concentración inicial.",
+     "preguntas": [
+      "2020-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En segundo orden, la vida media es inversamente proporcional a la concentración inicial.",
+     "preguntas": [
+      "2021-144",
+      "2024-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En primer orden, ln([A]₀/[A]) frente al tiempo es una recta.",
+     "preguntas": [
+      "2024-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si 1/[A] frente al tiempo es una recta, el orden es 2.",
+     "preguntas": [
+      "2026-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Unidades de k: s⁻¹ en primer orden; L·mol⁻¹·s⁻¹ en segundo; mol·L⁻¹·s⁻¹ en orden cero.",
+     "preguntas": [
+      "2026-157",
+      "2022-048",
+      "2022-069",
+      "2020-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si v = k[A][B][C], el orden es 3 y k tiene unidades de M⁻²·s⁻¹.",
+     "preguntas": [
+      "2023-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las desintegraciones radiactivas son de orden uno.",
+     "preguntas": [
+      "2020-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de velocidad se obtiene con medidas cinéticas, no de la estequiometría. Permite calcular la velocidad a cualquier composición.",
+     "preguntas": [
+      "2014-019",
+      "2019-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El método de las velocidades iniciales da los órdenes parciales.",
+     "preguntas": [
+      "2021-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una reacción elemental 2A → B, el orden y la molecularidad valen 2.",
+     "preguntas": [
+      "2025-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con orden 2 en A, para triplicar la velocidad se multiplica [A] por √3.",
+     "preguntas": [
+      "2020-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de NO con H₂ a 1280 °C tiene orden global 3.",
+     "preguntas": [
+      "2026-144"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ecuaciones integradas",
+     "puntos": [
+      "Orden 0: [A] = [A]₀ − kt; semivida [A]₀/2k.",
+      "Orden 1: ln[A] = ln[A]₀ − kt; semivida ln 2/k.",
+      "Orden 2: 1/[A] = 1/[A]₀ + kt; semivida 1/(k[A]₀)."
+     ]
+    },
+    {
+     "titulo": "Trucos",
+     "puntos": [
+      "Unidades generales de k: (concentración)¹⁻ⁿ · tiempo⁻¹, donde n es el orden.",
+      "Tras 10 semividas queda cerca del 0,1 % del reactivo en primer orden."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué orden tiene una semivida independiente de la concentración?",
+     "r": "El primero."
+    },
+    {
+     "p": "¿Qué unidades tiene k en segundo orden?",
+     "r": "M⁻¹·s⁻¹."
+    },
+    {
+     "p": "¿Qué gráfica es recta en segundo orden?",
+     "r": "1/[A] frente al tiempo."
+    },
+    {
+     "p": "¿Qué orden tiene la desintegración radiactiva?",
+     "r": "El primero."
+    },
+    {
+     "p": "¿Cómo se obtienen los órdenes parciales?",
+     "r": "Con el método de las velocidades iniciales."
+    },
+    {
+     "p": "¿Se deduce el orden de la ecuación ajustada?",
+     "r": "No, se mide."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-02",
+   "nombre": "Mecanismos de reacción",
+   "resumen": "Etapa lenta, intermedios y aproximación del estado estacionario.",
+   "hechos": [
+    {
+     "texto": "La etapa determinante de la velocidad es la más lenta.",
+     "preguntas": [
+      "2025-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la primera etapa es la lenta, la ecuación de velocidad es la de esa etapa: v = k[H₂][ICl].",
+     "preguntas": [
+      "2023-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estado estacionario se aplica a intermedios cuya concentración es casi constante.",
+     "preguntas": [
+      "2022-073",
+      "2025-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En A → B → C, la concentración de B sube hasta un máximo y después baja.",
+     "preguntas": [
+      "2020-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un mecanismo puede incluir intermedios que no son reactivos ni productos.",
+     "preguntas": [
+      "2015-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si k = k₁k₂/k₋₁, la energía de activación es E₁ − E₋₁ + E₂.",
+     "preguntas": [
+      "2022-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los métodos de relajación miden constantes al perturbar un equilibrio.",
+     "preguntas": [
+      "2023-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reactivos, productos e intermedios son mínimos de la superficie de energía potencial.",
+     "preguntas": [
+      "2023-091"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conceptos",
+     "puntos": [
+      "El estado de transición es un máximo a lo largo de la coordenada de reacción; no se puede aislar.",
+      "La suma de las etapas elementales debe dar la reacción global."
+     ]
+    },
+    {
+     "titulo": "Aproximaciones",
+     "puntos": [
+      "Preequilibrio: una etapa rápida y reversible antes de la lenta.",
+      "Los saltos de temperatura o de presión son métodos de relajación para reacciones muy rápidas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué etapa fija la velocidad?",
+     "r": "La más lenta."
+    },
+    {
+     "p": "¿A qué especies se aplica el estado estacionario?",
+     "r": "A los intermedios."
+    },
+    {
+     "p": "¿Cómo evoluciona B en A → B → C?",
+     "r": "Sube hasta un máximo y baja."
+    },
+    {
+     "p": "¿Un intermedio es un mínimo o un máximo de energía?",
+     "r": "Un mínimo."
+    },
+    {
+     "p": "¿Para qué sirve un método de relajación?",
+     "r": "Para medir constantes de reacciones rápidas."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-03",
+   "nombre": "Arrhenius, estado de transición y catálisis",
+   "resumen": "Efecto de la temperatura y del catalizador sobre la velocidad.",
+   "hechos": [
+    {
+     "texto": "Ecuación de Arrhenius: k = A·exp(−Ea/RT). La constante aumenta con la temperatura.",
+     "preguntas": [
+      "2024-177",
+      "2025-186",
+      "2015-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con una energía de activación alta, k depende mucho de la temperatura.",
+     "preguntas": [
+      "2022-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la energía de activación es casi cero, k no depende de la temperatura. Ocurre al recombinarse radicales.",
+     "preguntas": [
+      "2023-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un catalizador reduce la energía de activación y no cambia la entalpía de reacción.",
+     "preguntas": [
+      "2024-190",
+      "2020-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con catalizador, k es mayor que sin él, y el catalizador se recupera al final.",
+     "preguntas": [
+      "2024-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la barrera directa es mayor que la inversa, la reacción directa es endotérmica.",
+     "preguntas": [
+      "2025-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una reacción favorable puede ser lenta si su barrera es grande. Por eso el NO₂ no revierte con rapidez.",
+     "preguntas": [
+      "2025-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La descomposición del H₂O₂ necesita un catalizador para ser rápida.",
+     "preguntas": [
+      "2022-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de Eyring da la entalpía y la entropía de activación.",
+     "preguntas": [
+      "2024-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de probabilidad de la teoría de colisiones se relaciona con la entropía de formación del complejo activado.",
+     "preguntas": [
+      "2026-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía libre de activación es la que falta para llegar al estado de transición.",
+     "preguntas": [
+      "2014-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla da por incorrecto expresar la velocidad de una reacción con catalizador sólido en mol·s⁻¹·m⁻³.",
+     "preguntas": [
+      "2022-043"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cálculo",
+     "puntos": [
+      "ln(k₂/k₁) = (Ea/R)·(1/T₁ − 1/T₂).",
+      "La pendiente de ln k frente a 1/T es −Ea/R; la ordenada en el origen es ln A."
+     ]
+    },
+    {
+     "titulo": "Catálisis",
+     "puntos": [
+      "Un catalizador acelera por igual la reacción directa y la inversa: no cambia el equilibrio.",
+      "En la catálisis heterogénea, el reactivo se quimiadsorbe; la velocidad se refiere a la superficie o a la masa del sólido."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué representa la pendiente de ln k frente a 1/T?",
+     "r": "−Ea/R."
+    },
+    {
+     "p": "¿Cambia un catalizador la constante de equilibrio?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué magnitudes da la ecuación de Eyring?",
+     "r": "La entalpía y la entropía de activación."
+    },
+    {
+     "p": "¿Qué reacción es más sensible a T, la de Ea alta o baja?",
+     "r": "La de Ea alta."
+    },
+    {
+     "p": "Si Ea directa > Ea inversa, ¿cómo es la reacción?",
+     "r": "Endotérmica."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-04",
+   "nombre": "Constante de equilibrio y energía de Gibbs",
+   "resumen": "Relación entre K, Q, ΔG y temperatura. Se pregunta con definiciones y con pares de valores.",
+   "hechos": [
+    {
+     "texto": "En el equilibrio, ΔG = 0. En A ⇌ 2B se cumple μ(A) = 2μ(B).",
+     "preguntas": [
+      "2016-161",
+      "2019-079",
+      "2020-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante se calcula con ΔG° y la temperatura.",
+     "preguntas": [
+      "2018-016",
+      "2016-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En gases ideales, la constante estándar solo depende de la temperatura.",
+     "preguntas": [
+      "2014-012",
+      "2020-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la reacción es exotérmica, K baja al calentar. Si es endotérmica, sube.",
+     "preguntas": [
+      "2020-162",
+      "2023-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si ΔG° y ΔH° son positivas, K es menor que 1 y crece con la temperatura.",
+     "preguntas": [
+      "2024-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si Q es menor que K, ΔG es negativa y la reacción avanza. Si Q es mayor, retrocede.",
+     "preguntas": [
+      "2021-155",
+      "2023-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al aumentar igual todas las concentraciones hay que recalcular Q. En C + H₂O ⇌ CO + H₂ se formaron más productos.",
+     "preguntas": [
+      "2023-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una reacción exergónica es espontánea.",
+     "preguntas": [
+      "2014-227"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ecuaciones",
+     "puntos": [
+      "ΔG° = −RT ln K. ΔG = ΔG° + RT ln Q.",
+      "Van't Hoff: d ln K/dT = ΔH°/RT²."
+     ]
+    },
+    {
+     "titulo": "Trampas",
+     "puntos": [
+      "Los sólidos y líquidos puros no aparecen en K.",
+      "ΔG° informa de K; quien decide el sentido en cada momento es ΔG.",
+      "Kp = Kc·(RT)^Δn, con Δn de moles de gas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale ΔG en el equilibrio?",
+     "r": "Cero."
+    },
+    {
+     "p": "¿Qué pasa con K de una exotérmica al calentar?",
+     "r": "Baja."
+    },
+    {
+     "p": "¿Hacia dónde va la reacción si Q > K?",
+     "r": "Hacia los reactivos."
+    },
+    {
+     "p": "¿Qué relación une ΔG° y K?",
+     "r": "ΔG° = −RT ln K."
+    },
+    {
+     "p": "¿De qué depende K en gases ideales?",
+     "r": "Solo de la temperatura."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-05",
+   "nombre": "Principio de Le Châtelier",
+   "resumen": "Cómo responde un equilibrio a cambios de temperatura, presión y composición.",
+   "hechos": [
+    {
+     "texto": "Al calentar un equilibrio exotérmico se favorecen los reactivos. En 2 SO₂ + O₂ ⇌ 2 SO₃ se favorece SO₂.",
+     "preguntas": [
+      "2020-156",
+      "2023-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al enfriar, el equilibrio va hacia el sentido exotérmico.",
+     "preguntas": [
+      "2015-002"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al comprimir, va hacia el lado con menos moles de gas.",
+     "preguntas": [
+      "2025-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Añadir un gas inerte a volumen y temperatura constantes no cambia el equilibrio.",
+     "preguntas": [
+      "2020-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Retirar un producto, por ejemplo al quemar el metano, desplaza el equilibrio hacia los productos.",
+     "preguntas": [
+      "2020-163"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Matices",
+     "puntos": [
+      "Solo la temperatura cambia el valor de K; presión y composición cambian Q.",
+      "A presión constante, el gas inerte equivale a una dilución y favorece el lado con más moles.",
+      "Si hay los mismos moles de gas a ambos lados, la presión no influye."
+     ]
+    },
+    {
+     "titulo": "Aplicación",
+     "puntos": [
+      "Síntesis de amoníaco: 4 moles pasan a 2 y es exotérmica; favorecen el rendimiento la presión alta y la temperatura baja.",
+      "En la industria se usa una temperatura media, porque a baja temperatura la reacción es muy lenta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué hace un gas inerte a volumen constante?",
+     "r": "Nada, si los gases son ideales."
+    },
+    {
+     "p": "¿Hacia dónde va un equilibrio al comprimir?",
+     "r": "Hacia donde hay menos moles de gas."
+    },
+    {
+     "p": "¿Qué factor cambia K?",
+     "r": "Solo la temperatura."
+    },
+    {
+     "p": "¿Qué favorece el calor en una exotérmica?",
+     "r": "Los reactivos."
+    },
+    {
+     "p": "¿Qué pasa al retirar un producto?",
+     "r": "Se forma más producto."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-06",
+   "nombre": "Primer principio y termoquímica",
+   "resumen": "Calor, trabajo, entalpía, leyes de Hess y de Kirchhoff y calores de cambio de estado.",
+   "hechos": [
+    {
+     "texto": "La entalpía es H = U + PV y es una función de estado.",
+     "preguntas": [
+      "2018-032",
+      "2023-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A volumen constante, y sin otro trabajo, ΔU es igual al calor.",
+     "preguntas": [
+      "2020-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la energía de un sistema cerrado se conserve: puede intercambiar calor y trabajo.",
+     "preguntas": [
+      "2026-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ley de Hess: la entalpía de un proceso es la suma de las de sus etapas.",
+     "preguntas": [
+      "2026-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ley de Kirchhoff: con las capacidades caloríficas se pasa la entalpía de una temperatura a otra.",
+     "preguntas": [
+      "2019-170",
+      "2023-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Calor estándar de formación: entalpía al formar un mol de compuesto desde sus elementos.",
+     "preguntas": [
+      "2023-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La entalpía de sublimación del yodo es la de formación de I₂ gas.",
+     "preguntas": [
+      "2023-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Energía reticular: cambio al formar un mol de sólido desde los iones gaseosos.",
+     "preguntas": [
+      "2015-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Calor de fusión = calor de sublimación − calor de vaporización.",
+     "preguntas": [
+      "2022-049",
+      "2022-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una reacción exotérmica en condiciones adiabáticas calienta los productos.",
+     "preguntas": [
+      "2023-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "ΔU = ΔH − PΔV. Con ΔH = −566,0 kJ y PΔV = −2,5 kJ, ΔU = −563,5 kJ.",
+     "preguntas": [
+      "2023-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trabajo a presión constante es −PΔV: 10 atm por 10 L son 1,0·10⁴ J.",
+     "preguntas": [
+      "2022-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un proceso adiabático no queda fija ninguna de las variables P, V y T.",
+     "preguntas": [
+      "2024-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una propiedad intensiva no depende de la cantidad de materia.",
+     "preguntas": [
+      "2024-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fundir es endotérmico y solidificar, exotérmico.",
+     "preguntas": [
+      "2022-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sodio reduce el agua a hidrógeno en una reacción muy exotérmica.",
+     "preguntas": [
+      "2014-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Que NaOH caliente el agua al disolverse indica ΔH negativa y ΔS positiva.",
+     "preguntas": [
+      "2025-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un sistema aislado la energía interna es constante. Es una forma del primer principio.",
+     "preguntas": [
+      "2017-014"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Magnitudes",
+     "puntos": [
+      "Criterio IUPAC: w es positivo si el entorno trabaja sobre el sistema. ΔU = q + w.",
+      "Son funciones de estado U, H, S y G; no lo son el calor ni el trabajo.",
+      "La entalpía de formación de un elemento en su estado estándar vale cero."
+     ]
+    },
+    {
+     "titulo": "Cálculo",
+     "puntos": [
+      "ΔH°(reacción) = Σ ΔH°f(productos) − Σ ΔH°f(reactivos).",
+      "1 atm·L equivale a 101,3 J."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se define la entalpía?",
+     "r": "H = U + PV."
+    },
+    {
+     "p": "¿Qué ley permite sumar entalpías de etapas?",
+     "r": "La de Hess."
+    },
+    {
+     "p": "¿Qué ley corrige la entalpía con la temperatura?",
+     "r": "La de Kirchhoff."
+    },
+    {
+     "p": "¿Qué calor equivale a ΔU?",
+     "r": "El calor a volumen constante."
+    },
+    {
+     "p": "¿Son el calor y el trabajo funciones de estado?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cómo se obtiene el calor de fusión?",
+     "r": "Sublimación menos vaporización."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-07",
+   "nombre": "Entropía y energía libre: criterios de espontaneidad",
+   "resumen": "Segundo principio y signo de ΔG según temperatura, entalpía y entropía.",
+   "hechos": [
+    {
+     "texto": "La entropía de un sistema aislado no puede disminuir. En un proceso espontáneo irreversible aumenta.",
+     "preguntas": [
+      "2024-167",
+      "2020-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un aumento de entropía implica más desorden, mayor si ocurre a baja temperatura.",
+     "preguntas": [
+      "2016-002",
+      "2018-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A temperatura y presión constantes, el proceso es espontáneo si ΔG es negativa.",
+     "preguntas": [
+      "2023-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "G = H − TS. Depende de la entalpía, la temperatura y la entropía.",
+     "preguntas": [
+      "2024-182",
+      "2026-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "ΔG es el trabajo máximo distinto del de expansión, a temperatura y presión constantes.",
+     "preguntas": [
+      "2025-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A temperatura y volumen constantes, el equilibrio es el mínimo de la energía de Helmholtz.",
+     "preguntas": [
+      "2023-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hielo a 0 °C y 1 atm está en equilibrio: ΔG es cero.",
+     "preguntas": [
+      "2023-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si ΔH < 0 y ΔS > 0, la reacción es espontánea a cualquier temperatura.",
+     "preguntas": [
+      "2021-172",
+      "2025-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mezcla de gases ideales o de líquidos ideales es siempre espontánea: ΔG de mezcla es negativa.",
+     "preguntas": [
+      "2025-196",
+      "2021-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La descomposición de NH₄Cl sólido en dos gases aumenta la entropía.",
+     "preguntas": [
+      "2024-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al duplicar el volumen de un mol de gas ideal a temperatura constante, ΔS = R ln 2.",
+     "preguntas": [
+      "2025-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adsorción espontánea es exotérmica, porque reduce la entropía.",
+     "preguntas": [
+      "2021-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los seres vivos acoplan una reacción endergónica a otra exergónica con un intermediario común.",
+     "preguntas": [
+      "2019-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidrólisis del ATP tiene un ΔG°' de unas −7 kcal/mol.",
+     "preguntas": [
+      "2014-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos gases que intercambian calor y trabajo están en equilibrio si igualan temperatura y presión.",
+     "preguntas": [
+      "2022-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gas disuelto en el cava escapa antes en una copa caliente, porque disolverlo es exotérmico.",
+     "preguntas": [
+      "2022-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una entropía de transición es la entalpía de transición dividida por su temperatura.",
+     "preguntas": [
+      "2017-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A presión constante, el cambio de entropía al calentar es la integral de C_P/T.",
+     "preguntas": [
+      "2024-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En equilibrio, a temperatura y volumen constantes, la variación de la energía de Helmholtz es cero.",
+     "preguntas": [
+      "2025-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla de 2020 enuncia el segundo principio para un sistema «cerrado». Lo correcto es «aislado».",
+     "preguntas": [
+      "2020-171"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Los cuatro casos",
+     "puntos": [
+      "ΔH < 0 y ΔS < 0: espontánea a baja temperatura.",
+      "ΔH > 0 y ΔS > 0: espontánea a alta temperatura.",
+      "ΔH > 0 y ΔS < 0: nunca es espontánea."
+     ]
+    },
+    {
+     "titulo": "Tercer principio",
+     "puntos": [
+      "La entropía de un cristal perfecto es cero a 0 K."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo es espontáneo un proceso a T y P constantes?",
+     "r": "Cuando ΔG es negativa."
+    },
+    {
+     "p": "¿Qué función se minimiza a T y V constantes?",
+     "r": "La de Helmholtz."
+    },
+    {
+     "p": "¿Cuánto vale ΔS al duplicar el volumen de un gas ideal?",
+     "r": "R ln 2 por mol."
+    },
+    {
+     "p": "¿Qué caso es siempre espontáneo?",
+     "r": "ΔH negativa y ΔS positiva."
+    },
+    {
+     "p": "¿Cuánto vale ΔG al fundir hielo a 0 °C y 1 atm?",
+     "r": "Cero."
+    },
+    {
+     "p": "¿Cómo es ΔH en una adsorción espontánea?",
+     "r": "Negativa."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-08",
+   "nombre": "Gases ideales y reales",
+   "resumen": "Velocidades moleculares, procesos de un gas ideal y desviaciones de la idealidad.",
+   "hechos": [
+    {
+     "texto": "Un gas real se acerca al ideal a baja presión y alta temperatura.",
+     "preguntas": [
+      "2020-164",
+      "2020-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de compresión Z vale 1 en un gas ideal.",
+     "preguntas": [
+      "2025-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A presiones medias y bajas dominan las atracciones y Z es menor que 1.",
+     "preguntas": [
+      "2019-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la fugacidad supera a la presión, dominan las repulsiones.",
+     "preguntas": [
+      "2020-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las desviaciones se deben a las fuerzas intermoleculares.",
+     "preguntas": [
+      "2022-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al subir la temperatura, la velocidad más probable aumenta y menos moléculas la tienen.",
+     "preguntas": [
+      "2019-164",
+      "2023-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía cinética media por molécula es (3/2)k_B·T.",
+     "preguntas": [
+      "2022-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un gas ideal monoatómico tiene C_P = 5R/2.",
+     "preguntas": [
+      "2024-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la expansión libre adiabática de un gas ideal la temperatura no cambia.",
+     "preguntas": [
+      "2024-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la expansión adiabática reversible la temperatura siempre baja.",
+     "preguntas": [
+      "2025-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual presión y temperatura, todos los gases ideales tienen el mismo número de moléculas por volumen.",
+     "preguntas": [
+      "2020-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una ecuación de estado relaciona las variables de estado de un sistema.",
+     "preguntas": [
+      "2023-085"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Capacidades caloríficas",
+     "puntos": [
+      "C_P − C_V = R. Monoatómico: C_V = 3R/2; diatómico: C_V = 5R/2 a temperatura ambiente."
+     ]
+    },
+    {
+     "titulo": "Gas real",
+     "puntos": [
+      "Van der Waals: a corrige las atracciones y b, el volumen propio de las moléculas.",
+      "La temperatura de Boyle es aquella en la que Z ≈ 1 en un intervalo amplio de presiones.",
+      "Velocidades: más probable < media < cuadrática media."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale Z en un gas ideal?",
+     "r": "1."
+    },
+    {
+     "p": "¿Cuándo se comporta un gas como ideal?",
+     "r": "A baja presión y alta temperatura."
+    },
+    {
+     "p": "¿Qué indica Z < 1?",
+     "r": "Que dominan las atracciones."
+    },
+    {
+     "p": "¿Cambia T en la expansión libre de un gas ideal?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cuánto vale C_P de un gas monoatómico?",
+     "r": "5R/2."
+    },
+    {
+     "p": "¿Qué corrige b en Van der Waals?",
+     "r": "El volumen propio de las moléculas."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-09",
+   "nombre": "Diagramas de fases de sustancias puras",
+   "resumen": "Punto triple, punto crítico, Clausius-Clapeyron y regla de las fases. Es uno de los temas más preguntados.",
+   "hechos": [
+    {
+     "texto": "Un líquido hierve cuando su presión de vapor iguala a la presión externa. Si sube la presión, sube la temperatura de ebullición.",
+     "preguntas": [
+      "2026-146",
+      "2019-154",
+      "2022-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El punto triple marca la presión más baja a la que puede existir el líquido.",
+     "preguntas": [
+      "2021-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La curva líquido-vapor va del punto triple al punto crítico.",
+     "preguntas": [
+      "2016-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por encima de la temperatura crítica, un gas no se licúa por presión. En el CO₂ es 31 °C.",
+     "preguntas": [
+      "2020-150",
+      "2024-163",
+      "2022-078",
+      "2020-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El punto crítico es invariante. La isoterma crítica tiene en él una inflexión.",
+     "preguntas": [
+      "2020-184",
+      "2026-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el equilibrio, el potencial químico es igual en todas las fases.",
+     "preguntas": [
+      "2017-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de Clausius-Clapeyron da la presión de vapor en función de la temperatura. Se cumple mejor en la sublimación o la vaporización.",
+     "preguntas": [
+      "2025-178",
+      "2020-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por debajo de la presión del punto triple, el hielo pasa directamente a vapor.",
+     "preguntas": [
+      "2022-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hielo funde a menor temperatura si aumenta la presión, porque el volumen disminuye al fundir.",
+     "preguntas": [
+      "2023-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A igual temperatura, el agua tiene menor presión de vapor que el etanol, porque hierve a más temperatura.",
+     "preguntas": [
+      "2020-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla de las fases: F + L = C + 2, con F fases y L grados de libertad.",
+     "preguntas": [
+      "2024-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sacarosa sólida en equilibrio con su disolución tiene dos variables intensivas independientes, presión y temperatura.",
+     "preguntas": [
+      "2021-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cristal líquido es un estado intermedio entre el sólido cristalino y el líquido.",
+     "preguntas": [
+      "2024-172"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lectura",
+     "puntos": [
+      "En el punto triple hay 3 fases y 0 grados de libertad; en una línea, 1; en un área, 2.",
+      "El agua tiene la línea sólido-líquido con pendiente negativa; casi todas las demás sustancias, positiva."
+     ]
+    },
+    {
+     "titulo": "Ecuaciones",
+     "puntos": [
+      "Clapeyron: dP/dT = ΔH/(T·ΔV). Vale para cualquier cambio de fase.",
+      "Clausius-Clapeyron: ln(P₂/P₁) = −(ΔH_vap/R)(1/T₂ − 1/T₁). Supone vapor ideal y volumen del condensado despreciable."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo hierve un líquido?",
+     "r": "Cuando su presión de vapor iguala a la externa."
+    },
+    {
+     "p": "¿Qué ocurre por encima de la temperatura crítica?",
+     "r": "El gas no se licúa por presión."
+    },
+    {
+     "p": "¿Cuántos grados de libertad hay en el punto triple?",
+     "r": "0."
+    },
+    {
+     "p": "¿Qué signo tiene la pendiente sólido-líquido del agua?",
+     "r": "Negativo."
+    },
+    {
+     "p": "¿Para qué transiciones no vale Clausius-Clapeyron?",
+     "r": "Para la fusión."
+    },
+    {
+     "p": "¿Entre qué puntos va la curva de vaporización?",
+     "r": "Entre el triple y el crítico."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-10",
+   "nombre": "Disoluciones: Raoult, Henry, azeótropos y eutécticos",
+   "resumen": "Comportamiento ideal, desviaciones y diagramas de mezclas binarias.",
+   "hechos": [
+    {
+     "texto": "En una disolución ideal, soluto y disolvente cumplen la ley de Raoult.",
+     "preguntas": [
+      "2020-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ley de Henry: la solubilidad de un gas aumenta con su presión parcial.",
+     "preguntas": [
+      "2021-160",
+      "2026-107",
+      "2021-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si se cambia el aire por O₂ puro, la solubilidad del O₂ se multiplica por unas 5 veces.",
+     "preguntas": [
+      "2024-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Etanol y hexano dan una presión de vapor mayor que la de Raoult.",
+     "preguntas": [
+      "2022-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un azeótropo el líquido y el vapor tienen la misma composición.",
+     "preguntas": [
+      "2026-160",
+      "2022-056",
+      "2019-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alcohol de 96° es un azeótropo con agua que hierve a menor temperatura que ambos.",
+     "preguntas": [
+      "2020-183",
+      "2022-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mezcla eutéctica funde a menor temperatura que cualquier otra composición.",
+     "preguntas": [
+      "2021-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una mezcla ideal de dos líquidos hierve entre las temperaturas de los componentes puros.",
+     "preguntas": [
+      "2024-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fracción molar en el vapor es la presión parcial dividida por la total.",
+     "preguntas": [
+      "2021-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad de un soluto, según Henry, es su presión parcial dividida por la constante de Henry.",
+     "preguntas": [
+      "2022-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una función de exceso es la diferencia entre el valor real y el ideal.",
+     "preguntas": [
+      "2021-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El volumen molar parcial indica cuánto cambia el volumen total al añadir un componente.",
+     "preguntas": [
+      "2025-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de Gibbs-Duhem da el coeficiente de actividad de un componente a partir del otro.",
+     "preguntas": [
+      "2023-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial químico de la glucosa sólida es mayor que el de la disuelta en una disolución insaturada.",
+     "preguntas": [
+      "2023-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sistema Cu-Ni es binario con solubilidad total en estado sólido.",
+     "preguntas": [
+      "2016-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una aleación hipoeutectoide tiene menos soluto que la composición del eutectoide.",
+     "preguntas": [
+      "2021-102"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Desviaciones",
+     "puntos": [
+      "Positiva: atracciones A−B débiles, presión mayor, azeótropo de temperatura mínima.",
+      "Negativa: atracciones A−B fuertes, presión menor, azeótropo de temperatura máxima. Ejemplo: acetona y cloroformo."
+     ]
+    },
+    {
+     "titulo": "Raoult y Henry",
+     "puntos": [
+      "Raoult: P = x·P°, válida para el disolvente. Henry: P = x·K, válida para el soluto diluido.",
+      "Una destilación simple o fraccionada no puede separar un azeótropo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ley rige la solubilidad de los gases?",
+     "r": "La de Henry."
+    },
+    {
+     "p": "¿Qué tiene de especial un azeótropo?",
+     "r": "El vapor y el líquido tienen la misma composición."
+    },
+    {
+     "p": "¿Qué desviación presenta etanol con hexano?",
+     "r": "Positiva."
+    },
+    {
+     "p": "¿Qué caracteriza a la mezcla eutéctica?",
+     "r": "Funde a la temperatura más baja."
+    },
+    {
+     "p": "¿A qué componente se aplica Raoult en una disolución diluida?",
+     "r": "Al disolvente."
+    },
+    {
+     "p": "¿Se puede obtener etanol puro por destilación del de 96°?",
+     "r": "No, es un azeótropo."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-11",
+   "nombre": "Propiedades coligativas",
+   "resumen": "Descenso crioscópico, presión osmótica y su origen termodinámico.",
+   "hechos": [
+    {
+     "texto": "Su origen es la bajada del potencial químico del disolvente al añadir soluto.",
+     "preguntas": [
+      "2017-018",
+      "2015-025",
+      "2025-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dependen de la concentración del soluto y de la naturaleza del disolvente.",
+     "preguntas": [
+      "2025-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión osmótica depende del número de partículas, no de su tipo.",
+     "preguntas": [
+      "2026-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En electrolitos se corrige con el factor de Van't Hoff.",
+     "preguntas": [
+      "2026-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las expresiones usuales solo valen para disoluciones ideales y diluidas.",
+     "preguntas": [
+      "2026-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El descenso crioscópico es proporcional a la molalidad. La glicerina baja el punto de congelación del agua.",
+     "preguntas": [
+      "2021-158",
+      "2022-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "NaCl 0,010 molal congela entre −0,019 y −0,038 °C: algo menos del doble de efecto que la urea.",
+     "preguntas": [
+      "2022-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pH no es una propiedad coligativa.",
+     "preguntas": [
+      "2024-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La osmolaridad es el número de osmoles por litro de disolución.",
+     "preguntas": [
+      "2024-039"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las cuatro propiedades",
+     "puntos": [
+      "Descenso de la presión de vapor, ascenso ebulloscópico, descenso crioscópico y presión osmótica.",
+      "Π = i·c·R·T; ΔT = i·K·m. En NaCl i ≈ 2 y en CaCl₂ i ≈ 3."
+     ]
+    },
+    {
+     "titulo": "Uso",
+     "puntos": [
+      "La presión osmótica es la mejor para medir masas molares altas, porque es grande incluso en disoluciones muy diluidas.",
+      "La constante crioscópica del agua es 1,86 K·kg/mol."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la causa de las propiedades coligativas?",
+     "r": "La bajada del potencial químico del disolvente."
+    },
+    {
+     "p": "¿Qué corrige el factor de Van't Hoff?",
+     "r": "La disociación en iones."
+    },
+    {
+     "p": "¿Es el pH una propiedad coligativa?",
+     "r": "No."
+    },
+    {
+     "p": "¿De qué concentración depende el descenso crioscópico?",
+     "r": "De la molalidad."
+    },
+    {
+     "p": "¿Qué propiedad sirve para masas molares altas?",
+     "r": "La presión osmótica."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-12",
+   "nombre": "Conductividad y actividad de los electrolitos",
+   "resumen": "Kohlrausch, Ostwald y Debye-Hückel. Casi siempre hay una pregunta por examen.",
+   "hechos": [
+    {
+     "texto": "La conductividad molar disminuye al aumentar la concentración, en fuertes y en débiles.",
+     "preguntas": [
+      "2023-090",
+      "2017-020",
+      "2019-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ley de Kohlrausch: en un electrolito fuerte baja de forma lineal con la raíz de la concentración.",
+     "preguntas": [
+      "2021-173",
+      "2025-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un electrolito débil, el cociente entre su conductividad molar y la límite da el grado de disociación.",
+     "preguntas": [
+      "2022-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ley de dilución de Ostwald permite hallar la conductividad límite de un ácido débil.",
+     "preguntas": [
+      "2020-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "HCl 1 mM conduce menos que NaCl 0,10 M: pesa más la concentración que la movilidad del protón.",
+     "preguntas": [
+      "2020-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conductividad se mide en Ω⁻¹·m⁻¹.",
+     "preguntas": [
+      "2022-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ley límite de Debye-Hückel: el coeficiente de actividad medio baja al aumentar la fuerza iónica.",
+     "preguntas": [
+      "2021-151",
+      "2020-166"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ese coeficiente es menor que 1 y tiende a 1 si la fuerza iónica tiende a cero.",
+     "preguntas": [
+      "2024-166",
+      "2025-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El KNO₃ aumenta la solubilidad del AgCl, porque baja los coeficientes de actividad.",
+     "preguntas": [
+      "2023-096"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas",
+     "puntos": [
+      "Λ = κ/c. Kohlrausch: Λ = Λ° − K√c.",
+      "Migración independiente: Λ° es la suma de las contribuciones de los iones.",
+      "Debye-Hückel: log γ± = −0,509·|z₊z₋|·√I en agua a 25 °C."
+     ]
+    },
+    {
+     "titulo": "Por qué conduce tanto el protón",
+     "puntos": [
+      "El H⁺ y el OH⁻ se mueven por saltos entre moléculas de agua (mecanismo de Grotthuss).",
+      "La ley límite vale hasta una fuerza iónica de 0,01 M, más o menos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo varía Λ con la concentración?",
+     "r": "Disminuye al aumentar."
+    },
+    {
+     "p": "¿Qué ley siguen los electrolitos fuertes?",
+     "r": "La de Kohlrausch, con √c."
+    },
+    {
+     "p": "¿Cuánto vale γ± a dilución infinita?",
+     "r": "1."
+    },
+    {
+     "p": "¿Cómo se halla el grado de disociación por conductividad?",
+     "r": "Λ/Λ°."
+    },
+    {
+     "p": "¿Por qué conduce tanto el H⁺?",
+     "r": "Por el mecanismo de saltos de Grotthuss."
+    },
+    {
+     "p": "¿Qué hace un electrolito inerte con la solubilidad de AgCl?",
+     "r": "La aumenta."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-13",
+   "nombre": "Electroquímica: pilas, Nernst y electrólisis",
+   "resumen": "Signos de E° y ΔG°, leyes de Faraday y polarización.",
+   "hechos": [
+    {
+     "texto": "En una pila en condiciones estándar, E° es positivo, ΔG° negativo y K mayor que 1.",
+     "preguntas": [
+      "2025-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "ΔG° = −nFE°. Para Cu + 2 Ag⁺ con E° de 0,46 V se obtiene −88780 J.",
+     "preguntas": [
+      "2023-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si E° aumenta con la temperatura, la entropía de reacción es positiva.",
+     "preguntas": [
+      "2022-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de Nernst relaciona el potencial con las actividades y con el potencial estándar.",
+     "preguntas": [
+      "2015-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ánodo hay oxidación: Cu → Cu²⁺ + 2 e⁻. Una reacción con dos oxidaciones no puede ocurrir.",
+     "preguntas": [
+      "2024-159",
+      "2026-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cinc a pH 0 desprende hidrógeno, porque su potencial es negativo.",
+     "preguntas": [
+      "2014-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una pila galvánica une dos metales distintos en contacto eléctrico mediante un electrolito.",
+     "preguntas": [
+      "2016-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La electrólisis fuerza una reacción en el sentido no espontáneo. Puede hacerse en un solo compartimento.",
+     "preguntas": [
+      "2016-232",
+      "2014-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Durante la electrólisis la disolución es un conductor iónico.",
+     "preguntas": [
+      "2017-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Obtener 22,4 L de cloro a 0 °C y 1 atm con 2 A cuesta 96500 s.",
+     "preguntas": [
+      "2023-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La polarización es la desviación del potencial respecto al de Nernst.",
+     "preguntas": [
+      "2017-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un proceso es más irreversible cuanto más se separan las ondas anódica y catódica.",
+     "preguntas": [
+      "2020-034",
+      "2019-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial de descomposición mínimo es la diferencia entre los de las descomposiciones anódica y catódica.",
+     "preguntas": [
+      "2020-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Campo eléctrico = densidad de corriente dividida por conductividad. Con 0,10 A en 10 cm² da 100 N/C.",
+     "preguntas": [
+      "2020-174"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas",
+     "puntos": [
+      "Nernst a 25 °C: E = E° − (0,059/n)·log Q.",
+      "Faraday: moles = I·t/(n·F), con F = 96485 C/mol.",
+      "ΔS° = nF·(dE°/dT)."
+     ]
+    },
+    {
+     "titulo": "Comparación",
+     "puntos": [
+      "En ambas celdas el ánodo es donde se oxida. Es negativo en la pila y positivo en la electrólisis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué signo tiene ΔG° si E° es positivo?",
+     "r": "Negativo."
+    },
+    {
+     "p": "¿Cuántos moles de electrones hacen falta por mol de Cl₂?",
+     "r": "2."
+    },
+    {
+     "p": "¿Qué ocurre en el ánodo?",
+     "r": "La oxidación, siempre."
+    },
+    {
+     "p": "¿Qué es la polarización?",
+     "r": "La desviación respecto al potencial de Nernst."
+    },
+    {
+     "p": "¿Qué indica dE°/dT > 0?",
+     "r": "Que ΔS° es positiva."
+    },
+    {
+     "p": "¿Qué signo tiene el ánodo en la electrólisis?",
+     "r": "Positivo."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-14",
+   "nombre": "Fenómenos de transporte: difusión y viscosidad",
+   "resumen": "Leyes de Fick, ecuación de Stokes-Einstein y viscosidad de líquidos y gases.",
+   "hechos": [
+    {
+     "texto": "Primera ley de Fick: el flujo de materia es proporcional al coeficiente de difusión y al gradiente.",
+     "preguntas": [
+      "2024-205",
+      "2026-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El coeficiente de difusión tiene dimensiones de longitud al cuadrado entre tiempo.",
+     "preguntas": [
+      "2026-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Stokes-Einstein: D es inversamente proporcional al radio y a la viscosidad.",
+     "preguntas": [
+      "2020-160",
+      "2025-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un gradiente de velocidad en un fluido crea un flujo de cantidad de movimiento.",
+     "preguntas": [
+      "2026-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La viscosidad de un fluido newtoniano no depende de la velocidad.",
+     "preguntas": [
+      "2026-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El agua es más viscosa que el benceno, por sus enlaces de hidrógeno.",
+     "preguntas": [
+      "2021-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El D₂ es más viscoso que el H₂, porque su masa es mayor.",
+     "preguntas": [
+      "2025-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin gradientes ni movimiento del fluido no hay transporte neto.",
+     "preguntas": [
+      "2023-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los olores cruzan un aula sobre todo por convección, no por difusión.",
+     "preguntas": [
+      "2021-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla da por falso que el caudal sea igual en todos los puntos de la sección de un tubo en flujo laminar.",
+     "preguntas": [
+      "2024-170"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Leyes paralelas",
+     "puntos": [
+      "Fick transporta materia, Fourier transporta calor y Newton transporta cantidad de movimiento.",
+      "D = k_B·T/(6πηr). Desplazamiento cuadrático medio en una dimensión: 2Dt."
+     ]
+    },
+    {
+     "titulo": "Temperatura",
+     "puntos": [
+      "La viscosidad de un líquido baja al calentar; la de un gas sube.",
+      "En flujo laminar el perfil de velocidad es parabólico, máximo en el centro."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué unidades tiene D?",
+     "r": "Longitud² / tiempo."
+    },
+    {
+     "p": "¿Cómo varía D con el radio de la partícula?",
+     "r": "Es inversamente proporcional."
+    },
+    {
+     "p": "¿Cómo cambia la viscosidad de un gas al calentarlo?",
+     "r": "Aumenta."
+    },
+    {
+     "p": "¿Qué transporta la ley de Newton de la viscosidad?",
+     "r": "Cantidad de movimiento."
+    },
+    {
+     "p": "¿Qué gas es más viscoso, H₂ o D₂?",
+     "r": "D₂."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-15",
+   "nombre": "Fenómenos de superficie: tensión, capilaridad, coloides y adsorción",
+   "resumen": "Ángulo de contacto, tensoactivos y la isoterma de Langmuir.",
+   "hechos": [
+    {
+     "texto": "La tensión superficial relaciona el trabajo con el aumento del área de una interfase.",
+     "preguntas": [
+      "2016-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ascenso o descenso capilar depende del radio del tubo y de la tensión superficial.",
+     "preguntas": [
+      "2021-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el líquido moja por completo, el ángulo de contacto es 0°.",
+     "preguntas": [
+      "2024-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un menisco cóncavo tiene un ángulo de contacto menor que 90°.",
+     "preguntas": [
+      "2026-161",
+      "2022-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tensoactivos se acumulan en la superficie y reducen la tensión superficial.",
+     "preguntas": [
+      "2026-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto más larga es la cadena de un tensoactivo, menor es su concentración micelar crítica.",
+     "preguntas": [
+      "2022-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ópalo no es una disolución sólida, sino un coloide.",
+     "preguntas": [
+      "2023-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Isoterma de Langmuir: una sola capa, sitios equivalentes y adsorción sin interacción. Predice saturación.",
+     "preguntas": [
+      "2020-175",
+      "2026-162",
+      "2026-016"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Capilaridad",
+     "puntos": [
+      "h = 2γ·cos θ/(ρ·g·r): a menor radio, mayor ascenso.",
+      "El agua en vidrio sube con menisco cóncavo; el mercurio baja con menisco convexo."
+     ]
+    },
+    {
+     "titulo": "Adsorción",
+     "puntos": [
+      "Langmuir: θ = K·P/(1 + K·P). BET describe varias capas.",
+      "Fisisorción: fuerzas de Van der Waals, débil y reversible. Quimisorción: enlace químico, más fuerte."
+     ]
+    },
+    {
+     "titulo": "Coloides",
+     "puntos": [
+      "Sol: sólido en líquido. Emulsión: líquido en líquido. Aerosol: sólido o líquido en gas. Gel: líquido en sólido."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué supone la isoterma de Langmuir?",
+     "r": "Una monocapa con sitios equivalentes."
+    },
+    {
+     "p": "¿Qué modelo describe multicapas?",
+     "r": "BET."
+    },
+    {
+     "p": "¿Cuánto vale el ángulo si el líquido moja por completo?",
+     "r": "0°."
+    },
+    {
+     "p": "¿Qué hace un tensoactivo con la tensión superficial?",
+     "r": "La reduce."
+    },
+    {
+     "p": "¿Sube más el agua en un capilar ancho o estrecho?",
+     "r": "En uno estrecho."
+    },
+    {
+     "p": "¿Qué es una emulsión?",
+     "r": "Un líquido disperso en otro líquido."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-16",
+   "nombre": "Mecánica cuántica: fotones, ondas y función de onda",
+   "resumen": "Efecto fotoeléctrico, De Broglie y aproximaciones de la química cuántica.",
+   "hechos": [
+    {
+     "texto": "En el efecto fotoeléctrico, la energía cinética de los electrones crece de forma lineal con la frecuencia.",
+     "preguntas": [
+      "2021-156",
+      "2020-152",
+      "2025-182",
+      "2023-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si se duplica la frecuencia de una radiación, se duplica su energía.",
+     "preguntas": [
+      "2019-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De Broglie: la longitud de onda de una partícula disminuye al aumentar su velocidad.",
+     "preguntas": [
+      "2025-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los niveles del oscilador armónico están equiespaciados.",
+     "preguntas": [
+      "2023-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función de onda depende de las coordenadas de todas las partículas y del tiempo.",
+     "preguntas": [
+      "2014-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Normalizar significa que la probabilidad en todo el espacio vale 1. En una dimensión, ψ tiene unidades de longitud⁻¹ᐟ².",
+     "preguntas": [
+      "2020-157",
+      "2025-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos magnitudes se determinan a la vez si sus operadores conmutan.",
+     "preguntas": [
+      "2024-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de Schrödinger solo se resuelve de forma exacta para especies con un electrón.",
+     "preguntas": [
+      "2020-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Born-Oppenheimer separa el movimiento de núcleos y electrones por su diferencia de masa. Hartree-Fock parte de ella.",
+     "preguntas": [
+      "2024-199",
+      "2023-109",
+      "2023-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El átomo de nitrógeno tiene 21 términos de repulsión electrón-electrón.",
+     "preguntas": [
+      "2023-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La longitud de onda es la distancia entre dos puntos equivalentes de ondas sucesivas. Una de 6·10⁻³ cm es infrarroja.",
+     "preguntas": [
+      "2026-102",
+      "2021-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al pasar del aire al vidrio, la longitud de onda disminuye. Hay refracción si la velocidad de la luz cambia.",
+     "preguntas": [
+      "2014-027",
+      "2021-086"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ecuaciones",
+     "puntos": [
+      "E = hν = hc/λ. Efecto fotoeléctrico: E cinética = hν − φ. La intensidad solo cambia el número de electrones.",
+      "De Broglie: λ = h/(m·v).",
+      "Términos de repulsión entre n electrones: n(n − 1)/2."
+     ]
+    },
+    {
+     "titulo": "Sistemas modelo",
+     "puntos": [
+      "Oscilador armónico: E = (v + ½)hν. Partícula en una caja: E crece con n². Rotor rígido: E = B·J(J + 1).",
+      "El oscilador tiene energía de punto cero: ½hν."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué depende la energía de los fotoelectrones?",
+     "r": "De la frecuencia de la luz."
+    },
+    {
+     "p": "¿Cómo son los niveles del oscilador armónico?",
+     "r": "Equiespaciados."
+    },
+    {
+     "p": "¿Qué separa la aproximación de Born-Oppenheimer?",
+     "r": "El movimiento nuclear del electrónico."
+    },
+    {
+     "p": "¿Para qué especies hay solución exacta?",
+     "r": "Para las de un solo electrón."
+    },
+    {
+     "p": "¿Cuándo se miden a la vez dos observables?",
+     "r": "Cuando sus operadores conmutan."
+    },
+    {
+     "p": "¿Cuántas repulsiones hay entre 7 electrones?",
+     "r": "21."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-17",
+   "nombre": "Espectroscopía y fotofísica molecular",
+   "resumen": "Vibraciones, transiciones permitidas y desactivación de estados excitados.",
+   "hechos": [
+    {
+     "texto": "El número de vibraciones normales depende del número de átomos y de si la molécula es lineal.",
+     "preguntas": [
+      "2018-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto mayor es la constante de fuerza, más estrecho es el pozo. La plantilla de 2019 dice «más ancho».",
+     "preguntas": [
+      "2019-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El principio de Franck-Condon explica la intensidad de las transiciones vibracionales que acompañan a las electrónicas.",
+     "preguntas": [
+      "2024-164"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En moléculas diatómicas, la transición se permite si Λ cambia en 0 o ±1 y el espín no cambia.",
+     "preguntas": [
+      "2026-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fluorescencia es más rápida que la fosforescencia.",
+     "preguntas": [
+      "2024-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conversión interna es un decaimiento no radiante.",
+     "preguntas": [
+      "2024-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La quimioluminiscencia emite luz desde una molécula excitada por una reacción química.",
+     "preguntas": [
+      "2023-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "N₂ y O₂ no contribuyen al efecto invernadero: sus enlaces son apolares.",
+     "preguntas": [
+      "2025-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una rotación impropia es un giro seguido de una reflexión en el plano perpendicular al eje.",
+     "preguntas": [
+      "2016-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El Be₂ no tiene orden de enlace 1. El O₂ es paramagnético.",
+     "preguntas": [
+      "2023-068",
+      "2026-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el O₂, el orbital σ(2p) queda por debajo del π(2p).",
+     "preguntas": [
+      "2023-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el orto-hidrógeno los dos espines nucleares son paralelos.",
+     "preguntas": [
+      "2021-097"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vibraciones",
+     "puntos": [
+      "Molécula lineal: 3N − 5. No lineal: 3N − 6. Agua: 3; CO₂: 4.",
+      "Activa en infrarrojo si cambia el momento dipolar; activa en Raman si cambia la polarizabilidad."
+     ]
+    },
+    {
+     "titulo": "Diagrama de Jablonski",
+     "puntos": [
+      "Fluorescencia: S₁ → S₀, de 10⁻⁹ a 10⁻⁷ s. Fosforescencia: T₁ → S₀, de 10⁻⁴ s a minutos.",
+      "Conversión interna: misma multiplicidad. Cruce entre sistemas: cambia la multiplicidad."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántas vibraciones tiene el CO₂?",
+     "r": "4."
+    },
+    {
+     "p": "¿Por qué el N₂ no absorbe en infrarrojo?",
+     "r": "Porque su momento dipolar no cambia al vibrar."
+    },
+    {
+     "p": "¿Qué emite más rápido, fluorescencia o fosforescencia?",
+     "r": "La fluorescencia."
+    },
+    {
+     "p": "¿Qué principio explica las intensidades vibrónicas?",
+     "r": "El de Franck-Condon."
+    },
+    {
+     "p": "¿Qué es un cruce entre sistemas?",
+     "r": "Un paso no radiante con cambio de multiplicidad."
+    },
+    {
+     "p": "¿Qué son los espines nucleares en el orto-hidrógeno?",
+     "r": "Paralelos."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-18",
+   "nombre": "Termodinámica estadística",
+   "resumen": "Función de partición, entropía de Boltzmann y distribuciones.",
+   "hechos": [
+    {
+     "texto": "La función de partición molecular permite calcular la fracción de moléculas en cada nivel.",
+     "preguntas": [
+      "2016-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mecánica estadística obtiene las propiedades termodinámicas a partir de las funciones de partición.",
+     "preguntas": [
+      "2020-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En S = k·ln W, W es el número de microestados compatibles con el macroestado.",
+     "preguntas": [
+      "2025-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distribución de Boltzmann describe cómo se reparte la energía en un sistema en equilibrio.",
+     "preguntas": [
+      "2023-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estadística de Maxwell-Boltzmann vale para partículas discernibles.",
+     "preguntas": [
+      "2024-193"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Distribución",
+     "puntos": [
+      "Cociente de poblaciones: N₂/N₁ = (g₂/g₁)·exp(−ΔE/k_B·T).",
+      "Al subir la temperatura se igualan las poblaciones de los niveles."
+     ]
+    },
+    {
+     "titulo": "Otras estadísticas",
+     "puntos": [
+      "Fermi-Dirac: fermiones, como los electrones; un estado admite uno solo.",
+      "Bose-Einstein: bosones, como los fotones; sin límite de ocupación.",
+      "q molecular = Σ g·exp(−E/k_B·T): cuenta los estados accesibles."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es W en la ecuación de Boltzmann?",
+     "r": "El número de microestados."
+    },
+    {
+     "p": "¿Qué mide la función de partición?",
+     "r": "El número de estados accesibles."
+    },
+    {
+     "p": "¿Qué estadística siguen los electrones?",
+     "r": "La de Fermi-Dirac."
+    },
+    {
+     "p": "¿Qué estadística siguen los fotones?",
+     "r": "La de Bose-Einstein."
+    },
+    {
+     "p": "¿Qué pasa con las poblaciones al calentar?",
+     "r": "Se igualan."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-19",
+   "nombre": "Propiedades eléctricas y mecánicas de los sólidos",
+   "resumen": "Conductividad, polarización, deformación y defectos de línea.",
+   "hechos": [
+    {
+     "texto": "La resistividad de un metal aumenta con la temperatura.",
+     "preguntas": [
+      "2021-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por debajo de la temperatura crítica, un superconductor no tiene resistencia eléctrica.",
+     "preguntas": [
+      "2014-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un semiconductor tiene la banda de valencia llena a 0 K y una banda prohibida estrecha.",
+     "preguntas": [
+      "2022-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fotoconductividad es el aumento de conductividad por portadores que crea la luz.",
+     "preguntas": [
+      "2021-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un LED funciona al revés que una celda fotovoltaica.",
+     "preguntas": [
+      "2014-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto Hall: un campo magnético perpendicular desvía los portadores de carga en movimiento.",
+     "preguntas": [
+      "2022-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La polarización iónica es el desplazamiento de los iones de sus posiciones. La plantilla no admite «atómica» como tipo.",
+     "preguntas": [
+      "2026-022",
+      "2019-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La deformación elástica se recupera al quitar la tensión; la plástica no.",
+     "preguntas": [
+      "2022-029",
+      "2026-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La termofluencia es una deformación permanente con el tiempo, importante a alta temperatura.",
+     "preguntas": [
+      "2021-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El vector de Burgers mide la distorsión de una dislocación.",
+     "preguntas": [
+      "2022-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diamagnetismo es débil, no permanente y de susceptibilidad negativa.",
+     "preguntas": [
+      "2021-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la nucleación homogénea, las partículas menores que el radio crítico se redisuelven.",
+     "preguntas": [
+      "2014-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ecuación de Avrami da la fracción cristalizada en función del tiempo.",
+     "preguntas": [
+      "2019-233"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Bandas",
+     "puntos": [
+      "Banda prohibida: conductor, nula o solapada; semiconductor, hasta unos 3-4 eV; aislante, mayor.",
+      "La conductividad de un semiconductor crece con la temperatura."
+     ]
+    },
+    {
+     "titulo": "Dislocaciones y dieléctricos",
+     "puntos": [
+      "De borde: vector de Burgers perpendicular a la línea. Helicoidal: paralelo.",
+      "Tipos de polarización: electrónica, iónica, de orientación e interfacial."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué pasa con la resistencia de un metal al calentarlo?",
+     "r": "Aumenta."
+    },
+    {
+     "p": "¿Qué signo tiene la susceptibilidad diamagnética?",
+     "r": "Negativo."
+    },
+    {
+     "p": "¿Qué es la termofluencia?",
+     "r": "Una deformación lenta y permanente a alta temperatura."
+    },
+    {
+     "p": "¿Qué describe el vector de Burgers?",
+     "r": "La distorsión de una dislocación."
+    },
+    {
+     "p": "¿Qué describe la ecuación de Avrami?",
+     "r": "La cinética de cristalización."
+    },
+    {
+     "p": "¿Qué diferencia elasticidad y plasticidad?",
+     "r": "La elástica se recupera."
+    }
+   ]
+  },
+  {
+   "id": "fisicoquimica-20",
+   "nombre": "Fuerzas intermoleculares y ácido-base en Fisicoquímica",
+   "resumen": "Preguntas sueltas de enlace intermolecular, clatratos y acidez.",
+   "hechos": [
+    {
+     "texto": "Orden de ebullición: 1-butanol > 1-propanol > cloroetano > butano.",
+     "preguntas": [
+      "2016-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre compuestos de masa parecida, el 1-propanol tiene el mayor punto de ebullición.",
+     "preguntas": [
+      "2025-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fuerzas de London nacen de fluctuaciones en la distribución de electrones. Son las únicas entre alcanos.",
+     "preguntas": [
+      "2026-153",
+      "2022-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un clatrato es una red regular de agua alrededor de moléculas apolares.",
+     "preguntas": [
+      "2014-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las entalpías de vaporización permiten comparar la fuerza de los enlaces de hidrógeno en los HX.",
+     "preguntas": [
+      "2020-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una disolución con partes iguales de ácido fórmico y formiato tiene pH = pKa = 3,74.",
+     "preguntas": [
+      "2026-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La función de Hammett, H₀, describe la acidez.",
+     "preguntas": [
+      "2020-011"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Orden de magnitud",
+     "puntos": [
+      "London 1-10 kJ/mol; dipolo-dipolo 5-25; enlace de hidrógeno 10-40; enlace covalente 150-1000.",
+      "Las fuerzas de London crecen con el número de electrones y el área de contacto."
+     ]
+    },
+    {
+     "titulo": "Efecto hidrofóbico",
+     "puntos": [
+      "El agua se ordena alrededor de lo apolar y pierde entropía; al agruparse lo apolar, la recupera.",
+      "H₀ se usa en medios muy ácidos, donde el pH deja de ser útil, como los superácidos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué fuerzas hay entre alcanos?",
+     "r": "Solo las de London."
+    },
+    {
+     "p": "¿Qué es un clatrato?",
+     "r": "Una jaula de agua alrededor de una molécula apolar."
+    },
+    {
+     "p": "¿Qué mide H₀?",
+     "r": "La acidez en medios muy ácidos."
+    },
+    {
+     "p": "¿Por qué el 1-propanol hierve más alto que el cloroetano?",
+     "r": "Porque forma enlaces de hidrógeno."
+    },
+    {
+     "p": "¿Qué pH tiene un tampón con partes iguales?",
+     "r": "El pKa."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2020-145": "fisicoquimica-01",
+  "2021-144": "fisicoquimica-01",
+  "2024-161": "fisicoquimica-01",
+  "2024-192": "fisicoquimica-01",
+  "2026-207": "fisicoquimica-01",
+  "2026-157": "fisicoquimica-01",
+  "2022-048": "fisicoquimica-01",
+  "2022-069": "fisicoquimica-01",
+  "2020-168": "fisicoquimica-01",
+  "2023-086": "fisicoquimica-01",
+  "2020-125": "fisicoquimica-01",
+  "2014-019": "fisicoquimica-01",
+  "2019-228": "fisicoquimica-01",
+  "2021-166": "fisicoquimica-01",
+  "2025-185": "fisicoquimica-01",
+  "2020-141": "fisicoquimica-01",
+  "2026-144": "fisicoquimica-01",
+  "2025-193": "fisicoquimica-02",
+  "2023-110": "fisicoquimica-02",
+  "2022-073": "fisicoquimica-02",
+  "2025-190": "fisicoquimica-02",
+  "2020-144": "fisicoquimica-02",
+  "2015-012": "fisicoquimica-02",
+  "2022-208": "fisicoquimica-02",
+  "2023-082": "fisicoquimica-02",
+  "2023-091": "fisicoquimica-02",
+  "2024-177": "fisicoquimica-03",
+  "2025-186": "fisicoquimica-03",
+  "2015-019": "fisicoquimica-03",
+  "2022-042": "fisicoquimica-03",
+  "2023-105": "fisicoquimica-03",
+  "2024-190": "fisicoquimica-03",
+  "2020-149": "fisicoquimica-03",
+  "2024-196": "fisicoquimica-03",
+  "2025-174": "fisicoquimica-03",
+  "2025-076": "fisicoquimica-03",
+  "2022-010": "fisicoquimica-03",
+  "2024-194": "fisicoquimica-03",
+  "2026-158": "fisicoquimica-03",
+  "2014-192": "fisicoquimica-03",
+  "2022-043": "fisicoquimica-03",
+  "2016-161": "fisicoquimica-04",
+  "2019-079": "fisicoquimica-04",
+  "2020-153": "fisicoquimica-04",
+  "2018-016": "fisicoquimica-04",
+  "2016-009": "fisicoquimica-04",
+  "2014-012": "fisicoquimica-04",
+  "2020-165": "fisicoquimica-04",
+  "2020-162": "fisicoquimica-04",
+  "2023-107": "fisicoquimica-04",
+  "2024-195": "fisicoquimica-04",
+  "2021-155": "fisicoquimica-04",
+  "2023-101": "fisicoquimica-04",
+  "2023-208": "fisicoquimica-04",
+  "2014-227": "fisicoquimica-04",
+  "2020-156": "fisicoquimica-05",
+  "2023-111": "fisicoquimica-05",
+  "2015-002": "fisicoquimica-05",
+  "2025-184": "fisicoquimica-05",
+  "2020-173": "fisicoquimica-05",
+  "2020-163": "fisicoquimica-05",
+  "2018-032": "fisicoquimica-06",
+  "2023-087": "fisicoquimica-06",
+  "2020-148": "fisicoquimica-06",
+  "2026-133": "fisicoquimica-06",
+  "2026-137": "fisicoquimica-06",
+  "2019-170": "fisicoquimica-06",
+  "2023-088": "fisicoquimica-06",
+  "2023-121": "fisicoquimica-06",
+  "2023-099": "fisicoquimica-06",
+  "2015-007": "fisicoquimica-06",
+  "2022-049": "fisicoquimica-06",
+  "2022-064": "fisicoquimica-06",
+  "2023-093": "fisicoquimica-06",
+  "2023-118": "fisicoquimica-06",
+  "2022-075": "fisicoquimica-06",
+  "2024-200": "fisicoquimica-06",
+  "2024-188": "fisicoquimica-06",
+  "2022-045": "fisicoquimica-06",
+  "2014-014": "fisicoquimica-06",
+  "2025-172": "fisicoquimica-06",
+  "2017-014": "fisicoquimica-06",
+  "2024-167": "fisicoquimica-07",
+  "2020-142": "fisicoquimica-07",
+  "2016-002": "fisicoquimica-07",
+  "2018-034": "fisicoquimica-07",
+  "2023-081": "fisicoquimica-07",
+  "2024-182": "fisicoquimica-07",
+  "2026-154": "fisicoquimica-07",
+  "2025-169": "fisicoquimica-07",
+  "2023-094": "fisicoquimica-07",
+  "2023-113": "fisicoquimica-07",
+  "2021-172": "fisicoquimica-07",
+  "2025-168": "fisicoquimica-07",
+  "2025-196": "fisicoquimica-07",
+  "2021-159": "fisicoquimica-07",
+  "2024-176": "fisicoquimica-07",
+  "2025-195": "fisicoquimica-07",
+  "2021-164": "fisicoquimica-07",
+  "2019-028": "fisicoquimica-07",
+  "2014-147": "fisicoquimica-07",
+  "2022-070": "fisicoquimica-07",
+  "2022-077": "fisicoquimica-07",
+  "2017-013": "fisicoquimica-07",
+  "2024-180": "fisicoquimica-07",
+  "2025-181": "fisicoquimica-07",
+  "2020-171": "fisicoquimica-07",
+  "2020-164": "fisicoquimica-08",
+  "2020-170": "fisicoquimica-08",
+  "2025-180": "fisicoquimica-08",
+  "2019-234": "fisicoquimica-08",
+  "2020-172": "fisicoquimica-08",
+  "2022-080": "fisicoquimica-08",
+  "2019-164": "fisicoquimica-08",
+  "2023-083": "fisicoquimica-08",
+  "2022-065": "fisicoquimica-08",
+  "2024-179": "fisicoquimica-08",
+  "2024-178": "fisicoquimica-08",
+  "2025-205": "fisicoquimica-08",
+  "2020-161": "fisicoquimica-08",
+  "2023-085": "fisicoquimica-08",
+  "2026-146": "fisicoquimica-09",
+  "2019-154": "fisicoquimica-09",
+  "2022-059": "fisicoquimica-09",
+  "2021-165": "fisicoquimica-09",
+  "2016-027": "fisicoquimica-09",
+  "2020-150": "fisicoquimica-09",
+  "2024-163": "fisicoquimica-09",
+  "2022-078": "fisicoquimica-09",
+  "2020-169": "fisicoquimica-09",
+  "2020-184": "fisicoquimica-09",
+  "2026-159": "fisicoquimica-09",
+  "2017-016": "fisicoquimica-09",
+  "2025-178": "fisicoquimica-09",
+  "2020-167": "fisicoquimica-09",
+  "2022-041": "fisicoquimica-09",
+  "2023-084": "fisicoquimica-09",
+  "2020-155": "fisicoquimica-09",
+  "2024-162": "fisicoquimica-09",
+  "2021-170": "fisicoquimica-09",
+  "2024-172": "fisicoquimica-09",
+  "2020-143": "fisicoquimica-10",
+  "2021-160": "fisicoquimica-10",
+  "2026-107": "fisicoquimica-10",
+  "2021-146": "fisicoquimica-10",
+  "2024-181": "fisicoquimica-10",
+  "2022-072": "fisicoquimica-10",
+  "2026-160": "fisicoquimica-10",
+  "2022-056": "fisicoquimica-10",
+  "2019-156": "fisicoquimica-10",
+  "2020-183": "fisicoquimica-10",
+  "2022-051": "fisicoquimica-10",
+  "2021-162": "fisicoquimica-10",
+  "2024-173": "fisicoquimica-10",
+  "2021-161": "fisicoquimica-10",
+  "2022-046": "fisicoquimica-10",
+  "2021-171": "fisicoquimica-10",
+  "2025-170": "fisicoquimica-10",
+  "2023-106": "fisicoquimica-10",
+  "2023-095": "fisicoquimica-10",
+  "2016-017": "fisicoquimica-10",
+  "2021-102": "fisicoquimica-10",
+  "2017-018": "fisicoquimica-11",
+  "2015-025": "fisicoquimica-11",
+  "2025-183": "fisicoquimica-11",
+  "2025-191": "fisicoquimica-11",
+  "2026-151": "fisicoquimica-11",
+  "2026-134": "fisicoquimica-11",
+  "2026-143": "fisicoquimica-11",
+  "2021-158": "fisicoquimica-11",
+  "2022-057": "fisicoquimica-11",
+  "2022-209": "fisicoquimica-11",
+  "2024-169": "fisicoquimica-11",
+  "2024-039": "fisicoquimica-11",
+  "2023-090": "fisicoquimica-12",
+  "2017-020": "fisicoquimica-12",
+  "2019-175": "fisicoquimica-12",
+  "2021-173": "fisicoquimica-12",
+  "2025-187": "fisicoquimica-12",
+  "2022-044": "fisicoquimica-12",
+  "2020-154": "fisicoquimica-12",
+  "2020-151": "fisicoquimica-12",
+  "2022-066": "fisicoquimica-12",
+  "2021-151": "fisicoquimica-12",
+  "2020-166": "fisicoquimica-12",
+  "2024-166": "fisicoquimica-12",
+  "2025-200": "fisicoquimica-12",
+  "2023-096": "fisicoquimica-12",
+  "2025-171": "fisicoquimica-13",
+  "2023-100": "fisicoquimica-13",
+  "2022-061": "fisicoquimica-13",
+  "2015-009": "fisicoquimica-13",
+  "2024-159": "fisicoquimica-13",
+  "2026-034": "fisicoquimica-13",
+  "2014-006": "fisicoquimica-13",
+  "2016-020": "fisicoquimica-13",
+  "2016-232": "fisicoquimica-13",
+  "2014-054": "fisicoquimica-13",
+  "2017-045": "fisicoquimica-13",
+  "2023-103": "fisicoquimica-13",
+  "2017-066": "fisicoquimica-13",
+  "2020-034": "fisicoquimica-13",
+  "2019-210": "fisicoquimica-13",
+  "2020-010": "fisicoquimica-13",
+  "2020-174": "fisicoquimica-13",
+  "2024-205": "fisicoquimica-14",
+  "2026-164": "fisicoquimica-14",
+  "2026-135": "fisicoquimica-14",
+  "2020-160": "fisicoquimica-14",
+  "2025-188": "fisicoquimica-14",
+  "2026-163": "fisicoquimica-14",
+  "2026-165": "fisicoquimica-14",
+  "2021-147": "fisicoquimica-14",
+  "2025-176": "fisicoquimica-14",
+  "2023-104": "fisicoquimica-14",
+  "2021-153": "fisicoquimica-14",
+  "2024-170": "fisicoquimica-14",
+  "2016-029": "fisicoquimica-15",
+  "2021-148": "fisicoquimica-15",
+  "2024-191": "fisicoquimica-15",
+  "2026-161": "fisicoquimica-15",
+  "2022-047": "fisicoquimica-15",
+  "2026-147": "fisicoquimica-15",
+  "2022-060": "fisicoquimica-15",
+  "2023-116": "fisicoquimica-15",
+  "2020-175": "fisicoquimica-15",
+  "2026-162": "fisicoquimica-15",
+  "2026-016": "fisicoquimica-15",
+  "2021-156": "fisicoquimica-16",
+  "2020-152": "fisicoquimica-16",
+  "2025-182": "fisicoquimica-16",
+  "2023-112": "fisicoquimica-16",
+  "2019-177": "fisicoquimica-16",
+  "2025-194": "fisicoquimica-16",
+  "2023-108": "fisicoquimica-16",
+  "2014-018": "fisicoquimica-16",
+  "2020-157": "fisicoquimica-16",
+  "2025-177": "fisicoquimica-16",
+  "2024-171": "fisicoquimica-16",
+  "2020-146": "fisicoquimica-16",
+  "2024-199": "fisicoquimica-16",
+  "2023-109": "fisicoquimica-16",
+  "2023-092": "fisicoquimica-16",
+  "2023-098": "fisicoquimica-16",
+  "2026-102": "fisicoquimica-16",
+  "2021-143": "fisicoquimica-16",
+  "2014-027": "fisicoquimica-16",
+  "2021-086": "fisicoquimica-16",
+  "2018-051": "fisicoquimica-17",
+  "2019-221": "fisicoquimica-17",
+  "2024-164": "fisicoquimica-17",
+  "2026-017": "fisicoquimica-17",
+  "2024-198": "fisicoquimica-17",
+  "2024-189": "fisicoquimica-17",
+  "2023-037": "fisicoquimica-17",
+  "2025-069": "fisicoquimica-17",
+  "2016-028": "fisicoquimica-17",
+  "2023-068": "fisicoquimica-17",
+  "2026-041": "fisicoquimica-17",
+  "2023-115": "fisicoquimica-17",
+  "2021-097": "fisicoquimica-17",
+  "2016-040": "fisicoquimica-18",
+  "2020-147": "fisicoquimica-18",
+  "2025-189": "fisicoquimica-18",
+  "2023-089": "fisicoquimica-18",
+  "2024-193": "fisicoquimica-18",
+  "2021-080": "fisicoquimica-19",
+  "2014-004": "fisicoquimica-19",
+  "2022-036": "fisicoquimica-19",
+  "2021-179": "fisicoquimica-19",
+  "2014-017": "fisicoquimica-19",
+  "2022-027": "fisicoquimica-19",
+  "2026-022": "fisicoquimica-19",
+  "2019-132": "fisicoquimica-19",
+  "2022-029": "fisicoquimica-19",
+  "2026-141": "fisicoquimica-19",
+  "2021-083": "fisicoquimica-19",
+  "2022-035": "fisicoquimica-19",
+  "2021-093": "fisicoquimica-19",
+  "2014-231": "fisicoquimica-19",
+  "2019-233": "fisicoquimica-19",
+  "2016-114": "fisicoquimica-20",
+  "2025-095": "fisicoquimica-20",
+  "2026-153": "fisicoquimica-20",
+  "2022-172": "fisicoquimica-20",
+  "2014-182": "fisicoquimica-20",
+  "2020-158": "fisicoquimica-20",
+  "2026-040": "fisicoquimica-20",
+  "2020-011": "fisicoquimica-20"
+ }
+}

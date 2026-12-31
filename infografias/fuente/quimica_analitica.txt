@@ -1,0 +1,126 @@
+@quimica_analitica-01|Problema|Método|Modo de medir|Límite
+a1=Efecto de matriz; a2=Inyección variable; a3=Sin interferencias
+b1=Adiciones estándar; b2=Patrón interno; b3=Patrón externo
+c1=Extrapolar a señal cero; c2=Cociente de señales; c3=Curva de calibración
+d1=No corrige pérdidas de preparación; d2=Exige respuesta lineal; d3=Especie parecida y ausente en la muestra
+a1>b1 se resuelve con 5; a2>b2 se resuelve con 2; a3>b3 basta con 1
+b1>c1 obliga a 4; b2>c2 usa el 3; b3>c3 usa la 1
+b1>d1 pero 7; b1>d2 y además 10; b2>d3 necesita una 9
+T Métodos de calibración|Corrige
+r Patrón interno|Fluctuaciones del instrumento e inyección|2
+r Adiciones estándar|Efecto de matriz|5
+@quimica_analitica-02|Parámetro|Se mide con|Le afecta|Indica
+a1=Exactitud; a2=Precisión; a3=Sensibilidad; a4=Selectividad; a5=Límite de detección
+b1=Material certificado; b2=Medidas repetidas; b3=Pendiente del calibrado; b4=Blanco
+c1=Error sistemático; c2=Error aleatorio y ruido; c3=Interferentes
+d1=Cercanía al valor verdadero; d2=Dispersión; d3=Mínimo distinguible del ruido
+a1>b1 se evalúa con 2; a2>b2 se evalúa con 3; a3>b3 es la 4; a5>b4 se compara con el 5; a4>c3 depende de los 9
+b1>c1 revela el 15; b2>c2 revela el 3,15; a1>d1 mide la 15; a2>d2 mide la 3
+b4>d3 permite fijar el 5,14
+T Límites de un método|Criterio
+r Detección|3 desviaciones del blanco|14
+r Cuantificación|10 desviaciones del blanco|14
+@quimica_analitica-03|Situación|Herramienta|Relación|Resultado
+a1=Sal KHA; a2=Mezcla de electrolitos; a3=Ácido poliprótico; a4=Carbonato en medio ácido
+b1=Balance de masa; b2=Balance protónico; b3=Fuerza iónica; b4=Predominio de especies
+c1=[K⁺] = suma de las formas de A; c2=½ Σ c·z²; c3=Comparar pH y pKa
+d1=El carbonato se protona; d2=Aumenta la solubilidad; d3=H₃A si pH < pKa₁
+a1>b1 se plantea con 4; a1>b2 se plantea con 6; a2>b3 se resume en la 1; a3>b4 se estudia con 16; a4>d1 ocurre que 10
+b1>c1 da 4; b3>c2 se calcula con 1; b4>c3 consiste en 16
+c3>d3 da 7; d1>d2 y por eso 10
+T Balances|Igualdad
+r De masa|Suma de las formas de una especie|15
+r De cargas|Cargas positivas = cargas negativas|15
+r Protónico|Protones ganados = protones perdidos|6
+@quimica_analitica-04|Condición|Etapa dominante|Precipitado|Problema o ventaja
+a1=Sobresaturación alta; a2=Sobresaturación baja; a3=Digestión; a4=Lavado con agua pura
+b1=Nucleación; b2=Crecimiento
+c1=Coloide; c2=Cristal grande
+d1=Peptización; d2=Fácil de filtrar y puro; d3=Se coagula con calor y electrolito
+a1>b1 favorece la 10; a2>b2 favorece el 2,10; a3>c2 da 5; a4>d1 puede causar 13
+b1>c1 produce un 10; b2>c2 produce un 10
+c1>d1 puede sufrir 7; c1>d3 por eso 8; c2>d2 es el mejor 2
+T Contaminación del precipitado|Dónde está la impureza
+r Adsorción|En la superficie|12
+r Oclusión|Dentro del cristal|6
+@quimica_analitica-05|Valoración|Punto|Especie que manda|pH
+a1=Ácido fuerte y base fuerte; a2=Ácido débil y base fuerte; a3=Base débil y ácido fuerte; a4=Ácido diprótico
+b1=Equivalencia; b2=Semineutralización; b3=Primera equivalencia
+c1=Agua; c2=Anión hidrolizado; c3=Catión ácido; c4=Tampón ácido-base
+d1=7; d2=Mayor que 7; d3=Menor que 7; d4=pKa; d5=½ (pKa₁ + pKa₂)
+a1>c1 en la equivalencia manda el 1; a2>b1 llega a 2; a2>b2 pasa por 4; a3>c3 en la equivalencia manda el 3; a4>b3 pasa por la 6
+b1>c2 contiene el 2; b2>c4 contiene un 4; b3>d5 tiene 9
+c1>d1 da 1; c2>d2 da 2; c3>d3 da 3; c4>d4 da 4
+T pH en la equivalencia|pH
+r Ácido fuerte y base fuerte|7|1
+r Ácido débil y base fuerte|Mayor que 7|2
+r Base débil y ácido fuerte|Menor que 7|3
+@quimica_analitica-06|Disolución|Se normaliza con|Requisito|Indicador
+a1=HCl; a2=KMnO₄; a3=NaOH; a4=Tiosulfato
+b1=Carbonato de sodio; b2=Oxalato de sodio; b3=Ftalato ácido de potasio; b4=Yodato de potasio
+c1=Patrón primario
+d1=Viraje cerca de la equivalencia; d2=Fenolftaleína incolora en ácido; d3=Rojo de metilo, 4,2 a 6,3
+a1>b1 se normaliza con 8; a2>b2 se normaliza con 10; a3>b3 se normaliza con 13; a4>b4 se normaliza con 13
+b1>c1 es un 8; b2>c1 es un 10; b3>c1 es un 13; b4>c1 es un 13
+d1>d2 decide usar 1,4; d1>d3 decide usar 1,3
+T Indicadores ácido-base|Intervalo de pH
+r Naranja de metilo|3,1-4,4|5
+r Rojo de metilo|4,2-6,3|3
+r Púrpura de bromocresol|5,2-6,8|6
+@quimica_analitica-07|Método|Indicador|Condición|Se determina
+a1=Mohr; a2=Volhard; a3=Fajans; a4=EDTA; a5=Liebig
+b1=Cromato de potasio; b2=Fe³⁺; b3=Difluoresceína; b4=Murexida; b5=Negro de eriocromo T
+c1=pH 7-10; c2=Medio ácido; c3=pH 12; c4=pH 10
+d1=Cloruro; d2=Solo calcio; d3=Dureza total; d4=Cianuro
+a1>b1 usa 7; a2>b2 usa 8; a3>b3 usa 9; a4>b4 puede usar 2; a4>b5 puede usar 15; a5>d4 determina 12
+b1>c1 exige 13; b2>c2 exige 14; b4>c3 exige 2; b5>c4 exige 15
+c1>d1 con plata mide 7; b3>d1 mide 9; c3>d2 mide 2; c4>d3 mide 15
+T Valoración de cloruro|Indicador|Punto final
+r Mohr|Cromato de potasio|Precipitado rojo de cromato de plata|7
+r Volhard|Fe³⁺|Color rojo de FeSCN²⁺|8,14
+r Fajans|Difluoresceína|Adsorción del indicador|9
+@quimica_analitica-08|Método|Reactivo|Reacción clave|Analito
+a1=Permanganimetría; a2=Yodometría; a3=Karl Fischer; a4=Kjeldahl; a5=Winkler
+b1=KMnO₄; b2=Tiosulfato; b3=Yodo y SO₂; b4=H₂SO₄ y catalizador; b5=Mn(II) en base
+c1=Rosa persistente; c2=Desaparece el azul; c3=Paso a NH₄⁺; c4=Paso a Mn(IV)
+d1=Agua; d2=Nitrógeno; d3=Oxígeno disuelto; d4=Oxalato o H₂O₂
+a1>b1 valora con 1; a2>b2 valora con 11; a3>b3 usa 7; a4>b4 usa 13; a5>b5 usa 9
+b1>c1 termina en 1; b2>c2 termina cuando 3; b4>c3 produce 8; b5>c4 produce 9
+c1>d4 mide 1; b3>d1 mide 7; c3>d2 mide 8; c4>d3 mide 9
+T Métodos con nombre propio|Analito
+r Karl Fischer|Agua|7
+r Kjeldahl|Nitrógeno|8
+r Winkler|Oxígeno disuelto|9
+@quimica_analitica-09|Electrodo|Clase|Responde a|Límite
+a1=Ag/AgCl; a2=Calomelanos; a3=Vidrio; a4=Platino; a5=LaF₃
+b1=Segunda clase; b2=Referencia; b3=Membrana; b4=Inerte
+c1=Cloruro; c2=H⁺; c3=Par redox; c4=F⁻
+d1=Error alcalino por Na⁺; d2=59 mV por unidad de pH
+a1>b1 es de 17; a2>b2 es de 5; a3>b3 es de 18; a4>b4 es un electrodo 17; a5>b3 es de 18
+b1>c1 en Ag/AgCl responde al 6,17; b3>c2 en vidrio responde al 18; b4>c3 responde al 17; b3>c4 en LaF₃ responde al 18
+c2>d1 sufre 8; c2>d2 da 20
+T Errores del electrodo de vidrio|pH|Lectura
+r Error ácido|Menor de 0,5|Más alta que la real|19
+r Error alcalino|Muy básico|Más baja que la real|8,19
+@quimica_analitica-10|Técnica|Variable|Efecto|Resultado
+a1=Extracción líquido-líquido; a2=Fase normal; a3=Fase inversa; a4=Cromatografía de gases
+b1=pH ácido; b2=Más fase orgánica; b3=Fase móvil más polar; b4=Más metanol; b5=Difusión longitudinal
+c1=Ácido en forma neutra; c2=Mayor fuerza eluyente; c3=Ensancha la banda
+d1=Mayor fracción extraída; d2=Elución más rápida
+a1>b1 depende del 1; a1>b2 depende de la 2; a2>b3 se acelera con 6; a3>b4 se acelera con 7; a4>b5 sufre más la 10
+b1>c1 deja al 1; b3>c2 da 6; b4>c2 da 7; b5>c3 y por eso 14
+c1>d1 da 1; b2>d1 da 2; c2>d2 permite una 6,7
+T Fuerza eluyente|Aumenta con
+r Fase normal|Polaridad de la fase móvil|6
+r Fase inversa|Contenido en disolvente orgánico|7
+@quimica_analitica-11|Muestra|Tratamiento|Medida|Límite o resultado
+a1=Matriz orgánica con trazas; a2=Tejido con volátiles; a3=Complejo coloreado
+b1=Calcinación a 400-700 °C; b2=Congelar a −20 °C; b3=Variaciones continuas; b4=Digestión cerrada
+c1=Absorbancia; c2=Residuo inorgánico
+d1=Beer hasta 0,01 M; d2=Estequiometría; d3=Pérdida de Hg y As
+a1>b1 se trata por 1; a1>b4 se trata por 8,9; a2>b2 se debe 2; a3>b3 se estudia con 7
+b1>c2 deja el 1; b3>c1 mide la 12
+b1>d3 riesgo: 8; c1>d1 cumple 5; c1>d2 máxima indica la 7,12
+T Destrucción de la materia orgánica|Medio|Inconveniente
+r Vía seca|Mufla|Pierde elementos volátiles|8
+r Vía húmeda|Ácidos oxidantes|—|8

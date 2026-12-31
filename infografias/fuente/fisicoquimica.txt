@@ -1,0 +1,227 @@
+@fisicoquimica-01|Orden|Gráfica recta|Semivida|Unidades de k
+a1=Orden cero; a2=Primer orden; a3=Segundo orden; a4=Radiactividad
+b1=[A] y tiempo; b2=ln[A] y tiempo; b3=1/[A] y tiempo
+c1=[A]₀/2k; c2=ln 2/k, constante; c3=1/(k[A]₀)
+d1=mol·L⁻¹·s⁻¹; d2=s⁻¹; d3=L·mol⁻¹·s⁻¹
+a1>b1 da recta con 13; a2>b2 da recta con 3,14; a3>b3 da recta con 4,15; a4>a2 es de 7
+b1>c1 su semivida es 13; b2>c2 su semivida es 1,14; b3>c3 su semivida es 2,15
+c1>d1 y k en 5; c2>d2 y k en 5; c3>d3 y k en 5
+T Órdenes de reacción|Semivida|Unidades de k
+r Cero|Proporcional a [A]₀|mol·L⁻¹·s⁻¹|5,13
+r Uno|Constante|s⁻¹|1,5
+r Dos|Inversa a [A]₀|L·mol⁻¹·s⁻¹|2,5
+@fisicoquimica-02|Concepto|Se define por|Consecuencia|Herramienta
+a1=Etapa lenta; a2=Intermedio; a3=Estado de transición; a4=Preequilibrio
+b1=Mayor barrera; b2=Mínimo de energía; b3=Máximo de energía; b4=Etapa rápida reversible
+c1=Fija la velocidad; c2=Concentración casi constante; c3=E₁ − E₋₁ + E₂
+d1=Estado estacionario; d2=Métodos de relajación
+a1>c1 es la que 1; a2>b2 es un 8; a3>b3 es un 9; a4>b4 consiste en una 11
+b2>c2 suele tener 3; b4>c3 da una barrera de 6; b1>c1 si existe 1
+a1>b1 corresponde a la 1; c2>d1 permite aplicar el 3; b4>d2 se estudia con 7,12
+T Puntos de la superficie de energía|Tipo
+r Intermedio|Mínimo|8
+r Estado de transición|Máximo en la coordenada de reacción|9
+@fisicoquimica-03|Factor|Actúa sobre|Efecto|Límite
+a1=Temperatura; a2=Catalizador; a3=Entropía de activación; a4=Recombinación de radicales
+b1=Factor exponencial; b2=Energía de activación; b3=Factor de probabilidad
+c1=k mayor; c2=k casi independiente de T
+d1=No cambia el equilibrio; d2=No cambia ΔH
+a1>b1 aumenta el 1; a2>b2 reduce la 4; a3>b3 determina el 10; a4>b2 tiene casi nula la 3
+b1>c1 da 1; b2>c1 si baja, da 4,5; b2>c2 si es cero, da 3
+a2>d1 pero 15; a2>d2 pero 4
+T Ecuaciones de la velocidad|Parámetros
+r Arrhenius|Ea y factor preexponencial|1
+r Eyring|Entalpía y entropía de activación|9
+@fisicoquimica-04|Magnitud|Se compara o cambia|Condición|Resultado
+a1=Cociente Q; a2=ΔG°; a3=Temperatura
+b1=Q menor que K; b2=Q mayor que K; b3=−RT ln K; b4=Signo de ΔH°
+c1=ΔG negativa; c2=ΔG positiva; c3=Exotérmica; c4=Endotérmica
+d1=Avanza a productos; d2=Vuelve a reactivos; d3=K baja al calentar; d4=K sube al calentar
+a1>b1 puede estar en 6; a1>b2 puede estar en 6; a2>b3 equivale a 9; a3>b4 actúa según el 10
+b1>c1 implica 6; b2>c2 implica 6; b4>c3 si es negativo 4; b4>c4 si es positivo 4
+c1>d1 la reacción 6; c2>d2 la reacción 6; c3>d3 en ella 4; c4>d4 en ella 4
+T Efecto de calentar|Signo de ΔH°|K
+r Exotérmica|Negativo|Baja|4
+r Endotérmica|Positivo|Sube|4
+@fisicoquimica-05|Cambio|Magnitud afectada|Sentido|Ejemplo
+a1=Calentar; a2=Comprimir; a3=Gas inerte a volumen constante; a4=Retirar producto
+b1=Cambia K; b2=Cambia Q; b3=No cambia nada
+c1=Sentido endotérmico; c2=Menos moles de gas; c3=Hacia los productos
+d1=SO₃ vuelve a SO₂; d2=Amoníaco a presión alta; d3=Quemar metano
+a1>b1 es lo único que 6; a2>b2 solo 6; a3>b3 con gases ideales 4; a4>b2 solo 6
+b1>c1 al subir T va al 1; b2>c2 al comprimir va hacia 3; b2>c3 al quitar producto va 5
+c1>d1 explica que 1; c2>d2 explica el uso del 9; c3>d3 como al 5
+T Cómo influye cada factor|Efecto sobre el equilibrio
+r Temperatura|Cambia el valor de K|6
+r Presión|Va hacia menos moles de gas|3
+r Gas inerte a volumen constante|Ninguno|4
+@fisicoquimica-06|Ley o dato|Relaciona|Condición|Uso
+a1=Hess; a2=Kirchhoff; a3=Primer principio; a4=Calores de cambio de fase
+b1=Suma de etapas; b2=Capacidades caloríficas; b3=ΔU = q + w; b4=Sublimación, fusión y vaporización
+c1=Volumen constante; c2=Presión constante; c3=Adiabático
+d1=ΔU es el calor; d2=ΔH es el calor; d3=Los productos se calientan; d4=Entalpía a otra temperatura
+a1>b1 dice que vale la 4; a2>b2 usa 5; a3>b3 se escribe 19; a4>b4 relacionan 9
+b3>c1 se simplifica a 2; b3>c2 se transforma a 11; b3>c3 sin calor es 13
+c1>d1 en él 2; c3>d3 si es exotérmica 10; b2>d4 permiten hallar la 5
+c2>d2 como H = U + PV 1
+T Funciones de estado|¿Lo es?
+r U, H, S y G|Sí|20
+r Calor y trabajo|No|20
+@fisicoquimica-07|Condiciones|Función|Criterio|Ejemplo
+a1=Sistema aislado; a2=T y P constantes; a3=T y V constantes
+b1=Entropía; b2=Energía de Gibbs; b3=Energía de Helmholtz
+c1=Debe aumentar; c2=Debe ser negativa su variación; c3=Mínima en el equilibrio; c4=Variación nula
+d1=Mezcla de gases ideales; d2=Hielo a 0 °C; d3=Adsorción exotérmica
+a1>b1 se juzga con la 1; a2>b2 se juzga con la 3; a3>b3 se juzga con la 6
+b1>c1 en lo irreversible 1; b2>c2 para avanzar 3; b3>c3 es 6; b2>c4 en equilibrio tiene 7
+c2>d1 se cumple en la 9; c4>d2 se cumple en el 7; c2>d3 exige una 12
+T Signos y espontaneidad|ΔS positiva|ΔS negativa
+r ΔH negativa|Siempre|A baja temperatura|8,21
+r ΔH positiva|A alta temperatura|Nunca|22,23
+@fisicoquimica-08|Situación|Causa|Magnitud|Resultado
+a1=Presión baja y T alta; a2=Presión media; a3=Presión muy alta; a4=Expansión libre; a5=Expansión adiabática reversible
+b1=Moléculas muy separadas; b2=Atracciones; b3=Repulsiones; b4=Sin trabajo ni calor; b5=Trabajo a costa de U
+c1=Z = 1; c2=Z menor que 1; c3=Fugacidad mayor que la presión
+d1=Temperatura constante; d2=Temperatura baja; d3=Comportamiento ideal
+a1>b1 implica 1; a2>b2 dominan las 3; a3>b3 dominan las 4; a4>b4 ocurre 9; a5>b5 realiza 10
+b1>c1 dan 2; b2>c2 dan 3; b3>c3 dan 4; c1>d3 indica 2
+b4>d1 deja la 9; b5>d2 deja la 10
+T Expansiones de un gas ideal|Temperatura
+r Libre y adiabática|No cambia|9
+r Adiabática reversible|Baja|10
+@fisicoquimica-09|Elemento|Condición|Consecuencia|Ejemplo
+a1=Punto triple; a2=Punto crítico; a3=Curva líquido-vapor; a4=Curva sólido-líquido del agua
+b1=Tres fases, 0 grados de libertad; b2=Fin de la curva líquido-vapor; b3=Presión de vapor igual a la externa; b4=Volumen menor al fundir
+c1=Presión mínima del líquido; c2=No se licúa por presión; c3=Ebullición; c4=Pendiente negativa
+d1=Hielo que sublima a baja presión; d2=CO₂ sobre 31 °C; d3=Clausius-Clapeyron
+a1>b1 tiene 14; a2>b2 es el 3; a3>b3 marca 1; a4>b4 refleja un 9
+b1>c1 fija la 2; b2>c2 por encima 4; b3>c3 produce la 1; b4>c4 causa la 9,15
+c1>d1 explica el 8; c2>d2 se ve en el 4; a3>d3 se describe con 7
+T Grados de libertad de una sustancia pura|Fases|Grados de libertad
+r Área|1|2|14
+r Línea|2|1|14
+r Punto triple|3|0|14
+@fisicoquimica-10|Mezcla|Interacciones|Desviación|Consecuencia
+a1=Mezcla ideal; a2=Etanol y hexano; a3=Acetona y cloroformo; a4=Etanol y agua; a5=Gas en líquido
+b1=Todas parecidas; b2=A−B débiles; b3=A−B fuertes
+c1=Cumple Raoult; c2=Desviación positiva; c3=Desviación negativa; c4=Cumple Henry
+d1=Azeótropo de temperatura mínima; d2=Azeótropo de temperatura máxima; d3=Hierve entre los dos puros
+a1>c1 por eso 1; a2>c2 presentan 4; a3>c3 presentan 18; a4>d1 forman un 6; a5>c4 diluido 2
+b2>c2 causan la 17; b3>c3 causan la 18; a2>b2 tienen fuerzas 17; b1>c1 si son iguales 1,19; a3>b3 tienen fuerzas 18
+c1>d3 la mezcla 8; c2>d1 puede dar un 17; c3>d2 puede dar un 18
+T Desviaciones de Raoult|Presión de vapor|Azeótropo
+r Positiva|Mayor|Temperatura mínima|17
+r Negativa|Menor|Temperatura máxima|18
+@fisicoquimica-11|Causa|Propiedad|Corrección|Aplicación
+a1=Menor potencial químico del disolvente; a2=Electrolito
+b1=Descenso crioscópico; b2=Presión osmótica; b3=Ascenso ebulloscópico; b4=Menor presión de vapor
+c1=Factor de Van't Hoff; c2=Disolución ideal y diluida
+d1=Glicerina como anticongelante; d2=Masas molares altas; d3=NaCl casi duplica el efecto
+a1>b1 causa el 1,10; a1>b2 causa la 1,10; a1>b3 causa el 1,10; a1>b4 causa la 1,10; a2>c1 necesita el 4
+b1>c2 vale en 5; b2>c2 vale en 5; b2>c1 lleva el 4,11
+b1>d1 explica la 6; b2>d2 mide 12; c1>d3 explica que 7
+T Factor de Van't Hoff|i
+r Urea o glucosa|1|7
+r NaCl|2 aprox.|11
+r CaCl₂|3 aprox.|11
+@fisicoquimica-12|Electrolito|Ley|Magnitud|Resultado
+a1=Electrolito fuerte; a2=Electrolito débil; a3=Fuerza iónica; a4=H⁺ y OH⁻
+b1=Kohlrausch; b2=Ostwald; b3=Debye-Hückel; b4=Mecanismo de Grotthuss
+c1=Baja lineal con √c; c2=Grado de disociación; c3=Coeficiente de actividad menor que 1; c4=Movilidad muy alta
+d1=Mayor solubilidad de AgCl; d2=Tiende a 1 al diluir
+a1>b1 sigue la ley de 2; a2>b2 sigue la ley de 4; a3>b3 entra en la ley de 7; a4>b4 se mueven por el 13
+b1>c1 dice que 2; b2>c2 relaciona el 3,4; b3>c3 predice un 8; b4>c4 da una 13
+c3>d1 explica la 9; c3>d2 además 8
+T Conductividad molar al concentrar|Cómo baja
+r Electrolito fuerte|Poco y lineal con √c|2
+r Electrolito débil|Mucho, porque se disocia menos|1,3
+@fisicoquimica-13|Celda|Energía|Ecuación|Resultado
+a1=Pila galvánica; a2=Electrólisis; a3=Celda con corriente
+b1=Proceso espontáneo; b2=Proceso forzado; b3=Polarización
+c1=ΔG° = −nFE°; c2=Moles = I·t/(nF); c3=E = E° − (0,059/n) log Q
+d1=K mayor que 1; d2=Cloro desde sal común; d3=Desviación de Nernst
+a1>b1 aprovecha un 1; a2>b2 realiza un 8; a3>b3 puede sufrir 11
+b1>c1 se mide con 2; a1>c3 sigue 4,15; b2>c2 se calcula con 16
+c1>d1 si E° es positivo 1; c2>d2 da la cantidad de 10; b3>d3 es una 11
+T Signo del ánodo|Signo|Proceso
+r Pila galvánica|Negativo|Oxidación|18
+r Electrólisis|Positivo|Oxidación|18
+@fisicoquimica-14|Ley|Gradiente|Se transporta|Coeficiente
+a1=Fick; a2=Fourier; a3=Newton; a4=Stokes-Einstein
+b1=Concentración; b2=Temperatura; b3=Velocidad
+c1=Materia; c2=Calor; c3=Cantidad de movimiento
+d1=Coeficiente de difusión; d2=Viscosidad
+a1>b1 usa el de 1; a2>b2 usa el de 11; a2>c2 describe el paso de 11; a3>b3 usa el de 4; a4>d1 calcula el 3
+b1>c1 mueve 1; b3>c3 mueve 4; c1>d1 se mide con el 1; c3>d2 se mide con la 11
+a4>d2 relaciona D con la 3
+T Viscosidad al calentar|Cambio
+r Líquido|Baja|13
+r Gas|Sube|13
+@fisicoquimica-15|Sistema|Rasgo|Ángulo o capa|Resultado
+a1=Agua en vidrio; a2=Mercurio en vidrio; a3=Tensoactivo; a4=Langmuir; a5=BET
+b1=Menisco cóncavo; b2=Menisco convexo; b3=Se acumula en la superficie; b4=Sitios equivalentes
+c1=Ángulo menor que 90°; c2=Monocapa; c3=Varias capas
+d1=Ascenso capilar; d2=Descenso capilar; d3=Menor tensión superficial; d4=Saturación
+a1>b1 forma 10; a2>b2 forma 10; a3>b3 en agua 5; a4>b4 supone 8; a5>c3 describe 11
+b1>c1 tiene un 4; b4>c2 forman una 8; b2>d2 va con 10; b3>d3 produce 5
+c1>d1 favorece el 9,10; c2>d4 predice 8
+T Isotermas de adsorción|Capas
+r Langmuir|Una|8
+r BET|Varias|11
+@fisicoquimica-16|Fenómeno o modelo|Relación|Depende de|Consecuencia
+a1=Efecto fotoeléctrico; a2=De Broglie; a3=Oscilador armónico; a4=Born-Oppenheimer; a5=Función de onda
+b1=E = hν − φ; b2=λ = h/(m·v); b3=E = (v + ½)hν; b4=Núcleos fijos
+c1=Frecuencia; c2=Velocidad; c3=Diferencia de masa; c4=Normalización
+d1=Recta de energía cinética; d2=Niveles equiespaciados; d3=Hartree-Fock; d4=Probabilidad total 1
+a1>b1 cumple 13; a2>b2 cumple 14; a3>b3 cumple 16; a4>b4 supone 9; a5>c4 exige 6
+b1>c1 depende de la 1; b2>c2 baja con la 3; b4>c3 se justifica por la 9
+c1>d1 da una 1; b3>d2 da 4; b4>d3 es la base de 9; c4>d4 significa 6
+T Sistemas modelo|Niveles de energía
+r Oscilador armónico|Equiespaciados|4,16
+r Partícula en una caja|Crecen con n²|16
+r Rotor rígido|B·J(J + 1)|16
+@fisicoquimica-17|Estado de partida|Proceso|Tipo|Rasgo
+a1=Singulete excitado; a2=Triplete excitado; a3=Vibración molecular; a4=Reacción química
+b1=Fluorescencia; b2=Fosforescencia; b3=Conversión interna; b4=Cruce entre sistemas; b5=Absorción infrarroja; b6=Quimioluminiscencia
+c1=Radiante; c2=No radiante; c3=Exige cambio de dipolo
+d1=Rápida; d2=Lenta; d3=N₂ y O₂ no absorben
+a1>b1 emite por 15; a2>b2 emite por 15; a1>b3 decae por 6; a1>b4 pasa a triplete por 16; a3>b5 se detecta por 14; a4>b6 causa la 7
+b1>c1 es 15; b2>c1 es 15; b3>c2 es 6; b4>c2 es un paso 16; b5>c3 y por eso 14; b6>c1 es 7
+b1>d1 es 5; b2>d2 es 5; c3>d3 por eso 8,14
+T Modos de vibración|Fórmula|Ejemplo
+r Lineal|3N − 5|CO₂: 4|13
+r No lineal|3N − 6|Agua: 3|13
+@fisicoquimica-18|Partículas|Estadística|Magnitud|Resultado
+a1=Discernibles; a2=Fermiones; a3=Bosones; a4=Microestados
+b1=Maxwell-Boltzmann; b2=Fermi-Dirac; b3=Bose-Einstein; b4=S = k·ln W
+c1=Función de partición; c2=Una por estado; c3=Sin límite de ocupación
+d1=Población de cada nivel; d2=Propiedades termodinámicas; d3=Entropía
+a1>b1 siguen 5; a2>b2 siguen 8; a3>b3 siguen 9; a4>b4 entran en 3
+b1>c1 se resume en la 1,10; b2>c2 permite 8; b3>c3 permite 9
+c1>d1 da la 1; c1>d2 da las 2; b4>d3 define la 3
+T Estadísticas|Partículas|Ejemplo
+r Fermi-Dirac|Fermiones|Electrones|8
+r Bose-Einstein|Bosones|Fotones|9
+@fisicoquimica-19|Estímulo|Material|Respuesta|Nombre
+a1=Calor; a2=Luz; a3=Campo magnético; a4=Tensión mecánica; a5=Frío extremo
+b1=Metal; b2=Semiconductor; b3=Superconductor; b4=Portadores en movimiento
+c1=Más resistividad; c2=Más portadores; c3=Resistencia nula; c4=Deformación recuperable; c5=Deformación permanente lenta
+d1=Fotoconductividad; d2=Efecto Hall; d3=Elasticidad; d4=Termofluencia
+a1>b1 actúa sobre el 1; a2>b2 actúa sobre el 4; a3>b4 desvía a los 6; a5>b3 activa al 2; a4>c4 pequeña da una 8; a4>c5 con calor da una 9
+b1>c1 presenta 1; b2>c2 genera 4; b3>c3 tiene 2; b4>d2 dan el 6
+c2>d1 se llama 4; c4>d3 se llama 8; c5>d4 se llama 9
+T Conductividad al calentar|Cambio
+r Metal|Disminuye|1
+r Semiconductor|Aumenta|15
+@fisicoquimica-20|Molécula|Fuerza|Medida|Consecuencia
+a1=Alcoholes; a2=Alcanos; a3=Haluros de hidrógeno; a4=Moléculas apolares en agua
+b1=Enlace de hidrógeno; b2=Fuerzas de London; b3=Efecto hidrofóbico
+c1=Entalpía de vaporización; c2=Área de contacto; c3=Entropía del agua
+d1=Ebullición más alta; d2=Clatrato
+a1>b1 forman 1,2; a2>b2 solo tienen 3; a3>b1 forman 5; a4>b3 muestran el 10
+b1>c1 se estima con la 5; b2>c2 crecen con el 9; b3>c3 depende de la 10
+b1>d1 da una 1,2; c2>d1 si es mayor, da una 9; a4>d2 forman un 4
+T Energía de las interacciones|kJ/mol
+r London|1-10|8
+r Dipolo-dipolo|5-25|8
+r Enlace de hidrógeno|10-40|8
