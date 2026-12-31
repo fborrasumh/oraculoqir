@@ -2489,7 +2489,13 @@
      ]
     }
    ],
-   "novedades": [],
+   "novedades": [
+    {
+     "texto": "La IUPAC revisó en 2024 las masas atómicas estándar del gadolinio (157,249), del lutecio (174,96669) y del circonio (91,222).",
+     "fuente": "IUPAC, 2024",
+     "url": "https://iupac.org/standard-atomic-weights-of-three-technology-critical-elements-revised/"
+    }
+   ],
    "tarjetas": [
     {
      "p": "¿Qué ion usan los contrastes de resonancia?",
@@ -2920,7 +2926,13 @@
      ]
     }
    ],
-   "novedades": [],
+   "novedades": [
+    {
+     "texto": "El Nobel de Química de 2025 premió a Susumu Kitagawa, Richard Robson y Omar M. Yaghi por las redes metalorgánicas (MOF): iones metálicos unidos por ligandos orgánicos largos que forman cristales con grandes cavidades.",
+     "fuente": "Nobel Prize, 2025",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2025/press-release/"
+    }
+   ],
    "tarjetas": [
     {
      "p": "¿Qué geometría tiene Pt(II)?",

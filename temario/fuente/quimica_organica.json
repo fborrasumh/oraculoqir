@@ -583,7 +583,13 @@
      ]
     }
    ],
-   "novedades": [],
+   "novedades": [
+    {
+     "texto": "El Nobel de Química de 2026 premió a Henri B. Kagan y Kenso Soai por los efectos no lineales y la autocatálisis en la síntesis orgánica asimétrica.",
+     "fuente": "Nobel Prize, 2026",
+     "url": "https://www.nobelprize.org/prizes/chemistry/2026/summary/"
+    }
+   ],
    "tarjetas": [
     {
      "p": "¿Qué es una mezcla racémica?",

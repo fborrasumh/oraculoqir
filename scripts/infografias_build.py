@@ -221,7 +221,12 @@ sangre posicion centro minima maximo minimo maxima primaria secundaria terciaria
 ausencia presencia capacidad cantidad numero tiempo valor valores escaso continua continuo diaria diario temprana progresiva calidad relacion comunicacion trabajo ambiente entorno elementos conocimiento contacto sirve incluir
 simple multiple directa directo indirecta propio propia espanola espana nacional autonoma comunidad manual aplicar aplica define mide incluye produce exige permite indica requiere depende central local activa activo mantener
 desarrollo refuerzo situacion situaciones hospital domicilio tejido color aparece rapida rapido lenta lento organos organo apoyo seguridad adecuada especial especiales basica basicas basico basicos llamada segura seguro cerca
-mejora reduce retirar revisar buscar iniciar elegir ayuda nuevo nueva nuevos altos bajos debajo encima lateral abierta cerrada libre ideal union mixta mixto igual menudo hechos lugar parte partes orden plazo comun comunes'''.split())
+mejora reduce retirar revisar buscar iniciar elegir ayuda nuevo nueva nuevos altos bajos debajo encima lateral abierta cerrada libre ideal union mixta mixto igual menudo hechos lugar parte partes orden plazo comun comunes
+interno largo larga prueba positivo positiva negativo negativa curva alarga derecha izquierda centro centros vecinos quimica quimico reaccion molecular moleculares caracter movimiento transferencia terminos pequena pequeno grande acceso estructura
+primario varios regla fragmento avanza productos vuelta fuente metodos campo angular estados propiedades supera probabilidad efecto celular inversa rompe media velocidad constante funcionales reconocimiento referencia libres
+aislado orientacion contraste medias corriente exceso estacionaria universal ascenso limite blanco termica saliente sensible debiles duros blandos componentes coeficiente mecanismos etapa camara detiene organizacion falla unidad pared
+circular sitio momento mezcla matriz muestras lineal preparacion paralelas analisis controlado angulo plano giran filtro calor calentamiento organica inorganico concentracion disolucion junto enlace enlaces compuesto compuestos sustancia sustancias
+inerte triple hueco catalisis senal extraccion fuerzas electronica electronico atomo atomos molecula moleculas error errores diluir cociente retencion eficacia aparato desviacion'''.split())
 def terminos(s):
     p = re.findall(r'[a-z0-9ñ]+', norm(s))
     u = {x for x in p if len(x) >= 5 and x not in GEN and not x[0].isdigit()}
@@ -281,7 +286,7 @@ def cuerpo(k, G, C, ant=None, sig=None, imp=False):
     if not imp:
         s += '<nav class="nv">' + (f'<a href="{ant}.html">← {E(POR[ant][1]["nombre"])}</a>' if ant else '<span></span>') + (f'<a href="{sig}.html">{E(POR[sig][1]["nombre"])} →</a>' if sig else '<span></span>') + '</nav>'
     s += '</main>\n<footer>' + (f'<b><a href="#indice">Índice</a> · <a href="{WEB}infografias/temas/{k}.html">Ver esta infografía en la web</a></b> · ' if imp else '')
-    s += f'Contenido: temario de <a href="{WEB}temario/">OráculoQIR</a> (<a href="{GH}temario/{a["id"]}/{k}.md">ficha del tema</a>). Cita = año·número de pregunta. Un guion indica que la ficha no recoge el dato. Relaciones redactadas con IA: contrástalas antes de usarlas en la práctica clínica.'
+    s += f'Contenido: temario de <a href="{WEB}temario/">OráculoQIR</a> (<a href="{GH}temario/{a["id"]}/{k}.md">ficha del tema</a>). Cita = año·número de pregunta. Un guion indica que la ficha no recoge el dato. Relaciones redactadas con IA: contrástalas con la bibliografía.'
     return s + ('' if imp else f' <span class="solo"><a href="{WEB}?tema={k}">Practicar este tema</a></span>') + '</footer>', cr
 
 EXTRA = '@media print{.m1 .he{font-size:8.5px}.m2 .he{font-size:7.9px}.m3 .he{font-size:7.3px}.m2 .he small,.m3 .he small{font-size:7px}}\n'
@@ -331,7 +336,7 @@ def main():
     li = ''
     for a in ind:
         li += f'<h2>{E(a["n"])}</h2>' + ''.join(f'<p><a href="#{t["id"]}">{E(t["n"])}</a><b>{pag.get(t["id"], "000")}</b><a class="w" href="{WEB}infografias/temas/{t["id"]}.html">web</a></p>' for t in a['t'])
-    ix = f'<div id="indice"><h1>Infografías QIR · Índice</h1><p class="pr">{len(G)} infografías a partir del temario de <a href="{WEB}">OráculoQIR</a>. Pulsa un tema para ir a su página, o «web» para abrir su versión interactiva. Índice en línea: <a href="{WEB}infografias/">fborrasumh.github.io/oraculoqir/infografias/</a>. Relaciones redactadas con IA: contrástalas antes de usarlas en la práctica clínica.</p><div class="lis">{li}</div></div>'
+    ix = f'<div id="indice"><h1>Infografías QIR · Índice</h1><p class="pr">{len(G)} infografías a partir del temario de <a href="{WEB}">OráculoQIR</a>. Pulsa un tema para ir a su página, o «web» para abrir su versión interactiva. Índice en línea: <a href="{WEB}infografias/">fborrasumh.github.io/oraculoqir/infografias/</a>. Relaciones redactadas con IA: contrástalas con la bibliografía.</p><div class="lis">{li}</div></div>'
     (I / '_imprimir.html').write_text(cabecera('Infografías QIR · OráculoQIR', 'Todas las infografías', css + ICSS) + ix + ''.join(imp) + '</body></html>', encoding='utf-8')
     print(f'{len(G)} infografías · {rel} relaciones · {sum(1 for g in G.values() for r in g["e"] if r["q"]) / max(1, rel):.0%} ya preguntadas · conexiones por tema {sum(map(len, C.values())) / max(1, len(C)):.1f} · más cruces: {sorted(cruces.items(), key=lambda x: -x[1])[:4]}')
 

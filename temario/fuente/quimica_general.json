@@ -1201,7 +1201,13 @@
      ]
     }
    ],
-   "novedades": [],
+   "novedades": [
+    {
+     "texto": "Desde mayo de 2019 el mol se define como exactamente 6,02214076·10²³ entidades elementales y ya no depende del kilogramo.",
+     "fuente": "IUPAC, 2019",
+     "url": "https://iupac.org/new-definition-mole-arrived"
+    }
+   ],
    "tarjetas": [
     {
      "p": "¿Qué ley describe CO y CO₂ con masas en relación sencilla?",

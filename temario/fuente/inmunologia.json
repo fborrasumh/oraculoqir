@@ -89,7 +89,13 @@
      ]
     }
    ],
-   "novedades": [],
+   "novedades": [
+    {
+     "texto": "El Nobel de Medicina de 2025 premió los descubrimientos sobre la tolerancia inmunitaria periférica.",
+     "fuente": "Nobel Prize, 2025",
+     "url": "https://www.nobelprize.org/prizes/medicine/laureates/"
+    }
+   ],
    "tarjetas": [
     {
      "p": "¿Qué le hace el calor a la afinidad antígeno-anticuerpo?",

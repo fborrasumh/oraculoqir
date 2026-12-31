@@ -871,7 +871,13 @@
      ]
     }
    ],
-   "novedades": [],
+   "novedades": [
+    {
+     "texto": "Desde agosto de 2018 hay una séptima clase de enzimas, EC 7, las translocasas.",
+     "fuente": "IUBMB, 2018",
+     "url": "https://iubmb.qmul.ac.uk/enzyme/EC7/"
+    }
+   ],
    "tarjetas": [
     {
      "p": "¿Cambia una enzima la constante de equilibrio?",

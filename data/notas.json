@@ -9,5 +9,102 @@
   "  origen: quién la ha propuesto (IA, aviso de usuario, profesor…) · revisada: true cuando la ha confirmado una persona · aviso: enlace a la incidencia de GitHub, si la hay",
   "Para quitar una nota, borra su entrada. Las pruebas de datos comprueban que cada id existe y que los campos son válidos."
  ],
- "notas": {}
+ "notas": {
+  "2017-070": {
+   "estado": "discutible",
+   "nota": "El análisis discriminante lineal parte de grupos conocidos: es una técnica de reconocimiento de pautas supervisado (opción 2), no una regresión simple.",
+   "opcion_actual": 2,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2019-009": {
+   "estado": "discutible",
+   "nota": "La aspartato transcarbamilasa regula la síntesis de pirimidinas en bacterias. En animales el control principal está en la carbamoil fosfato sintetasa II, que no aparece entre las opciones.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2019-037": {
+   "estado": "discutible",
+   "nota": "El inhibidor clásico de la acetil-CoA carboxilasa es el palmitoil-CoA. El malonil-CoA es su producto y se conoce sobre todo por inhibir la carnitina palmitoiltransferasa I.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2019-221": {
+   "estado": "discutible",
+   "nota": "Cuanto mayor es la constante de fuerza, más estrecho es el pozo de la parábola, no más ancho. En el oscilador armónico los niveles sí están igualmente espaciados (opción 1).",
+   "opcion_actual": 1,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2020-171": {
+   "estado": "discutible",
+   "nota": "Solo la entropía de un sistema aislado no puede disminuir nunca. Un sistema cerrado puede ceder calor al entorno y bajar su entropía.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2021-177": {
+   "estado": "discutible",
+   "nota": "La anemia perniciosa se debe a la falta de vitamina B12 por déficit de factor intrínseco. El cobalto solo interviene de forma indirecta, como metal de esa vitamina.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2022-157": {
+   "estado": "discutible",
+   "nota": "La gluconeogénesis renal ocurre en la corteza del riñón. «Corteza adrenal» nombra la glándula suprarrenal, así que el enunciado parece contener una errata.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2023-044": {
+   "estado": "discutible",
+   "nota": "Los átomos que se citan como típicos del enlace de hidrógeno son N, O y F. El cloro no suele incluirse, aunque las demás opciones encajan peor.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2023-147": {
+   "estado": "discutible",
+   "nota": "La aldólica del 2-metilpropanal da 3-hidroxi-2,2,4-trimetilpentanal: el carbono 2 lleva dos metilos. El nombre 2,3,4-trimetil de la opción oficial no corresponde a ese producto.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2024-093": {
+   "estado": "discutible",
+   "nota": "La aldólica del 2-metilpropanal da 3-hidroxi-2,2,4-trimetilpentanal: el carbono 2 lleva dos metilos. El nombre 2,3,4-trimetil de la opción oficial no corresponde a ese producto.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2025-158": {
+   "estado": "discutible",
+   "nota": "Son dos proporciones medidas en los mismos pacientes, es decir, datos emparejados. La prueba adecuada es la de McNemar, no la ji-cuadrado de independencia; entre las opciones, la oficial es la más próxima.",
+   "opcion_actual": null,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  },
+  "2026-127": {
+   "estado": "discutible",
+   "nota": "En la valoración de un ácido fuerte con una base fuerte el pH salta aproximadamente de 4 a 10 con disoluciones 0,1 M, y el naranja de metilo se acepta habitualmente como indicador (opción 1).",
+   "opcion_actual": 1,
+   "origen": "Revisión con Claude Opus 5.6, 2026-12-31",
+   "revisada": false,
+   "aviso": ""
+  }
+ }
 }

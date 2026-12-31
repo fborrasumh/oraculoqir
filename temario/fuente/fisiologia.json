@@ -171,7 +171,13 @@
      ]
     }
    ],
-   "novedades": [],
+   "novedades": [
+    {
+     "texto": "El Nobel de Medicina de 2026 premió a Karl Deisseroth, Peter Hegemann y Georg Nagel por los canales iónicos que se abren con la luz y la optogenética.",
+     "fuente": "Nobel Prize, 2026",
+     "url": "https://www.nobelprize.org/prizes/medicine/2026/summary/"
+    }
+   ],
    "tarjetas": [
     {
      "p": "¿Cuántos iones mueve la bomba de Na⁺-K⁺?",
