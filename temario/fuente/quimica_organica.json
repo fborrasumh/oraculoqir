@@ -1,0 +1,5184 @@
+{
+ "asig": "quimica_organica",
+ "temas": [
+  {
+   "id": "quimica_organica-01",
+   "nombre": "Hibridación, resonancia y efectos electrónicos",
+   "resumen": "Estructura del carbono y efectos que estabilizan cargas. Es la base para razonar acidez, reactividad y orientación.",
+   "hechos": [
+    {
+     "texto": "El carbono del etileno y el carbono carbonílico tienen hibridación sp².",
+     "preguntas": [
+      "2023-122",
+      "2016-094",
+      "2017-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nitrógeno de las aminas tiene hibridación sp³.",
+     "preguntas": [
+      "2018-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Carbocationes y radicales tienen el carbono en disposición plana trigonal.",
+     "preguntas": [
+      "2020-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la resonancia solo se mueven electrones, nunca átomos.",
+     "preguntas": [
+      "2022-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El catión alilo es más estable que los cationes metilo, etilo e isopropilo.",
+     "preguntas": [
+      "2023-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hiperconjugación explica que los grupos alquilo estabilicen un enlace π vecino.",
+     "preguntas": [
+      "2015-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el carboxilato, la carga se reparte por resonancia. Los oxígenos además la estabilizan por efecto inductivo sustractor.",
+     "preguntas": [
+      "2016-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un efecto electrónico es la alteración de la distribución de electrones por la interacción entre grupos.",
+     "preguntas": [
+      "2019-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La distancia C−C es menor en el eteno que en compuestos con enlaces más largos.",
+     "preguntas": [
+      "2024-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetileno tiene enlaces C−H polarizados. La plantilla lo relaciona con su solubilidad en agua.",
+     "preguntas": [
+      "2022-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala H₀ de Hammett describe acidez.",
+     "preguntas": [
+      "2025-151"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estabilidad de intermedios",
+     "puntos": [
+      "Carbocationes: terciario > secundario > primario > metilo; alilo y bencilo se estabilizan por resonancia.",
+      "Los carbaniones siguen el orden contrario: metilo > primario > secundario > terciario.",
+      "Un carbono sp tiene más carácter s, es más electronegativo y su C−H es más ácido."
+     ]
+    },
+    {
+     "titulo": "Longitudes",
+     "puntos": [
+      "C≡C mide 1,20 Å, C=C 1,34 Å, C−C aromático 1,39 Å y C−C 1,54 Å.",
+      "Efecto inductivo: se transmite por enlaces σ y se debilita con la distancia. Efecto mesómero: se transmite por el sistema π."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué hibridación tiene el C carbonílico?",
+     "r": "sp²."
+    },
+    {
+     "p": "¿Qué se mueve en las formas resonantes?",
+     "r": "Solo los electrones."
+    },
+    {
+     "p": "¿Qué geometría tiene un carbocatión?",
+     "r": "Plana trigonal."
+    },
+    {
+     "p": "¿Qué efecto explica que un alquilo estabilice un C=C?",
+     "r": "La hiperconjugación."
+    },
+    {
+     "p": "¿Cuál es el orden de estabilidad de los carbocationes?",
+     "r": "Terciario > secundario > primario > metilo."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-02",
+   "nombre": "Alcanos y propiedades físicas de los compuestos orgánicos",
+   "resumen": "Puntos de ebullición, densidad e isomería de los hidrocarburos.",
+   "hechos": [
+    {
+     "texto": "La fórmula CₙH₂ₙ₊₂ vale para los alcanos lineales y para los ramificados.",
+     "preguntas": [
+      "2021-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla de 2022 da por falso que un alcano ramificado funda siempre a menor temperatura que el lineal.",
+     "preguntas": [
+      "2022-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La etanamida hierve a más temperatura que otros compuestos de masa similar, por sus enlaces de hidrógeno.",
+     "preguntas": [
+      "2024-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que el clorometano hierva a más temperatura que el yodometano.",
+     "preguntas": [
+      "2022-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diclorometano es más denso que el agua.",
+     "preguntas": [
+      "2026-077",
+      "2024-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El perfluorooctano tiene 18 átomos de flúor.",
+     "preguntas": [
+      "2017-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un hidrocarburo acíclico con dos triples enlaces tiene la fórmula CₙH₂ₙ₋₆.",
+     "preguntas": [
+      "2023-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "C₁₀H₁₈ tiene dos insaturaciones. Si consume 2 moles de H₂, no tiene anillos.",
+     "preguntas": [
+      "2021-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Existen cuatro alquenos isómeros de fórmula C₄H₈.",
+     "preguntas": [
+      "2025-107"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Insaturaciones",
+     "puntos": [
+      "Grado de insaturación = (2C + 2 + N − H − X) / 2.",
+      "Cada anillo o doble enlace cuenta 1; cada triple enlace cuenta 2."
+     ]
+    },
+    {
+     "titulo": "Propiedades",
+     "puntos": [
+      "El punto de ebullición sube con la masa y baja con la ramificación.",
+      "El punto de fusión depende del empaquetamiento: una molécula muy simétrica, como el neopentano, funde a temperatura alta.",
+      "Son más densos que el agua CH₂Cl₂, CHCl₃ y CCl₄; menos densos, el éter, el hexano y el tolueno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la fórmula de un alcano ramificado acíclico?",
+     "r": "CₙH₂ₙ₊₂."
+    },
+    {
+     "p": "¿Qué disolvente queda debajo del agua, CH₂Cl₂ o éter?",
+     "r": "CH₂Cl₂."
+    },
+    {
+     "p": "¿Cuántas insaturaciones suma un triple enlace?",
+     "r": "2."
+    },
+    {
+     "p": "¿Cuántos alquenos C₄H₈ hay?",
+     "r": "4."
+    },
+    {
+     "p": "¿Qué le hace la ramificación al punto de ebullición?",
+     "r": "Lo baja."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-03",
+   "nombre": "Grupos funcionales, nomenclatura y retrosíntesis",
+   "resumen": "Prioridad de los grupos funcionales según la IUPAC y nombres de sustituyentes. La prioridad se ha preguntado cinco años.",
+   "hechos": [
+    {
+     "texto": "Los grupos funcionales son las unidades estructurales responsables de las reacciones de una molécula.",
+     "preguntas": [
+      "2021-065",
+      "2018-099",
+      "2022-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido carboxílico es el grupo prioritario entre los habituales.",
+     "preguntas": [
+      "2015-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El éster y la amida tienen prioridad sobre nitrilo, aldehído, cetona y alcohol.",
+     "preguntas": [
+      "2019-118",
+      "2017-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nitrilo tiene prioridad sobre aldehído, cetona, alcohol y amina.",
+     "preguntas": [
+      "2016-090",
+      "2018-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sustituyente −SH se nombra «sulfanil» y −COOCH₃, «metoxicarbonil», propio de un éster.",
+     "preguntas": [
+      "2017-097",
+      "2018-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nombre correcto de (CH₃)₂CHCH₂CH(OH)CH₂CH₃ es 5-metil-3-hexanol.",
+     "preguntas": [
+      "2020-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El isopreno es 2-metil-1,3-butadieno.",
+     "preguntas": [
+      "2014-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La retrosíntesis sirve para diseñar rutas hacia una molécula dada.",
+     "preguntas": [
+      "2026-050"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Orden de prioridad",
+     "puntos": [
+      "Ácido carboxílico > anhídrido > éster > haluro de ácido > amida > nitrilo > aldehído > cetona > alcohol > tiol > amina.",
+      "Los éteres, los halógenos y el grupo nitro se nombran siempre como prefijos."
+     ]
+    },
+    {
+     "titulo": "Prefijos",
+     "puntos": [
+      "−OH hidroxi; −NH₂ amino; C=O oxo; −CN ciano; −CHO formil.",
+      "La cadena principal se numera para dar el localizador más bajo al grupo principal, no a los sustituyentes."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué grupo es prioritario, nitrilo o aldehído?",
+     "r": "El nitrilo."
+    },
+    {
+     "p": "¿Qué prefijo se usa para −SH?",
+     "r": "Sulfanil."
+    },
+    {
+     "p": "¿Qué es el isopreno?",
+     "r": "2-metil-1,3-butadieno."
+    },
+    {
+     "p": "¿Para qué sirve la retrosíntesis?",
+     "r": "Para diseñar rutas sintéticas."
+    },
+    {
+     "p": "¿Qué grupo se nombra siempre como prefijo?",
+     "r": "El nitro, por ejemplo."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-04",
+   "nombre": "Quiralidad, configuración y número de estereoisómeros",
+   "resumen": "Contar estereoisómeros, asignar R/S y distinguir enantiómeros, diastereómeros y formas meso. Es uno de los temas más constantes.",
+   "hechos": [
+    {
+     "texto": "Una molécula quiral no se puede superponer con su imagen especular.",
+     "preguntas": [
+      "2016-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay moléculas quirales sin estereocentros.",
+     "preguntas": [
+      "2021-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una molécula quiral puede tener un eje de rotación propio.",
+     "preguntas": [
+      "2020-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La actividad óptica es la capacidad de girar el plano de la luz polarizada.",
+     "preguntas": [
+      "2018-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los diastereómeros son estereoisómeros que no son imágenes especulares. Tienen propiedades físicas distintas.",
+     "preguntas": [
+      "2022-174",
+      "2021-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "(2R,3R) y (2S,3S) son enantiómeros.",
+     "preguntas": [
+      "2026-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una forma meso es aquiral aunque tenga centros de quiralidad. El cis-1,2-dibromociclobutano es meso.",
+     "preguntas": [
+      "2016-103",
+      "2020-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El (R,R)-1,2-dibromociclobutano es quiral.",
+     "preguntas": [
+      "2023-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con dos centros distintos hay 4 estereoisómeros, como en el 2-bromo-3-clorobutano.",
+     "preguntas": [
+      "2017-124",
+      "2026-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1,2-diclorociclopropano tiene 3: una forma meso y un par de enantiómeros.",
+     "preguntas": [
+      "2019-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 3-metilciclohexano-1,2-diol tiene 8 y una aldohexosa, 16.",
+     "preguntas": [
+      "2014-077",
+      "2014-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Primera regla de Cahn-Ingold-Prelog: tiene prioridad el átomo unido de mayor número atómico.",
+     "preguntas": [
+      "2026-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los isómeros constitucionales difieren en la conectividad de sus átomos.",
+     "preguntas": [
+      "2025-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay que saber pasar de una proyección a R/S, como en la treonina 2R,3R o en el (2S,3R)-2-bromo-3-clorobutano.",
+     "preguntas": [
+      "2026-081",
+      "2025-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La proyección con los dos −OH a la derecha y CHO arriba, de cuatro carbonos, es la D-eritrosa.",
+     "preguntas": [
+      "2025-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los dos protones del C3 del (R)-2-butanol son diastereotópicos.",
+     "preguntas": [
+      "2026-082"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Recuento",
+     "puntos": [
+      "El máximo es 2ⁿ con n centros; las formas meso reducen el número.",
+      "Los alenos disustituidos y los bifenilos impedidos son quirales sin centro."
+     ]
+    },
+    {
+     "titulo": "Proyección de Fischer",
+     "puntos": [
+      "Los enlaces horizontales salen hacia el observador y los verticales se alejan.",
+      "Intercambiar dos grupos invierte la configuración; dos intercambios la dejan igual."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántos estereoisómeros tiene una aldohexosa?",
+     "r": "16."
+    },
+    {
+     "p": "¿Qué es una forma meso?",
+     "r": "Una molécula aquiral con centros de quiralidad."
+    },
+    {
+     "p": "¿Son iguales las propiedades físicas de dos diastereómeros?",
+     "r": "No."
+    },
+    {
+     "p": "¿Cuántos estereoisómeros tiene el 1,2-diclorociclopropano?",
+     "r": "3."
+    },
+    {
+     "p": "¿Qué criterio va primero en CIP?",
+     "r": "El número atómico del átomo unido."
+    },
+    {
+     "p": "¿Hay moléculas quirales sin estereocentros?",
+     "r": "Sí, como algunos alenos."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-05",
+   "nombre": "Mezclas racémicas, resolución y síntesis enantioselectiva",
+   "resumen": "Qué es un racemato, cómo se separa y cómo se obtiene un solo enantiómero.",
+   "hechos": [
+    {
+     "texto": "Una mezcla racémica contiene cantidades equimolares de los dos enantiómeros.",
+     "preguntas": [
+      "2026-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Separar una mezcla racémica en sus componentes se llama resolución. Se usa un reactivo quiral.",
+     "preguntas": [
+      "2019-100",
+      "2026-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un racemato con un enantiómero puro de otro compuesto da dos diastereómeros.",
+     "preguntas": [
+      "2022-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La síntesis enantioselectiva da un producto ópticamente activo desde uno inactivo, con un catalizador quiral.",
+     "preguntas": [
+      "2022-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una reacción estereoselectiva forma uno de los estereoisómeros posibles en mayor cantidad.",
+     "preguntas": [
+      "2016-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bromación del butano en C2 crea una molécula quiral, pero se obtiene racémica.",
+     "preguntas": [
+      "2020-042"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Resolución",
+     "puntos": [
+      "Los diastereómeros se separan por cristalización o cromatografía y después se recupera cada enantiómero.",
+      "La destilación o la cromatografía en sílice normal no separan enantiómeros.",
+      "La cromatografía quiral usa una fase estacionaria quiral."
+     ]
+    },
+    {
+     "titulo": "Vocabulario",
+     "puntos": [
+      "Estereoselectiva: prefiere un estereoisómero. Estereoespecífica: la configuración del reactivo decide la del producto.",
+      "Exceso enantiomérico = % del mayoritario − % del minoritario."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es una mezcla racémica?",
+     "r": "Cantidades iguales de dos enantiómeros."
+    },
+    {
+     "p": "¿Qué se forma con un racemato y un reactivo quiral puro?",
+     "r": "Dos diastereómeros."
+    },
+    {
+     "p": "¿Por qué no sirve la destilación simple para separar enantiómeros?",
+     "r": "Porque tienen el mismo punto de ebullición."
+    },
+    {
+     "p": "¿Qué necesita una síntesis enantioselectiva?",
+     "r": "Un catalizador, reactivo o auxiliar quiral."
+    },
+    {
+     "p": "¿Qué diferencia hay entre estereoselectiva y estereoespecífica?",
+     "r": "En la segunda, el reactivo fija el estereoisómero que se forma."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-06",
+   "nombre": "Conformaciones de alcanos y ciclohexanos",
+   "resumen": "Proyección de Newman, conformación silla y posiciones axial y ecuatorial.",
+   "hechos": [
+    {
+     "texto": "En la proyección de Newman se mira a lo largo de un enlace C−C: el carbono frontal es un punto y el posterior, un círculo.",
+     "preguntas": [
+      "2019-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la conformación eclipsada del etano hay hidrógenos con ángulo diedro de 0°.",
+     "preguntas": [
+      "2019-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hidrógenos con ángulo diedro de 180° están en disposición anti.",
+     "preguntas": [
+      "2018-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1,1-dimetilciclohexano tiene siempre un metilo ecuatorial y otro axial.",
+     "preguntas": [
+      "2017-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la β-D-glucopiranosa todos los sustituyentes son ecuatoriales.",
+     "preguntas": [
+      "2014-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trans-1-cloro-3-etilciclohexano tiene un grupo axial y otro ecuatorial. El etilo, más voluminoso, ocupa la ecuatorial.",
+     "preguntas": [
+      "2017-232"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Energías",
+     "puntos": [
+      "Etano: la forma eclipsada tiene unos 12 kJ/mol más que la alternada.",
+      "Butano: anti < gauche < eclipsada en energía."
+     ]
+    },
+    {
+     "titulo": "Ciclohexano disustituido",
+     "puntos": [
+      "1,2-trans, 1,3-cis y 1,4-trans pueden tener los dos grupos ecuatoriales.",
+      "1,2-cis, 1,3-trans y 1,4-cis tienen siempre uno axial y otro ecuatorial.",
+      "El grupo terc-butilo ocupa casi siempre la posición ecuatorial y fija la silla."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué conformación del etano es la más estable?",
+     "r": "La alternada."
+    },
+    {
+     "p": "¿Qué posición prefiere el grupo más voluminoso?",
+     "r": "La ecuatorial."
+    },
+    {
+     "p": "¿Qué azúcar tiene todos sus sustituyentes ecuatoriales?",
+     "r": "La β-D-glucopiranosa."
+    },
+    {
+     "p": "En el 1,3-trans disustituido, ¿cómo están los grupos?",
+     "r": "Uno axial y otro ecuatorial."
+    },
+    {
+     "p": "¿Qué grupo fija la conformación silla?",
+     "r": "El terc-butilo."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-07",
+   "nombre": "Tautomería y mutarrotación",
+   "resumen": "Diferencia entre tautómeros y formas resonantes. Aparece casi cada año con el mismo enunciado.",
+   "hechos": [
+    {
+     "texto": "La relación entre una forma ceto y una forma enólica es tautomería.",
+     "preguntas": [
+      "2018-100",
+      "2022-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tautómeros son isómeros constitucionales en equilibrio por migración de un átomo o grupo.",
+     "preguntas": [
+      "2019-103",
+      "2021-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que los tautómeros sean formas resonantes.",
+     "preguntas": [
+      "2023-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mutarrotación es el cambio de rotación óptica al equilibrarse los anómeros α y β de un azúcar en agua.",
+     "preguntas": [
+      "2021-183"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Equilibrio ceto-enólico",
+     "puntos": [
+      "En cetonas sencillas predomina la forma ceto; en 1,3-dicetonas y fenoles, la enólica.",
+      "La tautomería se cataliza con ácido, por enol protonado, o con base, por el enolato."
+     ]
+    },
+    {
+     "titulo": "Diferencias",
+     "puntos": [
+      "Los tautómeros son compuestos distintos que se pueden detectar por separado; las formas resonantes no existen por separado.",
+      "Otros pares: imina-enamina, amida-ácido imídico, nitro-ácido nitrónico.",
+      "La glucosa pasa de α a β por la forma abierta con aldehído libre."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Son los tautómeros formas resonantes?",
+     "r": "No, son isómeros constitucionales."
+    },
+    {
+     "p": "¿Qué forma predomina en la acetona?",
+     "r": "La ceto."
+    },
+    {
+     "p": "¿Qué es la mutarrotación?",
+     "r": "El cambio de rotación al equilibrarse los anómeros."
+    },
+    {
+     "p": "¿Por qué forma pasa un azúcar de α a β?",
+     "r": "Por la forma abierta."
+    },
+    {
+     "p": "¿Qué cataliza la tautomería?",
+     "r": "Ácidos y bases."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-08",
+   "nombre": "Aromaticidad y regla de Hückel",
+   "resumen": "Contar electrones π y decidir si un ion o un anillo es aromático, antiaromático o no aromático.",
+   "hechos": [
+    {
+     "texto": "El catión ciclopropenilo es aromático: tiene 2 electrones π.",
+     "preguntas": [
+      "2023-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El catión ciclopentadienilo es antiaromático: tiene 4 electrones π.",
+     "preguntas": [
+      "2021-068",
+      "2024-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El anuleno de 12 electrones π no es aromático.",
+     "preguntas": [
+      "2025-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El N-metilpiridinio y el catión ciclopropenilo son aromáticos.",
+     "preguntas": [
+      "2026-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piridina es un sistema π-deficiente. Furano, tiofeno y fenoles son ricos en electrones.",
+     "preguntas": [
+      "2025-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El antraceno, C₁₄H₁₀, tiene tres anillos aromáticos fusionados en línea.",
+     "preguntas": [
+      "2017-098"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Condiciones",
+     "puntos": [
+      "El anillo debe ser cíclico, plano, con conjugación completa y 4n + 2 electrones π.",
+      "Con 4n electrones π y planaridad, es antiaromático.",
+      "Con 4n electrones y sin planaridad, como el ciclooctatetraeno, es no aromático."
+     ]
+    },
+    {
+     "titulo": "Iones",
+     "puntos": [
+      "Aromáticos: catión ciclopropenilo (2), anión ciclopentadienilo (6) y catión tropilio (6).",
+      "En el pirrol el par del nitrógeno entra en el sistema π; en la piridina queda fuera, en un orbital sp².",
+      "El fenantreno es el isómero angular del antraceno."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántos electrones π exige Hückel?",
+     "r": "4n + 2."
+    },
+    {
+     "p": "¿Es aromático el catión ciclopentadienilo?",
+     "r": "No, es antiaromático."
+    },
+    {
+     "p": "¿Es aromático el catión tropilio?",
+     "r": "Sí, tiene 6 electrones π."
+    },
+    {
+     "p": "¿Qué heterociclo es π-deficiente, piridina o pirrol?",
+     "r": "La piridina."
+    },
+    {
+     "p": "¿Qué forma tiene el antraceno?",
+     "r": "Tres anillos en línea."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-09",
+   "nombre": "Acidez y basicidad de los compuestos orgánicos",
+   "resumen": "Ordenar alcoholes, fenoles, ácidos y aminas por su fuerza. El QIR lo pregunta con órdenes completos.",
+   "hechos": [
+    {
+     "texto": "El fenol es más ácido que el etanol porque el fenóxido se estabiliza por resonancia.",
+     "preguntas": [
+      "2022-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden de acidez: ciclohexanol < fenol < 4-nitrofenol < ácido benzoico.",
+     "preguntas": [
+      "2022-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los grupos nitro aumentan la acidez del fenol: el 2-nitrofenol supera al fenol.",
+     "preguntas": [
+      "2021-047",
+      "2026-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2,2,2-trifluoroetanol es más ácido que los alcoholes sin flúor.",
+     "preguntas": [
+      "2015-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido p-nitrobenzoico es más ácido que el benzoico y este más que el p-metoxibenzoico.",
+     "preguntas": [
+      "2024-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un flúor aumenta la acidez de un ácido carboxílico, y más cuanto más cerca está.",
+     "preguntas": [
+      "2023-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido carbónico es menos ácido que el benzoico.",
+     "preguntas": [
+      "2017-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bicarbonato disuelve el ácido benzoico, pero no el 2-naftol. Así se separan.",
+     "preguntas": [
+      "2020-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tioles tienen menor pKa que los alcoholes. Lo contrario es falso.",
+     "preguntas": [
+      "2021-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anilina es menos básica que la ciclohexilamina: los pKa de sus ácidos conjugados son 4,6 y 11,2.",
+     "preguntas": [
+      "2020-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden de basicidad: p-nitroanilina < anilina < p-metoxianilina < N-etil-p-metoxianilina < piperidina.",
+     "preguntas": [
+      "2025-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden de basicidad: 2-metilpiridina > piridina > 4-nitropiridina > pirrol.",
+     "preguntas": [
+      "2026-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una amina alifática secundaria es más básica que un N de pirrol o de amida.",
+     "preguntas": [
+      "2023-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El KOH no convierte por completo el etanol en etóxido. Se necesita una base más fuerte.",
+     "preguntas": [
+      "2021-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los alcoholes reaccionan con metales alcalinos en el orden metilo > primario > secundario > terciario.",
+     "preguntas": [
+      "2016-096"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "pKa orientativos",
+     "puntos": [
+      "Ácido carboxílico 5; fenol 10; tiol 10; agua 15,7; alcohol 16-18; cetona 20; alquino terminal 25; amoníaco 38.",
+      "Una base desprotona bien a un ácido si el pKa de su ácido conjugado es al menos 2-3 unidades mayor."
+     ]
+    },
+    {
+     "titulo": "Razonamiento",
+     "puntos": [
+      "Los grupos que retiran electrones estabilizan el anión y aumentan la acidez.",
+      "En la anilina, el par del nitrógeno se deslocaliza en el anillo y está menos disponible."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por qué el fenol es más ácido que el etanol?",
+     "r": "Porque el fenóxido se estabiliza por resonancia."
+    },
+    {
+     "p": "¿Qué es más ácido, un tiol o un alcohol?",
+     "r": "El tiol."
+    },
+    {
+     "p": "¿Cómo se separa ácido benzoico de 2-naftol?",
+     "r": "Con bicarbonato de sodio acuoso."
+    },
+    {
+     "p": "¿Qué amina es más básica, anilina o ciclohexilamina?",
+     "r": "La ciclohexilamina."
+    },
+    {
+     "p": "¿Qué hace un nitro en para con la acidez del fenol?",
+     "r": "La aumenta."
+    },
+    {
+     "p": "¿Es básico el nitrógeno del pirrol?",
+     "r": "Casi nada: su par forma parte del sistema aromático."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-10",
+   "nombre": "Sustitución nucleófila SN2",
+   "resumen": "Mecanismo concertado con inversión. Se pregunta casi con las mismas palabras todos los años.",
+   "hechos": [
+    {
+     "texto": "En la SN2 hay inversión de la configuración.",
+     "preguntas": [
+      "2015-104",
+      "2016-106",
+      "2017-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nucleófilo ataca por detrás del carbono mientras se rompe el enlace del grupo saliente.",
+     "preguntas": [
+      "2026-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sustratos primarios son los más reactivos en SN2.",
+     "preguntas": [
+      "2017-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El yoduro es muy buen grupo saliente y también el nucleófilo más reactivo de los haluros en SN2.",
+     "preguntas": [
+      "2024-084",
+      "2014-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cis-1-bromo-3-metilciclohexano con NaI da el producto trans, por inversión.",
+     "preguntas": [
+      "2020-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El (R)-2-clorobutano con cianuro invierte. El (R)-2-yodobutano con metanol da los dos enantiómeros por SN1.",
+     "preguntas": [
+      "2018-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El (R)-1-bromo-1-cloroetano con cianuro pierde el bromuro e invierte. El producto se llama (R)-1-cloro-1-cianoetano porque cambia el orden de prioridades.",
+     "preguntas": [
+      "2026-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un alcohol primario con HBr reacciona por SN2 a través del ion alquiloxonio.",
+     "preguntas": [
+      "2017-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una reacción concertada ocurre en una sola etapa, sin intermedios.",
+     "preguntas": [
+      "2014-115",
+      "2015-076"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cinética",
+     "puntos": [
+      "Velocidad = k [sustrato][nucleófilo]: es de segundo orden.",
+      "Reactividad: metilo > primario > secundario; los terciarios no reaccionan por SN2."
+     ]
+    },
+    {
+     "titulo": "Trampas",
+     "puntos": [
+      "Inversión de Walden no significa que R pase siempre a S: hay que reasignar prioridades.",
+      "Los haluros de arilo y de vinilo no dan SN2.",
+      "Alílicos y bencílicos reaccionan rápido en SN2, porque el estado de transición se estabiliza."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué pasa con la configuración en SN2?",
+     "r": "Se invierte."
+    },
+    {
+     "p": "¿Qué sustrato reacciona más rápido por SN2, primario o terciario?",
+     "r": "El primario."
+    },
+    {
+     "p": "¿De qué orden es la cinética SN2?",
+     "r": "De segundo orden."
+    },
+    {
+     "p": "¿Cuál es el mejor grupo saliente de los haluros?",
+     "r": "El yoduro."
+    },
+    {
+     "p": "¿Cambia siempre R a S en una SN2?",
+     "r": "No, depende de las prioridades."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-11",
+   "nombre": "Sustitución nucleófila SN1 y carbocationes",
+   "resumen": "Mecanismo por carbocatión, con racemización y transposiciones.",
+   "hechos": [
+    {
+     "texto": "El paso lento de la SN1 es la disociación del enlace C−X, que da un carbocatión y un haluro.",
+     "preguntas": [
+      "2017-083",
+      "2016-115",
+      "2016-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La velocidad no depende de la concentración del nucleófilo.",
+     "preguntas": [
+      "2014-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La SN1 lleva a racemización. La plantilla de 2021 precisa que no es total.",
+     "preguntas": [
+      "2018-084",
+      "2021-044",
+      "2023-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bromuro de difenilmetilo se solvoliza más deprisa que los haluros primarios o secundarios simples.",
+     "preguntas": [
+      "2023-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2-bromo-3,3-dimetilbutano con etanol da 2-etoxi-2,3-dimetilbutano, porque migra un metilo.",
+     "preguntas": [
+      "2022-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 3-yodo-2-metilhexano se reagrupa en la solvólisis: un hidruro migra y da un catión terciario.",
+     "preguntas": [
+      "2023-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la SN1 del (2R,4R)-2-bromo-4-metilhexano solo se racemiza el C2. El C4 no cambia.",
+     "preguntas": [
+      "2024-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2-metilciclohexanol con HBr da 1-bromo-1-metilciclohexano por transposición.",
+     "preguntas": [
+      "2015-093"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Condiciones",
+     "puntos": [
+      "Favorecen la SN1: sustrato terciario, alílico o bencílico, disolvente polar prótico y nucleófilo débil.",
+      "Reactividad: terciario > secundario > primario, al revés que en SN2."
+     ]
+    },
+    {
+     "titulo": "Transposiciones",
+     "puntos": [
+      "Un hidruro o un alquilo vecino migra si el nuevo carbocatión es más estable.",
+      "La racemización es parcial porque el grupo saliente protege un tiempo una de las caras."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el paso lento de la SN1?",
+     "r": "La formación del carbocatión."
+    },
+    {
+     "p": "¿Afecta la concentración del nucleófilo a la velocidad SN1?",
+     "r": "No."
+    },
+    {
+     "p": "¿Por qué hay transposiciones en SN1?",
+     "r": "Porque se forma un carbocatión más estable."
+    },
+    {
+     "p": "¿Qué disolvente favorece la SN1?",
+     "r": "Uno polar prótico."
+    },
+    {
+     "p": "¿Se racemizan todos los centros en SN1?",
+     "r": "Solo el que lleva el grupo saliente."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-12",
+   "nombre": "Nucleófilos, disolventes y grupos salientes",
+   "resumen": "Orden de nucleofilia y elección del disolvente para acelerar una sustitución.",
+   "hechos": [
+    {
+     "texto": "En disolventes próticos: trietilfosfina > metóxido > acetato > agua.",
+     "preguntas": [
+      "2023-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los haluros la nucleofilia crece así: F⁻ < Cl⁻ < Br⁻ < I⁻.",
+     "preguntas": [
+      "2025-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Acetonitrilo y DMSO son disolventes polares apróticos.",
+     "preguntas": [
+      "2018-107",
+      "2015-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La DMF es el disolvente de elección para 1-yodopentano con azida: es polar aprótica.",
+     "preguntas": [
+      "2024-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tosilatos son buenos grupos salientes en sustitución y eliminación.",
+     "preguntas": [
+      "2016-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sulfuro de dimetilo actúa como nucleófilo frente al yoduro de metilo. Los sulfuros dan sales de sulfonio.",
+     "preguntas": [
+      "2017-104",
+      "2021-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un haluro de alquilo con tiolato da un sulfuro.",
+     "preguntas": [
+      "2019-119",
+      "2022-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un haluro con trifenilfosfina da una sal de fosfonio.",
+     "preguntas": [
+      "2014-072"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Disolventes",
+     "puntos": [
+      "Los próticos rodean al anión con enlaces de hidrógeno y reducen su nucleofilia, sobre todo la del F⁻.",
+      "Los apróticos dejan libre al anión y aceleran la SN2; en ellos el orden de los haluros se invierte."
+     ]
+    },
+    {
+     "titulo": "Grupos salientes",
+     "puntos": [
+      "Un buen grupo saliente es una base débil: I⁻ > Br⁻ > Cl⁻ ≫ F⁻.",
+      "OH⁻ es mal grupo saliente: hay que protonarlo o convertirlo en tosilato.",
+      "Son apróticos polares DMSO, DMF, acetona y acetonitrilo; son próticos agua, alcoholes y ácido acético."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tipo de disolvente es la DMF?",
+     "r": "Polar aprótico."
+    },
+    {
+     "p": "¿Qué disolvente acelera la SN2?",
+     "r": "Un polar aprótico."
+    },
+    {
+     "p": "¿Qué haluro es más nucleófilo en agua?",
+     "r": "El yoduro."
+    },
+    {
+     "p": "¿Qué se obtiene de un sulfuro y un haluro de alquilo?",
+     "r": "Una sal de sulfonio."
+    },
+    {
+     "p": "¿Por qué se usan tosilatos?",
+     "r": "Porque son buenos grupos salientes."
+    },
+    {
+     "p": "¿Qué se forma con PPh₃ y un haluro de alquilo?",
+     "r": "Una sal de fosfonio."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-13",
+   "nombre": "Eliminaciones E1 y E2",
+   "resumen": "Alineación anti, regla de Zaitsev y elección de la base. El terc-butóxido es el reactivo clave.",
+   "hechos": [
+    {
+     "texto": "La deshidrohalogenación con bases alcóxido transcurre por E2, en un solo paso.",
+     "preguntas": [
+      "2023-123",
+      "2018-089",
+      "2018-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El terc-butóxido en terc-butanol es la condición típica de E2.",
+     "preguntas": [
+      "2018-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El terc-butóxido, por su volumen, da el alqueno menos sustituido (Hofmann). Con 1-bromobutano da 1-buteno.",
+     "preguntas": [
+      "2026-078",
+      "2025-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con metóxido, el 2-bromo-3-metilbutano da el alqueno más sustituido, 2-metil-2-buteno (Zaitsev).",
+     "preguntas": [
+      "2023-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2-bromobutano con etóxido da 2-buteno.",
+     "preguntas": [
+      "2024-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La E2 exige una disposición antiperiplanar: es control estereoelectrónico.",
+     "preguntas": [
+      "2016-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cis-1-bromo-4-terc-butilciclohexano elimina más rápido que el trans, porque el bromo queda axial.",
+     "preguntas": [
+      "2020-048",
+      "2023-158",
+      "2021-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El (2S,3S)-2-bromo-3-fenilbutano da el (E)-2-fenil-2-buteno.",
+     "preguntas": [
+      "2020-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La E1 no es concertada y admite transposiciones.",
+     "preguntas": [
+      "2021-051",
+      "2019-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eliminación de Hofmann convierte una sal de tetraalquilamonio en un alqueno.",
+     "preguntas": [
+      "2017-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El amonio cuaternario es grupo saliente en reacciones E2.",
+     "preguntas": [
+      "2015-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El primer paso de la deshidratación ácida del ciclohexanol es la protonación del alcohol.",
+     "preguntas": [
+      "2014-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los dihaloalcanos vecinales dan haluros de alquenilo de forma regioselectiva y estereoespecífica.",
+     "preguntas": [
+      "2021-050"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Competencia",
+     "puntos": [
+      "Base fuerte y voluminosa favorece E2; nucleófilo bueno y poco básico favorece SN2.",
+      "El calor favorece la eliminación frente a la sustitución."
+     ]
+    },
+    {
+     "titulo": "Estabilidad de alquenos",
+     "puntos": [
+      "trans-2-buteno > cis-2-buteno > 1-buteno: cuanto más sustituido, más estable.",
+      "En ciclohexanos, el H y el grupo saliente deben ser ambos axiales."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué alqueno da el terc-butóxido?",
+     "r": "El menos sustituido, de Hofmann."
+    },
+    {
+     "p": "¿Qué geometría exige la E2?",
+     "r": "Antiperiplanar."
+    },
+    {
+     "p": "¿Por qué el isómero cis elimina antes?",
+     "r": "Porque tiene el bromo axial."
+    },
+    {
+     "p": "¿Es concertada la E1?",
+     "r": "No, pasa por un carbocatión."
+    },
+    {
+     "p": "¿Qué regla sigue el etóxido?",
+     "r": "La de Zaitsev."
+    },
+    {
+     "p": "¿Qué grupo saliente usa la eliminación de Hofmann?",
+     "r": "Un amonio cuaternario."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-14",
+   "nombre": "Reacciones por radicales libres",
+   "resumen": "Halogenación de alcanos, HBr con peróxidos y bromación alílica.",
+   "hechos": [
+    {
+     "texto": "Flúor, cloro y bromo reaccionan con el metano por una cadena radicalaria. El yodo no.",
+     "preguntas": [
+      "2014-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bromación es más selectiva que la cloración. Lo explica el postulado de Hammond.",
+     "preguntas": [
+      "2016-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cloración del butano no es regioselectiva.",
+     "preguntas": [
+      "2020-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La monocloración del 2-metilbutano da 4 compuestos constitucionales.",
+     "preguntas": [
+      "2019-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con peróxidos, el HBr se adiciona con el bromo en el carbono con más hidrógenos.",
+     "preguntas": [
+      "2019-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1-buteno con HBr y peróxidos da 1-bromobutano.",
+     "preguntas": [
+      "2024-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La N-bromosuccinimida da bromuros alílicos a partir de alquenos.",
+     "preguntas": [
+      "2022-181"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mecanismo",
+     "puntos": [
+      "Etapas: iniciación, propagación y terminación.",
+      "El orden de estabilidad de los radicales es alilo y bencilo > terciario > secundario > primario."
+     ]
+    },
+    {
+     "titulo": "Selectividad",
+     "puntos": [
+      "Postulado de Hammond: un estado de transición se parece a la especie de energía más próxima.",
+      "En la bromación, el paso de arranque del H es endotérmico y su estado de transición se parece al radical.",
+      "El efecto peróxido solo funciona con HBr, no con HCl ni HI."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué halógeno es más selectivo, Cl₂ o Br₂?",
+     "r": "Br₂."
+    },
+    {
+     "p": "¿Qué producto da 1-buteno con HBr y peróxidos?",
+     "r": "1-Bromobutano."
+    },
+    {
+     "p": "¿Para qué sirve la NBS?",
+     "r": "Para la bromación alílica o bencílica."
+    },
+    {
+     "p": "¿Con qué hidrácido funciona el efecto peróxido?",
+     "r": "Solo con HBr."
+    },
+    {
+     "p": "¿Qué postulado explica la selectividad del bromo?",
+     "r": "El de Hammond."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-15",
+   "nombre": "Adición electrófila a alquenos",
+   "resumen": "Regla de Markovnikov, adición anti de bromo, halohidrinas y transposiciones.",
+   "hechos": [
+    {
+     "texto": "La regla de Markovnikov predice la regioselectividad de la adición electrófila. La adición de HBr es regioselectiva.",
+     "preguntas": [
+      "2014-110",
+      "2016-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El propeno con agua en medio ácido da 2-propanol. Así se fabrica el alcohol isopropílico.",
+     "preguntas": [
+      "2020-060",
+      "2014-102",
+      "2019-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 3,3-dimetil-1-buteno con HCl da 2-cloro-2,3-dimetilbutano, porque migra un metilo.",
+     "preguntas": [
+      "2016-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 3,3-dimetil-1-buteno con ácido sulfúrico acuoso da un alcohol terciario aquiral.",
+     "preguntas": [
+      "2025-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bromo se adiciona en anti: el ciclohexeno da el trans-1,2-dibromociclohexano racémico.",
+     "preguntas": [
+      "2020-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El (E)-2-buteno y el (E)-3-hexeno con Br₂ dan dibromuros meso.",
+     "preguntas": [
+      "2022-198",
+      "2023-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Bromo en agua da una halohidrina trans. El ciclopenteno da trans-2-bromociclopentanol.",
+     "preguntas": [
+      "2026-202",
+      "2015-090",
+      "2022-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las halohidrinas, el −OH queda en el carbono más sustituido y el Br en el otro, en anti.",
+     "preguntas": [
+      "2023-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El (Z)-3-metil-2-penteno con agua de bromo da un crudo racémico, sin actividad óptica.",
+     "preguntas": [
+      "2021-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El (E)-3-metil-3-hexeno con ácido sulfúrico diluido da un alcohol racémico.",
+     "preguntas": [
+      "2025-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1-metil-4-terc-butilciclopenteno con Br₂ da dos productos de adición anti.",
+     "preguntas": [
+      "2026-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Oximercuración con etanol y después NaBH₄ da un éter.",
+     "preguntas": [
+      "2022-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden de estabilidad: trans-2-buteno > cis-2-buteno > 1-buteno.",
+     "preguntas": [
+      "2025-105"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mecanismos",
+     "puntos": [
+      "HX y agua ácida: carbocatión, Markovnikov y posible transposición.",
+      "Br₂: ion bromonio cíclico, adición anti y sin transposición.",
+      "Oximercuración: ion mercurinio, Markovnikov y sin transposición."
+     ]
+    },
+    {
+     "titulo": "Estereoquímica del Br₂",
+     "puntos": [
+      "trans + adición anti = meso; cis + adición anti = racemato (alquenos simétricos).",
+      "De reactivos aquirales sin catalizador quiral nunca se obtiene un producto ópticamente activo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué da (E)-2-buteno con Br₂?",
+     "r": "Meso-2,3-dibromobutano."
+    },
+    {
+     "p": "¿Qué intermedio forma el Br₂ con un alqueno?",
+     "r": "El ion bromonio."
+    },
+    {
+     "p": "¿Dónde queda el −OH en una halohidrina?",
+     "r": "En el carbono más sustituido."
+    },
+    {
+     "p": "¿Qué da el propeno con agua ácida?",
+     "r": "2-Propanol."
+    },
+    {
+     "p": "¿Hay transposición en la oximercuración?",
+     "r": "No."
+    },
+    {
+     "p": "¿Por qué el 3,3-dimetil-1-buteno da un producto transpuesto con HCl?",
+     "r": "Porque migra un metilo y se forma un catión terciario."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-16",
+   "nombre": "Oxidación, hidroboración y ozonólisis de alquenos",
+   "resumen": "Cómo pasar de un alqueno a dioles, epóxidos, alcoholes o carbonilos, con su estereoquímica.",
+   "hechos": [
+    {
+     "texto": "La hidroboración-oxidación da alcoholes con regioselectividad anti-Markovnikov.",
+     "preguntas": [
+      "2018-108",
+      "2024-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diborano con 1-deceno da tridecilborano.",
+     "preguntas": [
+      "2025-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El OsO₄ da dioles vecinales sin.",
+     "preguntas": [
+      "2024-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trans-2-buteno con OsO₄ da una mezcla racémica de (2R,3R) y (2S,3S)-2,3-butanodiol.",
+     "preguntas": [
+      "2018-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El OsO₄ añade los dos −OH por la cara menos impedida de la molécula.",
+     "preguntas": [
+      "2025-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mCPBA da epóxidos y conserva la geometría: el trans-2-buteno da el epóxido trans.",
+     "preguntas": [
+      "2015-115",
+      "2014-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El epóxido abierto con agua ácida da dioles anti.",
+     "preguntas": [
+      "2026-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ozonólisis del 1-metilciclohexeno con tratamiento reductor da un cetoaldehído de cadena abierta.",
+     "preguntas": [
+      "2024-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ozonólisis permite deducir la estructura del alqueno a partir de sus carbonilos.",
+     "preguntas": [
+      "2026-053",
+      "2025-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido peryódico rompe dioles vecinales y da dos carbonilos. El cis-1,2-ciclohexanodiol da hexanodial.",
+     "preguntas": [
+      "2022-173",
+      "2025-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los carbenos se adicionan a alquenos y dan ciclopropanos.",
+     "preguntas": [
+      "2018-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hidroboración, PCC y CH₃MgBr sobre 2-metil-2-penteno dan 2,3-dimetilpentan-3-ol.",
+     "preguntas": [
+      "2024-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La metátesis con apertura de anillo no produce etileno. Usa el catalizador de Grubbs.",
+     "preguntas": [
+      "2023-149"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Estereoquímica",
+     "puntos": [
+      "OsO₄ y KMnO₄ frío: adición sin. mCPBA y agua ácida: adición anti.",
+      "La hidroboración es sin, y el −OH queda en el carbono menos sustituido."
+     ]
+    },
+    {
+     "titulo": "Ozonólisis",
+     "puntos": [
+      "Con tratamiento reductor (Me₂S o Zn) se obtienen aldehídos y cetonas; con H₂O₂, ácidos y cetonas.",
+      "Para reconstruir el alqueno, se unen los carbonos carbonílicos con un doble enlace."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué diol da OsO₄?",
+     "r": "El sin."
+    },
+    {
+     "p": "¿Cómo se obtiene un diol anti?",
+     "r": "Con mCPBA y después agua ácida."
+    },
+    {
+     "p": "¿Qué regioselectividad tiene la hidroboración?",
+     "r": "Anti-Markovnikov."
+    },
+    {
+     "p": "¿Qué rompe el ácido peryódico?",
+     "r": "Los dioles vecinales."
+    },
+    {
+     "p": "¿Qué dan los carbenos con alquenos?",
+     "r": "Ciclopropanos."
+    },
+    {
+     "p": "¿Qué se añade a la ozonólisis para obtener aldehídos?",
+     "r": "Un reductor, como Me₂S."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-17",
+   "nombre": "Alquinos",
+   "resumen": "Reducción a cis o trans, hidratación con mercurio y alargamiento de cadena.",
+   "hechos": [
+    {
+     "texto": "El catalizador de Lindlar (Pd sobre CaCO₃, con plomo y quinolina) da el alqueno cis.",
+     "preguntas": [
+      "2018-095",
+      "2022-188",
+      "2021-039",
+      "2023-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sodio en amoníaco líquido da el alqueno trans.",
+     "preguntas": [
+      "2026-052",
+      "2015-085",
+      "2018-118",
+      "2024-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidratación con ácido y Hg²⁺ da cetonas. Los alquinos terminales dan metilcetonas.",
+     "preguntas": [
+      "2019-113",
+      "2024-101",
+      "2018-083",
+      "2025-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1-hexino con 1 mol de HBr da 2-bromo-1-hexeno.",
+     "preguntas": [
+      "2014-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1-butino con exceso de HCl da 2,2-diclorobutano.",
+     "preguntas": [
+      "2025-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ozonólisis seguida de hidrólisis da dos ácidos carboxílicos. El propino da ácido acético y CO₂.",
+     "preguntas": [
+      "2016-118",
+      "2019-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para obtener 2-heptanona: acetileno con NaNH₂, 1-bromopentano e hidratación con Hg²⁺.",
+     "preguntas": [
+      "2024-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para obtener 1-buteno desde etanol: HBr, acetiluro de sodio y Lindlar.",
+     "preguntas": [
+      "2018-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para obtener 2-butanol desde propino: NaNH₂, CH₃Br, Lindlar y agua ácida.",
+     "preguntas": [
+      "2023-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetiluro se adiciona a un carbonilo y da un alcohol.",
+     "preguntas": [
+      "2017-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un aleno, dos enlaces π perpendiculares comparten un carbono sp.",
+     "preguntas": [
+      "2016-110"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hidratación",
+     "puntos": [
+      "Con Hg²⁺ se sigue Markovnikov y sale metilcetona; con borano impedido y H₂O₂, un alquino terminal da aldehído.",
+      "El primer producto es un enol, que pasa a la forma ceto por tautomería."
+     ]
+    },
+    {
+     "titulo": "Acetiluros",
+     "puntos": [
+      "El C−H de un alquino terminal tiene pKa 25: NaNH₂ lo desprotona, NaOH no.",
+      "El acetiluro alquila bien solo haluros primarios; con los demás predomina la eliminación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué reactivo da el alqueno trans desde un alquino?",
+     "r": "Na en NH₃ líquido."
+    },
+    {
+     "p": "¿Qué reactivo da el cis?",
+     "r": "H₂ con catalizador de Lindlar."
+    },
+    {
+     "p": "¿Qué da un alquino terminal con agua, Hg²⁺ y ácido?",
+     "r": "Una metilcetona."
+    },
+    {
+     "p": "¿Qué base desprotona un alquino terminal?",
+     "r": "NaNH₂."
+    },
+    {
+     "p": "¿Qué da 1-butino con exceso de HCl?",
+     "r": "2,2-Diclorobutano."
+    },
+    {
+     "p": "¿Qué productos da la ozonólisis de un alquino con hidrólisis?",
+     "r": "Dos ácidos carboxílicos."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-18",
+   "nombre": "Dienos y reacciones pericíclicas",
+   "resumen": "Diels-Alder, transposiciones sigmatrópicas y electrociclaciones.",
+   "hechos": [
+    {
+     "texto": "La reacción de Diels-Alder es pericíclica.",
+     "preguntas": [
+      "2026-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1,3-butadieno con eteno da ciclohexeno, y con acrilonitrilo da 3-ciclohexeno-1-carbonitrilo.",
+     "preguntas": [
+      "2018-086",
+      "2023-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclopentadieno dimeriza solo a temperatura ambiente por Diels-Alder.",
+     "preguntas": [
+      "2014-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que siempre reaccione el HOMO del dieno con el LUMO del dienófilo. También existe la demanda inversa.",
+     "preguntas": [
+      "2025-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El LUMO del 1,3-butadieno tiene dos nodos.",
+     "preguntas": [
+      "2014-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El butadieno con bromo da una mezcla de productos 1,2 y 1,4.",
+     "preguntas": [
+      "2023-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transposición de Cope es [3,3]-sigmatrópica.",
+     "preguntas": [
+      "2015-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transposición de Claisen convierte un éter alil vinílico en un aldehído γ,δ-insaturado, como el 4-pentenal.",
+     "preguntas": [
+      "2022-162",
+      "2025-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trans,cis,trans-2,4,6-octatrieno da cis-5,6-dimetil-1,3-ciclohexadieno al calentar.",
+     "preguntas": [
+      "2015-100"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diels-Alder",
+     "puntos": [
+      "El dieno debe estar en conformación s-cis. Un dienófilo con grupos atrayentes reacciona más rápido.",
+      "La adición es sin y conserva la geometría del dienófilo; en frío predomina el producto endo."
+     ]
+    },
+    {
+     "titulo": "Control y simetría",
+     "puntos": [
+      "Producto 1,2: control cinético, a baja temperatura. Producto 1,4: control termodinámico.",
+      "Electrociclación térmica: 4n electrones, conrotatoria; 4n + 2, disrotatoria."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué conformación necesita el dieno?",
+     "r": "s-cis."
+    },
+    {
+     "p": "¿Qué producto da butadieno con eteno?",
+     "r": "Ciclohexeno."
+    },
+    {
+     "p": "¿Qué tipo de reacción es la de Cope?",
+     "r": "[3,3]-sigmatrópica."
+    },
+    {
+     "p": "¿Qué producto da el éter alil vinílico al calentar?",
+     "r": "4-Pentenal."
+    },
+    {
+     "p": "¿Qué adición domina a alta temperatura, 1,2 o 1,4?",
+     "r": "La 1,4."
+    },
+    {
+     "p": "¿Cómo gira un hexatrieno en la electrociclación térmica?",
+     "r": "De forma disrotatoria."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-19",
+   "nombre": "Alcoholes, fenoles y tioles",
+   "resumen": "Oxidación de alcoholes, transposición pinacolínica y oxidación de tioles.",
+   "hechos": [
+    {
+     "texto": "La oxidación de un alcohol primario da primero un aldehído.",
+     "preguntas": [
+      "2016-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El PCC en diclorometano se detiene en el aldehído: el octanol da octanal.",
+     "preguntas": [
+      "2021-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dicromato en medio ácido lleva el alcohol primario hasta ácido carboxílico: el propanol da ácido propanoico.",
+     "preguntas": [
+      "2016-098",
+      "2020-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oxidación de Swern usa DMSO y da aldehídos y cetonas.",
+     "preguntas": [
+      "2017-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fenol con ácido crómico da una quinona.",
+     "preguntas": [
+      "2017-110",
+      "2018-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2,3-dimetil-2,3-butanodiol con ácido sulfúrico da 3,3-dimetil-2-butanona (transposición pinacolínica).",
+     "preguntas": [
+      "2023-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tioles se oxidan con yodo a disulfuros.",
+     "preguntas": [
+      "2021-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fenóxido de sodio con CO₂ a presión da ácido salicílico: reacción de Kolbe-Schmitt.",
+     "preguntas": [
+      "2021-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tolueno con NBS, después NaOH y después PCC da benzaldehído.",
+     "preguntas": [
+      "2017-085"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Oxidación",
+     "puntos": [
+      "Alcohol secundario: da cetona con cualquier oxidante. Alcohol terciario: no se oxida sin romper la cadena.",
+      "Para parar en aldehído hacen falta condiciones anhidras: PCC, Swern o Dess-Martin."
+     ]
+    },
+    {
+     "titulo": "Transposiciones y fenoles",
+     "puntos": [
+      "Pinacol: protonación, salida de agua, migración de un alquilo y formación del carbonilo.",
+      "El fenol es también un nucleófilo por el carbono: el anillo del fenóxido ataca al CO₂."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué se obtiene un aldehído desde un alcohol primario?",
+     "r": "Con PCC o con Swern."
+    },
+    {
+     "p": "¿Con qué se llega al ácido?",
+     "r": "Con dicromato o con otro oxidante fuerte acuoso."
+    },
+    {
+     "p": "¿Qué da la oxidación de un fenol?",
+     "r": "Una quinona."
+    },
+    {
+     "p": "¿Qué da un tiol con yodo?",
+     "r": "Un disulfuro."
+    },
+    {
+     "p": "¿Qué producto da la transposición del pinacol?",
+     "r": "Una cetona, la pinacolona."
+    },
+    {
+     "p": "¿Qué se obtiene en la reacción de Kolbe-Schmitt?",
+     "r": "Ácido salicílico."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-20",
+   "nombre": "Éteres y epóxidos",
+   "resumen": "Síntesis de Williamson y apertura de epóxidos según el medio. La regioselectividad es la pregunta habitual.",
+   "hechos": [
+    {
+     "texto": "La síntesis de Williamson es el ataque SN2 de un alcóxido a un haluro primario.",
+     "preguntas": [
+      "2026-044",
+      "2018-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para un éter con un grupo impedido, el alcóxido debe ser el impedido y el haluro el pequeño: terc-butóxido con CH₃Br o con bromuro de etilo.",
+     "preguntas": [
+      "2022-187",
+      "2026-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El éter etil ciclopentílico se obtiene de ciclopentóxido de sodio y bromoetano.",
+     "preguntas": [
+      "2023-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El difenil éter no se obtiene por Williamson, porque el PhBr no da SN2.",
+     "preguntas": [
+      "2020-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las halohidrinas vecinales con base dan epóxidos.",
+     "preguntas": [
+      "2015-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En medio básico, el nucleófilo abre el epóxido por el carbono menos sustituido.",
+     "preguntas": [
+      "2014-097",
+      "2018-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En medio ácido, entra por el carbono más sustituido.",
+     "preguntas": [
+      "2015-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La apertura es anti: el óxido de ciclohexeno con azida da trans-2-azidociclohexanol.",
+     "preguntas": [
+      "2019-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los epóxidos con aminas dan β-aminoalcoholes.",
+     "preguntas": [
+      "2020-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La selectividad en la apertura de epóxidos sustituidos se llama regioselectividad.",
+     "preguntas": [
+      "2014-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los éteres y alcoholes se protonan y dan iones alquiloxonio.",
+     "preguntas": [
+      "2014-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El óxido de etileno con bromuro de butilmagnesio da 1-hexanol.",
+     "preguntas": [
+      "2025-090"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Williamson",
+     "puntos": [
+      "Un haluro terciario con un alcóxido no da éter: da eliminación E2.",
+      "Los alquil terc-butil éteres se rompen con facilidad en ácido."
+     ]
+    },
+    {
+     "titulo": "Epóxidos",
+     "puntos": [
+      "Son reactivos por la tensión del anillo de tres miembros.",
+      "En ácido, el carbono más sustituido soporta mejor la carga positiva parcial.",
+      "Los éteres almacenados forman peróxidos explosivos con el aire."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tipo de haluro necesita Williamson?",
+     "r": "Primario o de metilo."
+    },
+    {
+     "p": "En base, ¿por qué carbono se abre un epóxido?",
+     "r": "Por el menos sustituido."
+    },
+    {
+     "p": "En ácido, ¿por qué carbono se abre?",
+     "r": "Por el más sustituido."
+    },
+    {
+     "p": "¿Qué da un epóxido con una amina?",
+     "r": "Un β-aminoalcohol."
+    },
+    {
+     "p": "¿Se puede obtener difenil éter por Williamson?",
+     "r": "No, el haluro de arilo no da SN2."
+    },
+    {
+     "p": "¿Cuántos carbonos añade el óxido de etileno a un Grignard?",
+     "r": "Dos."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-21",
+   "nombre": "Reactivos organometálicos",
+   "resumen": "Grignard, organolíticos y cupratos: con qué reaccionan y qué dan.",
+   "hechos": [
+    {
+     "texto": "Los compuestos de organomagnesio son los reactivos de Grignard. Su formación invierte la polaridad del carbono.",
+     "preguntas": [
+      "2015-083",
+      "2017-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una cetona con Grignard da, tras hidrólisis, un alcohol terciario.",
+     "preguntas": [
+      "2015-095",
+      "2020-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un aldehído con Grignard da un alcohol secundario: pentanal y CH₃MgBr dan 2-hexanol.",
+     "preguntas": [
+      "2021-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El formaldehído da un alcohol primario con un carbono más.",
+     "preguntas": [
+      "2020-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un éster reacciona con dos equivalentes y da un alcohol terciario con dos grupos iguales.",
+     "preguntas": [
+      "2016-100",
+      "2022-177",
+      "2024-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una lactona con exceso de Grignard se abre y da un diol.",
+     "preguntas": [
+      "2025-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El óxido de etileno da alcoholes primarios con dos carbonos más.",
+     "preguntas": [
+      "2017-105",
+      "2019-130",
+      "2018-081",
+      "2017-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CO₂ da ácidos carboxílicos.",
+     "preguntas": [
+      "2018-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidrólisis de un organometálico da el alcano.",
+     "preguntas": [
+      "2023-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No se forma Grignard si la molécula tiene −OH, porque el reactivo se destruye.",
+     "preguntas": [
+      "2016-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adición a una cetona es irreversible, porque los carbaniones son malos grupos salientes.",
+     "preguntas": [
+      "2023-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los nitrilos con organometálicos dan cetonas, no alcoholes terciarios.",
+     "preguntas": [
+      "2014-101",
+      "2021-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los diorganocupratos de litio son los reactivos de Gilman.",
+     "preguntas": [
+      "2018-125",
+      "2019-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cupratos con haluros de alquilo dan alcanos.",
+     "preguntas": [
+      "2014-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cupratos dan adición 1,4 a enonas. El enolato formado se puede atrapar con un electrófilo.",
+     "preguntas": [
+      "2016-097",
+      "2014-090",
+      "2026-056"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Compatibilidad",
+     "puntos": [
+      "El Grignard es una base fuerte: lo destruyen agua, alcoholes, ácidos, aminas N−H y alquinos terminales.",
+      "Se prepara con Mg en éter anhidro."
+     ]
+    },
+    {
+     "titulo": "Selectividad",
+     "puntos": [
+      "Grignard y organolíticos dan adición 1,2; los cupratos, adición 1,4.",
+      "Con una amida de Weinreb la adición se detiene en la cetona."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué da un Grignard con CO₂?",
+     "r": "Un ácido carboxílico."
+    },
+    {
+     "p": "¿Qué da un éster con exceso de Grignard?",
+     "r": "Un alcohol terciario."
+    },
+    {
+     "p": "¿Qué da un nitrilo con Grignard e hidrólisis?",
+     "r": "Una cetona."
+    },
+    {
+     "p": "¿Qué adición dan los cupratos a las enonas?",
+     "r": "La 1,4."
+    },
+    {
+     "p": "¿Qué es un reactivo de Gilman?",
+     "r": "Un diorganocuprato de litio."
+    },
+    {
+     "p": "¿Por qué el 4-bromo-1-pentanol no da Grignard?",
+     "r": "Porque su −OH lo protona."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-22",
+   "nombre": "Sustitución electrófila aromática y Friedel-Crafts",
+   "resumen": "Mecanismo por ion arenio, alquilación y acilación. Bloque clásico con preguntas casi literales.",
+   "hechos": [
+    {
+     "texto": "La reacción típica del benceno es la sustitución electrófila aromática.",
+     "preguntas": [
+      "2018-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su intermedio es el ion arenio.",
+     "preguntas": [
+      "2015-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bromación del benceno necesita un catalizador.",
+     "preguntas": [
+      "2020-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la mezcla sulfonítrica el electrófilo es el catión nitronio, NO₂⁺.",
+     "preguntas": [
+      "2019-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alquilación de Friedel-Crafts usa un haluro de alquilo y un ácido de Lewis, y da alquilbencenos.",
+     "preguntas": [
+      "2020-047",
+      "2019-099",
+      "2016-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El producto alquilado queda activado y puede volver a reaccionar.",
+     "preguntas": [
+      "2014-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acilación usa un cloruro de ácido con AlCl₃ y da una fenil cetona. El electrófilo es el catión acilo.",
+     "preguntas": [
+      "2018-114",
+      "2017-096",
+      "2016-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para obtener n-butilbenceno: acilación y después Wolff-Kishner. Así se introducen alquilos primarios sin transposición.",
+     "preguntas": [
+      "2024-113",
+      "2022-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los anillos muy desactivados, como el nitrobenceno, no dan Friedel-Crafts.",
+     "preguntas": [
+      "2023-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metoxibenceno con anhídrido acético y AlCl₃ da 1-(4-metoxifenil)etanona.",
+     "preguntas": [
+      "2015-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fenol con acetona en medio ácido da bisfenol A.",
+     "preguntas": [
+      "2016-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La deshidrogenación industrial del etilbenceno da estireno.",
+     "preguntas": [
+      "2014-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El benceno con H₂ y Pt da ciclohexano.",
+     "preguntas": [
+      "2020-041"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Electrófilos",
+     "puntos": [
+      "Halogenación: X₂ con FeX₃. Nitración: NO₂⁺. Sulfonación: SO₃, reversible.",
+      "El paso lento es el ataque del electrófilo, que rompe la aromaticidad."
+     ]
+    },
+    {
+     "titulo": "Limitaciones de la alquilación",
+     "puntos": [
+      "Hay transposición del carbocatión, polialquilación y fallo con anillos desactivados o con −NH₂.",
+      "La acilación no tiene polisustitución, porque el acilo desactiva el anillo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué intermedio tiene la SEAr?",
+     "r": "El ion arenio."
+    },
+    {
+     "p": "¿Qué electrófilo actúa en la nitración?",
+     "r": "NO₂⁺."
+    },
+    {
+     "p": "¿Cómo se prepara n-butilbenceno sin transposición?",
+     "r": "Con acilación y reducción del carbonilo."
+    },
+    {
+     "p": "¿Qué electrófilo actúa en la acilación?",
+     "r": "El catión acilo."
+    },
+    {
+     "p": "¿Da Friedel-Crafts el nitrobenceno?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué sustitución aromática es reversible?",
+     "r": "La sulfonación."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-23",
+   "nombre": "Orientación en el anillo aromático",
+   "resumen": "Qué grupos activan, cuáles desactivan y dónde dirigen al siguiente sustituyente.",
+   "hechos": [
+    {
+     "texto": "Los grupos con efecto resonante dador son activantes y orto/para-dirigentes: −OH, −OR y −NR₂.",
+     "preguntas": [
+      "2014-107",
+      "2017-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metilo activa y orienta a orto y para. El trifluorometilo desactiva.",
+     "preguntas": [
+      "2020-057",
+      "2021-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo nitro orienta a meta. El nitrobenceno da 1,3-dinitrobenceno.",
+     "preguntas": [
+      "2016-084",
+      "2024-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los halógenos son orto/para-dirigentes, pero desactivantes.",
+     "preguntas": [
+      "2015-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que los dadores de electrones por conjugación dirijan a meta.",
+     "preguntas": [
+      "2026-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reactividad: fenol > tolueno > benceno > ácido benzoico.",
+     "preguntas": [
+      "2024-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Velocidad de nitración: tolueno > benceno > trifluorometilbenceno.",
+     "preguntas": [
+      "2017-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nitración del ácido benzoico da ácido 3-nitrobenzoico.",
+     "preguntas": [
+      "2026-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nitración del 1-isopropil-3-metilbenceno da 4-isopropil-2-metil-1-nitrobenceno.",
+     "preguntas": [
+      "2016-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El clorobenceno nitrado y después hidrogenado da 4-cloroanilina.",
+     "preguntas": [
+      "2025-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para 1-isopropil-2-nitrobenceno se bloquea la posición para con un sulfónico, que después se retira.",
+     "preguntas": [
+      "2021-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para ácido 4-bromobencenosulfónico: primero bromar y después sulfonar.",
+     "preguntas": [
+      "2019-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido 4-metoxi-3,5-dinitrobencenosulfónico pierde el sulfónico al calentar en ácido diluido.",
+     "preguntas": [
+      "2014-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El naftaleno reacciona con facilidad en el carbono 1.",
+     "preguntas": [
+      "2025-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 1-metoxinaftaleno se nitra en C4. El 1-nitronaftaleno se nitra en el otro anillo, en C5 y C8.",
+     "preguntas": [
+      "2025-106",
+      "2023-145"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación",
+     "puntos": [
+      "Activantes fuertes: −NR₂, −OH, −OR. Débiles: alquilo, arilo.",
+      "Desactivantes meta: −NO₂, −CN, −COR, −COOH, −SO₃H, −CF₃, −NR₃⁺."
+     ]
+    },
+    {
+     "titulo": "Razones",
+     "puntos": [
+      "Un dador estabiliza el ion arenio cuando el ataque es en orto o para.",
+      "Los halógenos retiran electrones por inducción y los ceden por resonancia.",
+      "En anillos con dos grupos manda el más activante."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde orienta el grupo nitro?",
+     "r": "A meta."
+    },
+    {
+     "p": "¿Cómo se comportan los halógenos?",
+     "r": "Desactivan y orientan a orto/para."
+    },
+    {
+     "p": "¿Qué anillo del 1-nitronaftaleno se nitra?",
+     "r": "El que no tiene el nitro."
+    },
+    {
+     "p": "¿Para qué se usa el −SO₃H en síntesis?",
+     "r": "Para bloquear una posición, porque se puede retirar."
+    },
+    {
+     "p": "¿Qué producto da la nitración del ácido benzoico?",
+     "r": "El meta."
+    },
+    {
+     "p": "¿Qué reacciona más rápido, tolueno o benceno?",
+     "r": "El tolueno."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-24",
+   "nombre": "Sales de diazonio, bencino y aminas aromáticas",
+   "resumen": "Transformaciones de la anilina a través del diazonio y sustitución por eliminación-adición.",
+   "hechos": [
+    {
+     "texto": "Una arilamina primaria con ácido nitroso da una sal de diazonio.",
+     "preguntas": [
+      "2018-087",
+      "2018-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anilina pasa a fenol con nitrito sódico en ácido y después agua caliente.",
+     "preguntas": [
+      "2024-095",
+      "2022-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reacción de Sandmeyer: sustituye el diazonio con sales de cobre(I).",
+     "preguntas": [
+      "2014-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reacción de Schiemann: da fluoruros de arilo.",
+     "preguntas": [
+      "2014-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido hipofosforoso cambia el diazonio por hidrógeno.",
+     "preguntas": [
+      "2020-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las sales de diazonio con fenoles dan colorantes azoicos.",
+     "preguntas": [
+      "2019-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para bromar la anilina en para: acetilar, bromar e hidrolizar la amida.",
+     "preguntas": [
+      "2024-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El clorobenceno con amiduro da anilina por eliminación-adición, a través del bencino.",
+     "preguntas": [
+      "2016-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El p-bromotolueno con amiduro da una mezcla de p- y m-aminotolueno.",
+     "preguntas": [
+      "2022-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bencino con furano da un aducto de Diels-Alder.",
+     "preguntas": [
+      "2017-122"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diazonio",
+     "puntos": [
+      "Se prepara a 0-5 °C, porque se descompone al calentar.",
+      "Con CuCl, CuBr y CuCN se obtienen cloruro, bromuro y nitrilo; con KI, yoduro sin cobre."
+     ]
+    },
+    {
+     "titulo": "Bencino y SNAr",
+     "puntos": [
+      "El bencino es simétrico en sus dos carbonos reactivos: por eso salen mezclas.",
+      "La SNAr por adición-eliminación necesita grupos nitro en orto o para respecto al halógeno.",
+      "La acetilación de la anilina reduce la activación y evita la tribromación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué reacción usa Cu(I) con diazonio?",
+     "r": "La de Sandmeyer."
+    },
+    {
+     "p": "¿Cómo se obtiene ArF?",
+     "r": "Por la reacción de Schiemann, con tetrafluoroborato."
+    },
+    {
+     "p": "¿Qué reactivo cambia N₂⁺ por H?",
+     "r": "El ácido hipofosforoso."
+    },
+    {
+     "p": "¿Qué intermedio explica las mezclas de NaNH₂ con haluros de arilo?",
+     "r": "El bencino."
+    },
+    {
+     "p": "¿Con qué dan colorantes las sales de diazonio?",
+     "r": "Con fenoles o aminas aromáticas."
+    },
+    {
+     "p": "¿Por qué se acetila la anilina antes de bromarla?",
+     "r": "Para evitar la polibromación."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-25",
+   "nombre": "Adición nucleófila al carbonilo: cianohidrinas, hidratos y acetales",
+   "resumen": "Reactividad de aldehídos y cetonas y uso de los acetales como protección.",
+   "hechos": [
+    {
+     "texto": "Reactividad frente a nucleófilos: aldehídos > cetonas > ésteres > amidas.",
+     "preguntas": [
+      "2014-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los aldehídos dan adición y los ésteres sustitución, porque H⁻ y R⁻ son malos grupos salientes.",
+     "preguntas": [
+      "2025-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El HCN se adiciona de forma reversible y da cianohidrinas. Con una aldosa también.",
+     "preguntas": [
+      "2020-049",
+      "2018-111",
+      "2019-106",
+      "2021-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los alcoholes con aldehídos dan hemiacetales y acetales.",
+     "preguntas": [
+      "2026-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los acetales se hidrolizan en ácido y son estables frente a bases y organolíticos.",
+     "preguntas": [
+      "2017-119",
+      "2016-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la hidrólisis de un acetal requiera base.",
+     "preguntas": [
+      "2023-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidratación aumenta con la tensión del anillo: ciclopropanona > ciclobutanona > cetona impedida.",
+     "preguntas": [
+      "2018-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un aldehído con amoníaco y cianuro, y después hidrólisis, da un α-aminoácido.",
+     "preguntas": [
+      "2019-115"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reactividad",
+     "puntos": [
+      "Los aldehídos reaccionan más que las cetonas por menor impedimento y menor donación de los alquilos.",
+      "Los grupos atrayentes, como en el cloral, favorecen el hidrato."
+     ]
+    },
+    {
+     "titulo": "Protección",
+     "puntos": [
+      "El etilenglicol forma acetales cíclicos y protege aldehídos y cetonas frente a Grignard o hidruros.",
+      "Los hemiacetales cíclicos de 5 y 6 miembros son estables: es la forma habitual de los azúcares."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué medio es estable un acetal?",
+     "r": "En medio básico."
+    },
+    {
+     "p": "¿Qué da HCN con un aldehído?",
+     "r": "Una cianohidrina."
+    },
+    {
+     "p": "¿Quién reacciona más, un aldehído o una cetona?",
+     "r": "El aldehído."
+    },
+    {
+     "p": "¿Qué cetona se hidrata más, ciclopropanona o ciclobutanona?",
+     "r": "La ciclopropanona."
+    },
+    {
+     "p": "¿Qué síntesis da α-aminoácidos con NH₃ y cianuro?",
+     "r": "La de Strecker."
+    },
+    {
+     "p": "¿Para qué sirve un acetal en síntesis?",
+     "r": "Para proteger un carbonilo."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-26",
+   "nombre": "Iminas, enaminas, oximas y aminación reductora",
+   "resumen": "Condensación del carbonilo con derivados del nitrógeno. Es de lo más repetido de toda la asignatura.",
+   "hechos": [
+    {
+     "texto": "Aldehídos y cetonas con aminas primarias dan iminas.",
+     "preguntas": [
+      "2016-076",
+      "2014-074",
+      "2026-074",
+      "2021-046",
+      "2015-107"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera etapa produce un hemiaminal.",
+     "preguntas": [
+      "2022-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cetonas con aminas secundarias, como la pirrolidina, dan enaminas.",
+     "preguntas": [
+      "2014-085",
+      "2019-110",
+      "2018-106",
+      "2017-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ventaja de la enamina es que reduce la alquilación múltiple en posición α.",
+     "preguntas": [
+      "2024-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con hidroxilamina se forman oximas.",
+     "preguntas": [
+      "2017-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetaldehído con hidracina en ácido da la hidrazona.",
+     "preguntas": [
+      "2024-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aminación reductora convierte un carbonilo en amina a través de una imina.",
+     "preguntas": [
+      "2016-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reductor es cianoborohidruro de sodio o triacetoxiborohidruro. La ciclohexanona con metilamina da una amina.",
+     "preguntas": [
+      "2024-081",
+      "2017-120",
+      "2023-156",
+      "2024-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la reacción de Mannich, un enolizable con formaldehído y amina da una β-aminocetona.",
+     "preguntas": [
+      "2017-108"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Mecanismo",
+     "puntos": [
+      "El pH óptimo para formar iminas es 4-5: con más ácido la amina está protonada.",
+      "Una amina terciaria no forma imina ni enamina, porque no tiene N−H."
+     ]
+    },
+    {
+     "titulo": "Usos",
+     "puntos": [
+      "La 2,4-dinitrofenilhidracina identifica aldehídos y cetonas con un precipitado naranja.",
+      "La enamina ataca por el carbono β (reacción de Stork); la hidrólisis devuelve la cetona alquilada.",
+      "El cianoborohidruro reduce la imina más deprisa que el carbonilo a pH 6-7.",
+      "Las oximas dan amidas en la transposición de Beckmann."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué da una cetona con una amina secundaria?",
+     "r": "Una enamina."
+    },
+    {
+     "p": "¿Qué da con una amina primaria?",
+     "r": "Una imina."
+    },
+    {
+     "p": "¿Qué da con hidroxilamina?",
+     "r": "Una oxima."
+    },
+    {
+     "p": "¿Qué reductor se usa en la aminación reductora?",
+     "r": "Cianoborohidruro de sodio."
+    },
+    {
+     "p": "¿Cuál es el primer intermedio?",
+     "r": "Un hemiaminal."
+    },
+    {
+     "p": "¿Qué producto da la reacción de Mannich?",
+     "r": "Un compuesto β-aminocarbonílico."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-27",
+   "nombre": "Wittig, Baeyer-Villiger y desoxigenación del carbonilo",
+   "resumen": "Reacciones con nombre propio de aldehídos y cetonas.",
+   "hechos": [
+    {
+     "texto": "La reacción de Wittig: un iluro de fósforo y un carbonilo dan un alqueno y óxido de trifenilfosfina.",
+     "preguntas": [
+      "2015-081",
+      "2017-107",
+      "2024-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El intermedio dipolar con O⁻ y P⁺ se llama betaína.",
+     "preguntas": [
+      "2019-095"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La 5-metil-3-hexanona con el iluro de isopropilideno da 3-etil-2,5-dimetil-2-hexeno.",
+     "preguntas": [
+      "2020-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2-fenilpropanal con un iluro que lleva un grupo acetilo da 5-fenil-3-hexen-2-ona.",
+     "preguntas": [
+      "2024-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Baeyer-Villiger convierte cetonas en ésteres con un perácido.",
+     "preguntas": [
+      "2014-073",
+      "2014-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ciclohexanona con mCPBA da ε-caprolactona.",
+     "preguntas": [
+      "2026-084",
+      "2016-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reducción de Wolff-Kishner transforma C=O en CH₂ con hidracina y base en caliente.",
+     "preguntas": [
+      "2020-054",
+      "2018-093",
+      "2019-092",
+      "2015-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reducción de Clemmensen usa Zn(Hg) en HCl: la propiofenona da propilbenceno.",
+     "preguntas": [
+      "2022-199"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Wittig",
+     "puntos": [
+      "El iluro se prepara con PPh₃ y un haluro de alquilo, y después una base fuerte.",
+      "Los iluros no estabilizados dan sobre todo el alqueno Z; los estabilizados, el E."
+     ]
+    },
+    {
+     "titulo": "Elección",
+     "puntos": [
+      "En Baeyer-Villiger migra mejor el grupo más sustituido: H > terciario > secundario, arilo > primario > metilo.",
+      "Wolff-Kishner sirve para moléculas sensibles al ácido; Clemmensen, para las sensibles a la base."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué da la reacción de Wittig?",
+     "r": "Un alqueno."
+    },
+    {
+     "p": "¿Qué da la ciclohexanona con mCPBA?",
+     "r": "ε-Caprolactona."
+    },
+    {
+     "p": "¿En qué medio trabaja Wolff-Kishner?",
+     "r": "En medio básico."
+    },
+    {
+     "p": "¿En qué medio trabaja Clemmensen?",
+     "r": "En medio ácido."
+    },
+    {
+     "p": "¿Qué subproducto da la reacción de Wittig?",
+     "r": "Óxido de trifenilfosfina."
+    },
+    {
+     "p": "¿Qué convierte una cetona en un éster?",
+     "r": "La oxidación de Baeyer-Villiger."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-28",
+   "nombre": "Reducciones con hidruros y metales",
+   "resumen": "Qué reduce NaBH₄ y qué reduce LiAlH₄. Pregunta segura casi todos los años.",
+   "hechos": [
+    {
+     "texto": "El LiAlH₄ es un reductor. Reduce los ácidos carboxílicos a alcoholes primarios.",
+     "preguntas": [
+      "2016-093",
+      "2015-094",
+      "2016-107",
+      "2018-109",
+      "2014-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido hexanoico con LiAlH₄ da hexanol.",
+     "preguntas": [
+      "2021-043",
+      "2024-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El NaBH₄ es un reductor de aldehídos y cetonas y no toca los alquenos ni los nitro.",
+     "preguntas": [
+      "2015-114",
+      "2019-091",
+      "2021-064",
+      "2014-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que las reducciones con LiAlH₄ se hagan en disolventes próticos: reacciona con ellos.",
+     "preguntas": [
+      "2025-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetoacetato de etilo con NaBH₄ en metanol reduce la cetona y deja el éster, como 3-hidroxibutanoato.",
+     "preguntas": [
+      "2023-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El DIBAL reduce los nitrilos a aldehídos.",
+     "preguntas": [
+      "2014-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 3-metilbutanonitrilo pasa a 3-metilbutanal por hidrólisis, LiAlH₄ y PCC.",
+     "preguntas": [
+      "2018-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El trietilborohidruro de litio reduce la piridina a piperidina.",
+     "preguntas": [
+      "2019-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El litio en amoníaco reduce el indol a 4,7-dihidroindol.",
+     "preguntas": [
+      "2020-062"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Selectividad",
+     "puntos": [
+      "NaBH₄: aldehídos, cetonas y cloruros de ácido. LiAlH₄: además ésteres, ácidos, amidas, nitrilos y epóxidos.",
+      "LiAlH₄ reduce amidas y nitrilos a aminas.",
+      "DIBAL a −78 °C detiene los ésteres en el aldehído."
+     ]
+    },
+    {
+     "titulo": "Otras reducciones",
+     "puntos": [
+      "Birch: Na o Li en NH₃ con un alcohol; el benceno da 1,4-ciclohexadieno.",
+      "Los nitroarenos pasan a anilinas con H₂ y Pd, o con Fe o Sn en ácido."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué da LiAlH₄ con un ácido carboxílico?",
+     "r": "Un alcohol primario."
+    },
+    {
+     "p": "¿Reduce NaBH₄ un éster?",
+     "r": "No en condiciones habituales."
+    },
+    {
+     "p": "¿Qué da DIBAL con un nitrilo?",
+     "r": "Un aldehído."
+    },
+    {
+     "p": "¿En qué disolvente se usa LiAlH₄?",
+     "r": "En éter o THF secos."
+    },
+    {
+     "p": "¿Qué da la reducción de Birch del benceno?",
+     "r": "1,4-Ciclohexadieno."
+    },
+    {
+     "p": "¿Qué da LiAlH₄ con una amida?",
+     "r": "Una amina."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-29",
+   "nombre": "Enolatos: halogenación y condensación aldólica",
+   "resumen": "Formación del enolato, reacción aldólica, cruzada e intramolecular, y reacción del haloformo.",
+   "hechos": [
+    {
+     "texto": "La condensación aldólica da compuestos carbonílicos α,β-insaturados.",
+     "preguntas": [
+      "2015-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En frío se aísla el aldol: el 3-metilbutanal a 5 °C da 3-hidroxi-2-isopropil-5-metilhexanal.",
+     "preguntas": [
+      "2016-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2-metilpropanal con NaOH da 3-hidroxi-2,2,4-trimetilpentanal. La plantilla lo escribe como 2,3,4-trimetil.",
+     "preguntas": [
+      "2024-093",
+      "2023-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El butanal con base y calor da 2-etil-2-hexenal, un aldehído α,β-insaturado.",
+     "preguntas": [
+      "2018-101",
+      "2018-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ciclohexanona con NaOH caliente da la autocondensación, con C=C conjugado.",
+     "preguntas": [
+      "2025-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La condensación cruzada de una cetona con un aldehído aromático es la de Claisen-Schmidt. Benzaldehído y acetona dan 4-fenil-3-buten-2-ona.",
+     "preguntas": [
+      "2017-081",
+      "2024-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hexanodial con base da 1-ciclopentenocarbaldehído, por aldólica intramolecular.",
+     "preguntas": [
+      "2020-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para dirigir el aldol cruzado se forma antes el enolato con LDA a −78 °C.",
+     "preguntas": [
+      "2018-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cloración y la bromación de una cetona en base van a la misma velocidad: el paso lento es formar el enolato.",
+     "preguntas": [
+      "2016-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En base la halogenación es múltiple. La ciclohexanona da 2,2,6,6-tetrabromociclohexanona.",
+     "preguntas": [
+      "2015-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En ácido se obtiene el monohaluro: la acetofenona da bromuro de fenacilo.",
+     "preguntas": [
+      "2024-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción del haloformo necesita una metilcetona, como la 2-pentanona.",
+     "preguntas": [
+      "2024-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Cannizzaro da carboxilato y alcohol a partir de aldehídos sin hidrógeno en α.",
+     "preguntas": [
+      "2019-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Hell-Volhard-Zelinsky da el α-bromoácido, y con amoníaco, el α-aminoácido.",
+     "preguntas": [
+      "2022-165"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Enolatos",
+     "puntos": [
+      "Cinético: LDA a −78 °C, se forma por el carbono menos sustituido. Termodinámico: base débil y calor, por el más sustituido.",
+      "La reactividad crece hacia el haloformo porque cada halógeno hace más ácidos los H restantes."
+     ]
+    },
+    {
+     "titulo": "Trampas",
+     "puntos": [
+      "Para que haya deshidratación se necesita un segundo H en el carbono α.",
+      "El 2-metilpropanal tiene un solo H en α: su aldol no se puede deshidratar.",
+      "Haloformo con yodo: precipitado amarillo de CHI₃."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué aldehídos dan Cannizzaro?",
+     "r": "Los que no tienen H en α."
+    },
+    {
+     "p": "¿Qué cetonas dan la reacción del haloformo?",
+     "r": "Las metilcetonas."
+    },
+    {
+     "p": "¿Qué producto da la aldólica en caliente?",
+     "r": "Un carbonilo α,β-insaturado."
+    },
+    {
+     "p": "¿Qué base da el enolato cinético?",
+     "r": "LDA a −78 °C."
+    },
+    {
+     "p": "¿Cómo se llama la aldólica cruzada con un aldehído aromático?",
+     "r": "Claisen-Schmidt."
+    },
+    {
+     "p": "¿Se monohalogena una cetona en ácido o en base?",
+     "r": "En ácido."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-30",
+   "nombre": "Condensación de Claisen, adición de Michael y síntesis malónica",
+   "resumen": "Química de los 1,3-dicarbonílicos y de los enolatos con enonas.",
+   "hechos": [
+    {
+     "texto": "El acetato de etilo con etóxido da acetoacetato de etilo (condensación de Claisen).",
+     "preguntas": [
+      "2022-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La Claisen cruzada con formiato de metilo da un 3-oxopropanoato.",
+     "preguntas": [
+      "2017-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetona con acetato de etilo y NaH da 2,4-pentanodiona.",
+     "preguntas": [
+      "2015-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La síntesis malónica da ácidos acéticos sustituidos.",
+     "preguntas": [
+      "2015-231",
+      "2018-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La síntesis acetilacética da metilcetonas sustituidas a partir de 3-oxobutanoato de etilo.",
+     "preguntas": [
+      "2020-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adición de Michael es la adición conjugada de un enolato a un carbonilo α,β-insaturado. Da 1,5-dicarbonílicos.",
+     "preguntas": [
+      "2015-099",
+      "2017-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetoacetato de etilo con 3-buten-2-ona da el aducto 1,4.",
+     "preguntas": [
+      "2026-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anelación de Robinson une Michael y aldólica: 2-metil-1,3-ciclohexadiona y metilvinilcetona dan una enona bicíclica.",
+     "preguntas": [
+      "2020-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La butilamina con acrilato de etilo da 3-(butilamino)propanoato de etilo.",
+     "preguntas": [
+      "2014-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La azida con acroleína en medio ácido da 3-azidopropanal, por adición 1,4.",
+     "preguntas": [
+      "2026-075"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Claisen",
+     "puntos": [
+      "Necesita un equivalente completo de base, porque el β-cetoéster final se desprotona.",
+      "Se usa el alcóxido igual al del éster para evitar la transesterificación.",
+      "La versión intramolecular es la de Dieckmann y da anillos de 5 o 6 miembros."
+     ]
+    },
+    {
+     "titulo": "Malónica y acetoacética",
+     "puntos": [
+      "Pasos: desprotonar, alquilar, hidrolizar y descarboxilar al calentar.",
+      "Un β-cetoácido pierde CO₂ con facilidad por un estado de transición de seis miembros.",
+      "Los nucleófilos blandos (enolatos estabilizados, aminas, tioles, cupratos) dan adición 1,4."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué da la condensación de Claisen?",
+     "r": "Un β-cetoéster."
+    },
+    {
+     "p": "¿Qué da la adición de Michael de un enolato?",
+     "r": "Un 1,5-dicarbonílico."
+    },
+    {
+     "p": "¿Qué da la síntesis malónica?",
+     "r": "Un ácido acético sustituido."
+    },
+    {
+     "p": "¿Qué da la síntesis acetilacética?",
+     "r": "Una metilcetona sustituida."
+    },
+    {
+     "p": "¿Qué dos reacciones une la anelación de Robinson?",
+     "r": "Michael y aldólica."
+    },
+    {
+     "p": "¿Qué se pierde al calentar un β-cetoácido?",
+     "r": "CO₂."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-31",
+   "nombre": "Derivados de ácidos carboxílicos",
+   "resumen": "Orden de reactividad e interconversión de cloruros, ésteres, amidas, nitrilos y lactonas.",
+   "hechos": [
+    {
+     "texto": "Reactividad: cloruro de ácido > anhídrido > éster > amida.",
+     "preguntas": [
+      "2025-208",
+      "2026-046",
+      "2016-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cloruro de acetilo con metóxido da acetato de metilo.",
+     "preguntas": [
+      "2020-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La esterificación de Fischer une ácido y alcohol con catálisis ácida.",
+     "preguntas": [
+      "2016-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con metanol marcado, el ¹⁸O acaba en el éster y no en el agua.",
+     "preguntas": [
+      "2024-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El diazometano convierte los ácidos en ésteres metílicos.",
+     "preguntas": [
+      "2019-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los hidroxiácidos dan lactonas por esterificación intramolecular.",
+     "preguntas": [
+      "2017-118",
+      "2014-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las aminas con ésteres dan amidas.",
+     "preguntas": [
+      "2018-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidrólisis ácida de un éster es catalítica en ácido. La de una amida consume un equivalente.",
+     "preguntas": [
+      "2020-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las amidas con P₂O₅ o anhídrido acético dan nitrilos.",
+     "preguntas": [
+      "2018-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los nitrilos se hidrolizan a ácidos carboxílicos.",
+     "preguntas": [
+      "2023-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ciclopentanocarboxamida pasa a cloruro de ácido por hidrólisis y SOCl₂.",
+     "preguntas": [
+      "2017-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ácidos sulfónicos pasan a cloruros de sulfonilo con SOCl₂.",
+     "preguntas": [
+      "2015-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un alcohol con un isocianato da un uretano. Una amina con cloroformiato de terc-butilo, también.",
+     "preguntas": [
+      "2019-112",
+      "2016-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El biodiésel es una mezcla de ésteres metílicos de ácidos grasos.",
+     "preguntas": [
+      "2024-092"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Razonamiento",
+     "puntos": [
+      "Mecanismo: adición al carbonilo e intermedio tetraédrico, y salida del grupo.",
+      "La reactividad depende de lo buen grupo saliente que sea X y de cuánto cede por resonancia.",
+      "Se puede ir de un derivado más reactivo a otro menos reactivo sin activación."
+     ]
+    },
+    {
+     "titulo": "Ésteres y amidas",
+     "puntos": [
+      "La saponificación es irreversible, porque el carboxilato no es electrófilo.",
+      "Una β-lactama tiene un anillo de cuatro miembros; su tensión la hace reactiva."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el derivado de ácido más reactivo?",
+     "r": "El cloruro de ácido."
+    },
+    {
+     "p": "¿Dónde acaba el oxígeno del alcohol en Fischer?",
+     "r": "En el éster."
+    },
+    {
+     "p": "¿Qué da una amida con P₂O₅?",
+     "r": "Un nitrilo."
+    },
+    {
+     "p": "¿Qué da un hidroxiácido al ciclar?",
+     "r": "Una lactona."
+    },
+    {
+     "p": "¿Qué es un uretano?",
+     "r": "Un carbamato: R−O−CO−NH−R."
+    },
+    {
+     "p": "¿Qué es el biodiésel?",
+     "r": "Ésteres metílicos de ácidos grasos."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-32",
+   "nombre": "Síntesis y degradación de aminas",
+   "resumen": "Gabriel, Hofmann, Beckmann y otras vías hacia aminas y amidas.",
+   "hechos": [
+    {
+     "texto": "La síntesis de Gabriel no sirve con haluros terciarios.",
+     "preguntas": [
+      "2022-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transposición de Hofmann convierte una amida primaria en una amina con un carbono menos.",
+     "preguntas": [
+      "2023-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nonanamida con Cl₂, NaOH y agua da octanamina y CO₂.",
+     "preguntas": [
+      "2014-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transposición de Beckmann convierte una oxima en una amida.",
+     "preguntas": [
+      "2017-089",
+      "2015-113"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Gabriel",
+     "puntos": [
+      "La ftalimida de potasio da una SN2 con un haluro primario; la hidracina libera la amina primaria.",
+      "Evita la polialquilación que ocurre al alquilar amoníaco."
+     ]
+    },
+    {
+     "titulo": "Transposiciones",
+     "puntos": [
+      "Hofmann, Curtius y Lossen pasan por un isocianato, que pierde CO₂ al hidrolizarse.",
+      "En Beckmann migra el grupo en anti respecto al −OH de la oxima.",
+      "La oxima de la ciclohexanona da caprolactama, monómero del nailon 6."
+     ]
+    },
+    {
+     "titulo": "Otras vías",
+     "puntos": [
+      "Nitrilos, amidas y azidas dan aminas con LiAlH₄."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué amina da la síntesis de Gabriel?",
+     "r": "Una amina primaria."
+    },
+    {
+     "p": "¿Qué pierde la amida en la transposición de Hofmann?",
+     "r": "Un carbono, como CO₂."
+    },
+    {
+     "p": "¿Qué da una oxima en la transposición de Beckmann?",
+     "r": "Una amida."
+    },
+    {
+     "p": "¿Qué intermedio comparten Hofmann y Curtius?",
+     "r": "El isocianato."
+    },
+    {
+     "p": "¿De qué es monómero la caprolactama?",
+     "r": "Del nailon 6."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-33",
+   "nombre": "Acoplamientos catalizados por paladio",
+   "resumen": "Identificar cada reacción por sus dos socios. Se repite con el mismo enunciado.",
+   "hechos": [
+    {
+     "texto": "El mecanismo de Stille, Negishi y Suzuki empieza por la adición oxidativa del haluro al paladio.",
+     "preguntas": [
+      "2017-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reacción de Sonogashira: alquino terminal con un haluro de arilo o vinilo, con Pd y Cu(I).",
+     "preguntas": [
+      "2014-086",
+      "2015-086",
+      "2026-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reacción de Suzuki: organoboro con un haluro aromático.",
+     "preguntas": [
+      "2022-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reacción de Heck: haluro de alquenilo o arilo con un alqueno.",
+     "preguntas": [
+      "2020-058",
+      "2021-061",
+      "2026-071"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Los socios",
+     "puntos": [
+      "Stille usa organoestaño, Negishi organocinc, Kumada organomagnesio y Buchwald-Hartwig una amina.",
+      "Suzuki necesita una base, que activa el boro."
+     ]
+    },
+    {
+     "titulo": "Ciclo catalítico",
+     "puntos": [
+      "Adición oxidativa (Pd⁰ a Pd²⁺), transmetalación y eliminación reductora.",
+      "En Heck no hay transmetalación: hay inserción del alqueno y eliminación de β-hidruro.",
+      "Heck, Negishi y Suzuki recibieron el Nobel de Química de 2010."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué socio usa la reacción de Suzuki?",
+     "r": "Un organoboro."
+    },
+    {
+     "p": "¿Qué socio usa Sonogashira?",
+     "r": "Un alquino terminal."
+    },
+    {
+     "p": "¿Qué socio usa Heck?",
+     "r": "Un alqueno."
+    },
+    {
+     "p": "¿Cuál es el primer paso del ciclo?",
+     "r": "La adición oxidativa."
+    },
+    {
+     "p": "¿Qué metal usa Stille?",
+     "r": "El estaño."
+    },
+    {
+     "p": "¿Qué paso final forma el enlace C−C?",
+     "r": "La eliminación reductora."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-34",
+   "nombre": "Heterociclos: nombres y estructura",
+   "resumen": "Reconocer anillos con O, N o S por su tamaño y la posición de los heteroátomos.",
+   "hechos": [
+    {
+     "texto": "Los compuestos heterocíclicos tienen en el anillo átomos distintos del carbono.",
+     "preguntas": [
+      "2016-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Éteres cíclicos: oxetano (4 miembros) y oxano o tetrahidropirano (6 miembros).",
+     "preguntas": [
+      "2019-122",
+      "2018-090",
+      "2014-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La pirimidina tiene seis miembros con dos nitrógenos en 1,3. Su fórmula es C₄H₄N₂.",
+     "preguntas": [
+      "2019-120",
+      "2016-092",
+      "2025-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piridazina tiene dos nitrógenos en un anillo aromático de seis miembros.",
+     "preguntas": [
+      "2014-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El imidazol tiene cinco miembros con nitrógenos en 1,3. Está en la histidina y la histamina.",
+     "preguntas": [
+      "2015-109",
+      "2014-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El furano es el análogo del pirrol con oxígeno en lugar de NH.",
+     "preguntas": [
+      "2023-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiofeno es un anillo aromático de cinco eslabones con azufre.",
+     "preguntas": [
+      "2024-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El indol es un pirrol fusionado con benceno por las posiciones 2,3.",
+     "preguntas": [
+      "2022-192",
+      "2023-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una β-lactama tiene un anillo de cuatro miembros.",
+     "preguntas": [
+      "2017-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los alcaloides indolizidínicos tienen un nitrógeno en la fusión de anillos de 5 y 6 miembros.",
+     "preguntas": [
+      "2022-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adenina tiene cinco nitrógenos.",
+     "preguntas": [
+      "2022-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pirrol con un aldehído en ácido forma porfirinas.",
+     "preguntas": [
+      "2025-085"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Diazinas y azoles",
+     "puntos": [
+      "Diazinas: piridazina (1,2), pirimidina (1,3) y pirazina (1,4).",
+      "Azoles: pirazol (N en 1,2), imidazol (1,3), oxazol (O y N) y tiazol (S y N)."
+     ]
+    },
+    {
+     "titulo": "Fusionados",
+     "puntos": [
+      "Quinolina e isoquinolina: benceno con piridina. Purina: pirimidina con imidazol.",
+      "Las pirrolizidinas tienen dos anillos de 5 y las quinolizidinas, dos de 6."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde están los N de la pirimidina?",
+     "r": "En 1 y 3."
+    },
+    {
+     "p": "¿Qué anillo tiene la histidina?",
+     "r": "Imidazol."
+    },
+    {
+     "p": "¿Cuántos miembros tiene el oxetano?",
+     "r": "4."
+    },
+    {
+     "p": "¿Qué anillos forman el indol?",
+     "r": "Benceno y pirrol."
+    },
+    {
+     "p": "¿Cuántos nitrógenos tiene la adenina?",
+     "r": "5."
+    },
+    {
+     "p": "¿Qué dos anillos forman la purina?",
+     "r": "Pirimidina e imidazol."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-35",
+   "nombre": "Reactividad de los heterociclos aromáticos",
+   "resumen": "Dónde atacan electrófilos y nucleófilos a piridina, pirrol, furano, indol y quinolina.",
+   "hechos": [
+    {
+     "texto": "La piridina con bromo en ácido sulfúrico fumante da 3-bromopiridina.",
+     "preguntas": [
+      "2018-117"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Chichibabin da 2-aminopiridina con amiduro de sodio. Es una sustitución nucleófila.",
+     "preguntas": [
+      "2025-086",
+      "2022-185",
+      "2015-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "También se llama Chichibabin a la síntesis de piridinas desde aldehídos y amoníaco.",
+     "preguntas": [
+      "2024-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La 4-cloropiridina con etóxido da 4-etoxipiridina.",
+     "preguntas": [
+      "2016-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las piridinas con perácidos dan N-óxidos. Con SO₃ y con haluros de sulfonilo dan sales por el nitrógeno.",
+     "preguntas": [
+      "2021-058",
+      "2022-161",
+      "2019-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la piridina sea más básica que la piperidina.",
+     "preguntas": [
+      "2023-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pirrol con nitrato de acetilo da 2-nitropirrol. El N-arilpirrol se acila en C2.",
+     "preguntas": [
+      "2019-116",
+      "2026-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El indol reacciona con electrófilos en C3. El 2-metilindol en ácidos fuertes se nitra en C5. Es una base muy débil.",
+     "preguntas": [
+      "2015-098",
+      "2022-195",
+      "2021-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El furano con bromo en metanol da 2,5-dimetoxi-2,5-dihidrofurano.",
+     "preguntas": [
+      "2020-068",
+      "2019-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La 2-pirona con bromo, y después calor, da 3-bromo-2-pirona.",
+     "preguntas": [
+      "2021-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La síntesis de Skraup da quinolinas desde anilina y glicerol. La 2-metoxianilina da 8-metoxiquinolina.",
+     "preguntas": [
+      "2024-097",
+      "2026-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La purina con yoduro de metilo en exceso da la sal de 7,9-dimetilpurinio.",
+     "preguntas": [
+      "2019-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los bromo y yodoheterociclos con alquil-litios dan litioheterociclos.",
+     "preguntas": [
+      "2019-111"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Regla general",
+     "puntos": [
+      "Piridina, π-deficiente: electrófilos en C3; nucleófilos en C2 y C4.",
+      "Pirrol, furano y tiofeno, π-excedentes: electrófilos en C2.",
+      "Reactividad frente a electrófilos: pirrol > furano > tiofeno > benceno > piridina."
+     ]
+    },
+    {
+     "titulo": "Síntesis con nombre",
+     "puntos": [
+      "Fischer: indoles desde fenilhidrazonas. Paal-Knorr: pirroles y furanos desde 1,4-dicarbonílicos. Hantzsch: dihidropiridinas.",
+      "El N-óxido de piridina activa las posiciones 2 y 4 también frente a electrófilos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué posición ataca un electrófilo a la piridina?",
+     "r": "En C3."
+    },
+    {
+     "p": "¿En qué posición ataca al indol?",
+     "r": "En C3."
+    },
+    {
+     "p": "¿En qué posición ataca al pirrol?",
+     "r": "En C2."
+    },
+    {
+     "p": "¿Qué da la reacción de Chichibabin con NaNH₂?",
+     "r": "2-Aminopiridina."
+    },
+    {
+     "p": "¿Qué anillo da la síntesis de Skraup?",
+     "r": "Quinolina."
+    },
+    {
+     "p": "¿Qué da la piridina con un perácido?",
+     "r": "El N-óxido."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-36",
+   "nombre": "Polímeros",
+   "resumen": "Tipos de polimerización, tacticidad, copolímeros y polímeros comerciales.",
+   "hechos": [
+    {
+     "texto": "La polimerización puede ser de adición o de condensación.",
+     "preguntas": [
+      "2018-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un polímero atáctico los grupos laterales se disponen al azar. Es lo que dan la vía radical, aniónica o catiónica simple con propileno.",
+     "preguntas": [
+      "2020-129",
+      "2019-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los catalizadores de Ziegler-Natta no dan polietileno de baja densidad.",
+     "preguntas": [
+      "2025-084",
+      "2024-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un copolímero ABABAB es alternado.",
+     "preguntas": [
+      "2026-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido adípico con 1,6-diaminohexano da nailon 66.",
+     "preguntas": [
+      "2016-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El teflón se obtiene del tetrafluoroetileno.",
+     "preguntas": [
+      "2017-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vulcanización crea entrecruzamientos entre las cadenas.",
+     "preguntas": [
+      "2014-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un plastificante reduce la temperatura de transición vítrea.",
+     "preguntas": [
+      "2024-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una esferulita es un agregado de laminillas cristalinas que irradian desde un punto.",
+     "preguntas": [
+      "2019-138"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tacticidad",
+     "puntos": [
+      "Isotáctico: grupos al mismo lado. Sindiotáctico: alternados. Atáctico: al azar.",
+      "Ziegler-Natta da polietileno lineal de alta densidad y polipropileno isotáctico o sindiotáctico."
+     ]
+    },
+    {
+     "titulo": "Ejemplos",
+     "puntos": [
+      "Adición: polietileno, PVC, poliestireno, teflón. Condensación: nailon, poliésteres (PET), policarbonatos.",
+      "Los uretanos salen de diisocianatos y dioles; no liberan una molécula pequeña.",
+      "Un polímero ramificado se empaqueta peor y es menos denso."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué monómero da el teflón?",
+     "r": "Tetrafluoroetileno."
+    },
+    {
+     "p": "¿Qué monómeros dan el nailon 66?",
+     "r": "Ácido adípico y 1,6-diaminohexano."
+    },
+    {
+     "p": "¿Qué hace un plastificante con la Tg?",
+     "r": "La baja."
+    },
+    {
+     "p": "¿Qué es un polímero atáctico?",
+     "r": "El que tiene los grupos laterales al azar."
+    },
+    {
+     "p": "¿Qué polietileno da Ziegler-Natta?",
+     "r": "El de alta densidad."
+    },
+    {
+     "p": "¿Qué hace la vulcanización?",
+     "r": "Entrecruza las cadenas."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-37",
+   "nombre": "Terpenos, azúcares y péptidos en Química orgánica",
+   "resumen": "Conteo de isoprenos, oxidación de azúcares y síntesis de péptidos en fase sólida.",
+   "hechos": [
+    {
+     "texto": "Monoterpeno: 10 carbonos. Sesquiterpeno: 15. Diterpeno: 20.",
+     "preguntas": [
+      "2014-114",
+      "2026-073",
+      "2017-230",
+      "2018-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oxidación del aldehído de un monosacárido da un ácido aldónico: la glucosa da ácido glucónico.",
+     "preguntas": [
+      "2017-092",
+      "2019-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la D-galactosa con NaBH₄ dé sorbitol: el sorbitol procede de la glucosa.",
+     "preguntas": [
+      "2024-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el método de Merrifield la cadena se ancla por su extremo C-terminal a un polímero insoluble, el poliestireno.",
+     "preguntas": [
+      "2026-066",
+      "2022-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido cinámico es un fenilpropanoide y es precursor de la cumarina.",
+     "preguntas": [
+      "2021-053",
+      "2019-109"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Terpenos",
+     "puntos": [
+      "Cada isopreno aporta 5 carbonos. Triterpeno: 30; tetraterpeno: 40, como los carotenos.",
+      "El escualeno, un triterpeno, es precursor de los esteroides."
+     ]
+    },
+    {
+     "titulo": "Azúcares",
+     "puntos": [
+      "Aldónico: se oxida el C1. Urónico: se oxida el último carbono. Aldárico: se oxidan ambos.",
+      "La galactosa reducida da galactitol, que es una forma meso."
+     ]
+    },
+    {
+     "titulo": "Péptidos",
+     "puntos": [
+      "Merrifield: se protege el N con Boc o Fmoc, se acopla con DCC y se avanza de C a N."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántos carbonos tiene un sesquiterpeno?",
+     "r": "15."
+    },
+    {
+     "p": "¿Qué ácido da la glucosa al oxidar su aldehído?",
+     "r": "El glucónico."
+    },
+    {
+     "p": "¿Qué da la D-galactosa con NaBH₄?",
+     "r": "Galactitol."
+    },
+    {
+     "p": "¿Por qué extremo se ancla el péptido en Merrifield?",
+     "r": "Por el C-terminal."
+    },
+    {
+     "p": "¿Cuántos carbonos tiene un diterpeno?",
+     "r": "20."
+    }
+   ]
+  },
+  {
+   "id": "quimica_organica-38",
+   "nombre": "RMN de protón aplicada a moléculas sencillas",
+   "resumen": "Preguntas de Orgánica en las que hay que deducir una estructura o contar señales.",
+   "hechos": [
+    {
+     "texto": "El 1,3-dietil-2-metoxibenceno da cinco señales en ¹H-RMN.",
+     "preguntas": [
+      "2016-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un doblete a 1,71 ppm y un septeto a 4,28 ppm corresponden al 2-bromopropano.",
+     "preguntas": [
+      "2026-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "C₅H₁₂O con dos singletes, 3,2 (3H) y 1,2 (9H), es 2-metoxi-2-metilpropano.",
+     "preguntas": [
+      "2024-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los protones aromáticos están desapantallados por la anisotropía diamagnética del anillo.",
+     "preguntas": [
+      "2025-089"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lectura",
+     "puntos": [
+      "Número de señales = tipos de protones no equivalentes.",
+      "Multiplicidad n + 1: n es el número de protones vecinos equivalentes.",
+      "La integral es proporcional al número de protones."
+     ]
+    },
+    {
+     "titulo": "Desplazamientos",
+     "puntos": [
+      "Alquilo 0,9-1,5 ppm; junto a O 3,3-4,5; vinílico 4,5-6,5; aromático 6,5-8,5; aldehído 9-10; ácido 10-13.",
+      "Un singlete de 9H cerca de 1,2 ppm indica un grupo terc-butilo.",
+      "Un doblete de 6H con un septeto de 1H indica un isopropilo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué grupo da un singlete de 9H?",
+     "r": "El terc-butilo."
+    },
+    {
+     "p": "¿Qué grupo da un doblete de 6H y un septeto de 1H?",
+     "r": "El isopropilo."
+    },
+    {
+     "p": "¿Por qué los H aromáticos salen a campo bajo?",
+     "r": "Por la anisotropía diamagnética del anillo."
+    },
+    {
+     "p": "¿Dónde aparece el H de un aldehído?",
+     "r": "Entre 9 y 10 ppm."
+    },
+    {
+     "p": "¿Qué regla da la multiplicidad?",
+     "r": "n + 1."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2023-122": "quimica_organica-01",
+  "2016-094": "quimica_organica-01",
+  "2017-091": "quimica_organica-01",
+  "2018-085": "quimica_organica-01",
+  "2020-043": "quimica_organica-01",
+  "2022-178": "quimica_organica-01",
+  "2023-131": "quimica_organica-01",
+  "2015-102": "quimica_organica-01",
+  "2016-108": "quimica_organica-01",
+  "2019-123": "quimica_organica-01",
+  "2024-185": "quimica_organica-01",
+  "2022-050": "quimica_organica-01",
+  "2025-151": "quimica_organica-01",
+  "2021-037": "quimica_organica-02",
+  "2022-189": "quimica_organica-02",
+  "2024-201": "quimica_organica-02",
+  "2022-184": "quimica_organica-02",
+  "2026-077": "quimica_organica-02",
+  "2024-088": "quimica_organica-02",
+  "2017-100": "quimica_organica-02",
+  "2023-151": "quimica_organica-02",
+  "2021-054": "quimica_organica-02",
+  "2025-107": "quimica_organica-02",
+  "2021-065": "quimica_organica-03",
+  "2018-099": "quimica_organica-03",
+  "2022-197": "quimica_organica-03",
+  "2015-105": "quimica_organica-03",
+  "2019-118": "quimica_organica-03",
+  "2017-095": "quimica_organica-03",
+  "2016-090": "quimica_organica-03",
+  "2018-119": "quimica_organica-03",
+  "2017-097": "quimica_organica-03",
+  "2018-110": "quimica_organica-03",
+  "2020-055": "quimica_organica-03",
+  "2014-103": "quimica_organica-03",
+  "2026-050": "quimica_organica-03",
+  "2016-231": "quimica_organica-04",
+  "2021-048": "quimica_organica-04",
+  "2020-118": "quimica_organica-04",
+  "2018-092": "quimica_organica-04",
+  "2022-174": "quimica_organica-04",
+  "2021-182": "quimica_organica-04",
+  "2026-208": "quimica_organica-04",
+  "2016-103": "quimica_organica-04",
+  "2020-045": "quimica_organica-04",
+  "2023-157": "quimica_organica-04",
+  "2017-124": "quimica_organica-04",
+  "2026-070": "quimica_organica-04",
+  "2019-125": "quimica_organica-04",
+  "2014-077": "quimica_organica-04",
+  "2014-104": "quimica_organica-04",
+  "2026-045": "quimica_organica-04",
+  "2025-104": "quimica_organica-04",
+  "2026-081": "quimica_organica-04",
+  "2025-103": "quimica_organica-04",
+  "2025-110": "quimica_organica-04",
+  "2026-082": "quimica_organica-04",
+  "2026-059": "quimica_organica-05",
+  "2019-100": "quimica_organica-05",
+  "2026-047": "quimica_organica-05",
+  "2022-193": "quimica_organica-05",
+  "2022-163": "quimica_organica-05",
+  "2016-105": "quimica_organica-05",
+  "2020-042": "quimica_organica-05",
+  "2019-126": "quimica_organica-06",
+  "2019-128": "quimica_organica-06",
+  "2018-094": "quimica_organica-06",
+  "2017-123": "quimica_organica-06",
+  "2014-084": "quimica_organica-06",
+  "2017-232": "quimica_organica-06",
+  "2018-100": "quimica_organica-07",
+  "2022-171": "quimica_organica-07",
+  "2019-103": "quimica_organica-07",
+  "2021-040": "quimica_organica-07",
+  "2023-146": "quimica_organica-07",
+  "2021-183": "quimica_organica-07",
+  "2023-155": "quimica_organica-08",
+  "2021-068": "quimica_organica-08",
+  "2024-089": "quimica_organica-08",
+  "2025-108": "quimica_organica-08",
+  "2026-062": "quimica_organica-08",
+  "2025-094": "quimica_organica-08",
+  "2017-098": "quimica_organica-08",
+  "2022-196": "quimica_organica-09",
+  "2022-168": "quimica_organica-09",
+  "2021-047": "quimica_organica-09",
+  "2026-057": "quimica_organica-09",
+  "2015-078": "quimica_organica-09",
+  "2024-107": "quimica_organica-09",
+  "2023-148": "quimica_organica-09",
+  "2017-086": "quimica_organica-09",
+  "2020-039": "quimica_organica-09",
+  "2021-067": "quimica_organica-09",
+  "2020-038": "quimica_organica-09",
+  "2025-097": "quimica_organica-09",
+  "2026-061": "quimica_organica-09",
+  "2023-138": "quimica_organica-09",
+  "2021-056": "quimica_organica-09",
+  "2016-096": "quimica_organica-09",
+  "2015-104": "quimica_organica-10",
+  "2016-106": "quimica_organica-10",
+  "2017-106": "quimica_organica-10",
+  "2026-043": "quimica_organica-10",
+  "2017-087": "quimica_organica-10",
+  "2024-084": "quimica_organica-10",
+  "2014-234": "quimica_organica-10",
+  "2020-036": "quimica_organica-10",
+  "2018-122": "quimica_organica-10",
+  "2026-076": "quimica_organica-10",
+  "2017-101": "quimica_organica-10",
+  "2014-115": "quimica_organica-10",
+  "2015-076": "quimica_organica-10",
+  "2017-083": "quimica_organica-11",
+  "2016-115": "quimica_organica-11",
+  "2016-087": "quimica_organica-11",
+  "2014-095": "quimica_organica-11",
+  "2018-084": "quimica_organica-11",
+  "2021-044": "quimica_organica-11",
+  "2023-152": "quimica_organica-11",
+  "2023-132": "quimica_organica-11",
+  "2022-179": "quimica_organica-11",
+  "2023-202": "quimica_organica-11",
+  "2024-082": "quimica_organica-11",
+  "2015-093": "quimica_organica-11",
+  "2023-144": "quimica_organica-12",
+  "2025-081": "quimica_organica-12",
+  "2018-107": "quimica_organica-12",
+  "2015-084": "quimica_organica-12",
+  "2024-109": "quimica_organica-12",
+  "2016-086": "quimica_organica-12",
+  "2017-104": "quimica_organica-12",
+  "2021-055": "quimica_organica-12",
+  "2019-119": "quimica_organica-12",
+  "2022-167": "quimica_organica-12",
+  "2014-072": "quimica_organica-12",
+  "2023-123": "quimica_organica-13",
+  "2018-089": "quimica_organica-13",
+  "2018-096": "quimica_organica-13",
+  "2018-103": "quimica_organica-13",
+  "2026-078": "quimica_organica-13",
+  "2025-113": "quimica_organica-13",
+  "2023-143": "quimica_organica-13",
+  "2024-085": "quimica_organica-13",
+  "2016-109": "quimica_organica-13",
+  "2020-048": "quimica_organica-13",
+  "2023-158": "quimica_organica-13",
+  "2021-066": "quimica_organica-13",
+  "2020-040": "quimica_organica-13",
+  "2021-051": "quimica_organica-13",
+  "2019-129": "quimica_organica-13",
+  "2017-115": "quimica_organica-13",
+  "2015-087": "quimica_organica-13",
+  "2014-075": "quimica_organica-13",
+  "2021-050": "quimica_organica-13",
+  "2014-108": "quimica_organica-14",
+  "2016-080": "quimica_organica-14",
+  "2020-044": "quimica_organica-14",
+  "2019-101": "quimica_organica-14",
+  "2019-124": "quimica_organica-14",
+  "2024-099": "quimica_organica-14",
+  "2022-181": "quimica_organica-14",
+  "2014-110": "quimica_organica-15",
+  "2016-085": "quimica_organica-15",
+  "2020-060": "quimica_organica-15",
+  "2014-102": "quimica_organica-15",
+  "2019-127": "quimica_organica-15",
+  "2016-116": "quimica_organica-15",
+  "2025-100": "quimica_organica-15",
+  "2020-050": "quimica_organica-15",
+  "2022-198": "quimica_organica-15",
+  "2023-134": "quimica_organica-15",
+  "2026-202": "quimica_organica-15",
+  "2015-090": "quimica_organica-15",
+  "2022-200": "quimica_organica-15",
+  "2023-133": "quimica_organica-15",
+  "2021-052": "quimica_organica-15",
+  "2025-092": "quimica_organica-15",
+  "2026-064": "quimica_organica-15",
+  "2022-170": "quimica_organica-15",
+  "2025-105": "quimica_organica-15",
+  "2018-108": "quimica_organica-16",
+  "2024-117": "quimica_organica-16",
+  "2025-206": "quimica_organica-16",
+  "2024-080": "quimica_organica-16",
+  "2018-082": "quimica_organica-16",
+  "2025-093": "quimica_organica-16",
+  "2015-115": "quimica_organica-16",
+  "2014-080": "quimica_organica-16",
+  "2026-079": "quimica_organica-16",
+  "2024-116": "quimica_organica-16",
+  "2026-053": "quimica_organica-16",
+  "2025-098": "quimica_organica-16",
+  "2022-173": "quimica_organica-16",
+  "2025-088": "quimica_organica-16",
+  "2018-098": "quimica_organica-16",
+  "2024-103": "quimica_organica-16",
+  "2023-149": "quimica_organica-16",
+  "2018-095": "quimica_organica-17",
+  "2022-188": "quimica_organica-17",
+  "2021-039": "quimica_organica-17",
+  "2023-126": "quimica_organica-17",
+  "2026-052": "quimica_organica-17",
+  "2015-085": "quimica_organica-17",
+  "2018-118": "quimica_organica-17",
+  "2024-108": "quimica_organica-17",
+  "2019-113": "quimica_organica-17",
+  "2024-101": "quimica_organica-17",
+  "2018-083": "quimica_organica-17",
+  "2025-109": "quimica_organica-17",
+  "2014-112": "quimica_organica-17",
+  "2025-111": "quimica_organica-17",
+  "2016-118": "quimica_organica-17",
+  "2019-107": "quimica_organica-17",
+  "2024-105": "quimica_organica-17",
+  "2018-124": "quimica_organica-17",
+  "2023-137": "quimica_organica-17",
+  "2017-109": "quimica_organica-17",
+  "2016-110": "quimica_organica-17",
+  "2026-051": "quimica_organica-18",
+  "2018-086": "quimica_organica-18",
+  "2023-154": "quimica_organica-18",
+  "2014-098": "quimica_organica-18",
+  "2025-099": "quimica_organica-18",
+  "2014-089": "quimica_organica-18",
+  "2023-142": "quimica_organica-18",
+  "2015-112": "quimica_organica-18",
+  "2022-162": "quimica_organica-18",
+  "2025-112": "quimica_organica-18",
+  "2015-100": "quimica_organica-18",
+  "2016-235": "quimica_organica-19",
+  "2021-069": "quimica_organica-19",
+  "2016-098": "quimica_organica-19",
+  "2020-064": "quimica_organica-19",
+  "2017-117": "quimica_organica-19",
+  "2017-110": "quimica_organica-19",
+  "2018-102": "quimica_organica-19",
+  "2023-153": "quimica_organica-19",
+  "2021-045": "quimica_organica-19",
+  "2021-059": "quimica_organica-19",
+  "2017-085": "quimica_organica-19",
+  "2026-044": "quimica_organica-20",
+  "2018-228": "quimica_organica-20",
+  "2022-187": "quimica_organica-20",
+  "2026-049": "quimica_organica-20",
+  "2023-140": "quimica_organica-20",
+  "2020-037": "quimica_organica-20",
+  "2015-080": "quimica_organica-20",
+  "2014-097": "quimica_organica-20",
+  "2018-104": "quimica_organica-20",
+  "2015-101": "quimica_organica-20",
+  "2019-098": "quimica_organica-20",
+  "2020-066": "quimica_organica-20",
+  "2014-091": "quimica_organica-20",
+  "2014-100": "quimica_organica-20",
+  "2025-090": "quimica_organica-20",
+  "2015-083": "quimica_organica-21",
+  "2017-088": "quimica_organica-21",
+  "2015-095": "quimica_organica-21",
+  "2020-069": "quimica_organica-21",
+  "2021-070": "quimica_organica-21",
+  "2020-063": "quimica_organica-21",
+  "2016-100": "quimica_organica-21",
+  "2022-177": "quimica_organica-21",
+  "2024-086": "quimica_organica-21",
+  "2025-202": "quimica_organica-21",
+  "2017-105": "quimica_organica-21",
+  "2019-130": "quimica_organica-21",
+  "2018-081": "quimica_organica-21",
+  "2017-111": "quimica_organica-21",
+  "2018-229": "quimica_organica-21",
+  "2023-125": "quimica_organica-21",
+  "2016-079": "quimica_organica-21",
+  "2023-141": "quimica_organica-21",
+  "2014-101": "quimica_organica-21",
+  "2021-049": "quimica_organica-21",
+  "2018-125": "quimica_organica-21",
+  "2019-102": "quimica_organica-21",
+  "2014-111": "quimica_organica-21",
+  "2016-097": "quimica_organica-21",
+  "2014-090": "quimica_organica-21",
+  "2026-056": "quimica_organica-21",
+  "2018-097": "quimica_organica-22",
+  "2015-082": "quimica_organica-22",
+  "2020-061": "quimica_organica-22",
+  "2019-140": "quimica_organica-22",
+  "2020-047": "quimica_organica-22",
+  "2019-099": "quimica_organica-22",
+  "2016-088": "quimica_organica-22",
+  "2014-099": "quimica_organica-22",
+  "2018-114": "quimica_organica-22",
+  "2017-096": "quimica_organica-22",
+  "2016-101": "quimica_organica-22",
+  "2024-113": "quimica_organica-22",
+  "2022-186": "quimica_organica-22",
+  "2023-130": "quimica_organica-22",
+  "2015-092": "quimica_organica-22",
+  "2016-095": "quimica_organica-22",
+  "2014-082": "quimica_organica-22",
+  "2020-041": "quimica_organica-22",
+  "2014-107": "quimica_organica-23",
+  "2017-090": "quimica_organica-23",
+  "2020-057": "quimica_organica-23",
+  "2021-063": "quimica_organica-23",
+  "2016-084": "quimica_organica-23",
+  "2024-100": "quimica_organica-23",
+  "2015-096": "quimica_organica-23",
+  "2026-068": "quimica_organica-23",
+  "2024-104": "quimica_organica-23",
+  "2017-125": "quimica_organica-23",
+  "2026-054": "quimica_organica-23",
+  "2016-078": "quimica_organica-23",
+  "2025-102": "quimica_organica-23",
+  "2021-038": "quimica_organica-23",
+  "2019-104": "quimica_organica-23",
+  "2014-230": "quimica_organica-23",
+  "2025-083": "quimica_organica-23",
+  "2025-106": "quimica_organica-23",
+  "2023-145": "quimica_organica-23",
+  "2018-087": "quimica_organica-24",
+  "2018-123": "quimica_organica-24",
+  "2024-095": "quimica_organica-24",
+  "2022-194": "quimica_organica-24",
+  "2014-094": "quimica_organica-24",
+  "2014-113": "quimica_organica-24",
+  "2020-051": "quimica_organica-24",
+  "2019-093": "quimica_organica-24",
+  "2024-102": "quimica_organica-24",
+  "2016-119": "quimica_organica-24",
+  "2022-182": "quimica_organica-24",
+  "2017-122": "quimica_organica-24",
+  "2014-071": "quimica_organica-25",
+  "2025-096": "quimica_organica-25",
+  "2020-049": "quimica_organica-25",
+  "2018-111": "quimica_organica-25",
+  "2019-106": "quimica_organica-25",
+  "2021-062": "quimica_organica-25",
+  "2026-072": "quimica_organica-25",
+  "2017-119": "quimica_organica-25",
+  "2016-089": "quimica_organica-25",
+  "2023-159": "quimica_organica-25",
+  "2018-112": "quimica_organica-25",
+  "2019-115": "quimica_organica-25",
+  "2016-076": "quimica_organica-26",
+  "2014-074": "quimica_organica-26",
+  "2026-074": "quimica_organica-26",
+  "2021-046": "quimica_organica-26",
+  "2015-107": "quimica_organica-26",
+  "2022-169": "quimica_organica-26",
+  "2014-085": "quimica_organica-26",
+  "2019-110": "quimica_organica-26",
+  "2018-106": "quimica_organica-26",
+  "2017-114": "quimica_organica-26",
+  "2024-083": "quimica_organica-26",
+  "2017-121": "quimica_organica-26",
+  "2024-114": "quimica_organica-26",
+  "2016-104": "quimica_organica-26",
+  "2024-081": "quimica_organica-26",
+  "2017-120": "quimica_organica-26",
+  "2023-156": "quimica_organica-26",
+  "2024-094": "quimica_organica-26",
+  "2017-108": "quimica_organica-26",
+  "2015-081": "quimica_organica-27",
+  "2017-107": "quimica_organica-27",
+  "2024-106": "quimica_organica-27",
+  "2019-095": "quimica_organica-27",
+  "2020-067": "quimica_organica-27",
+  "2024-087": "quimica_organica-27",
+  "2014-073": "quimica_organica-27",
+  "2014-105": "quimica_organica-27",
+  "2026-084": "quimica_organica-27",
+  "2016-111": "quimica_organica-27",
+  "2020-054": "quimica_organica-27",
+  "2018-093": "quimica_organica-27",
+  "2019-092": "quimica_organica-27",
+  "2015-089": "quimica_organica-27",
+  "2022-199": "quimica_organica-27",
+  "2016-093": "quimica_organica-28",
+  "2015-094": "quimica_organica-28",
+  "2016-107": "quimica_organica-28",
+  "2018-109": "quimica_organica-28",
+  "2014-106": "quimica_organica-28",
+  "2021-043": "quimica_organica-28",
+  "2024-096": "quimica_organica-28",
+  "2015-114": "quimica_organica-28",
+  "2019-091": "quimica_organica-28",
+  "2021-064": "quimica_organica-28",
+  "2014-092": "quimica_organica-28",
+  "2025-082": "quimica_organica-28",
+  "2023-139": "quimica_organica-28",
+  "2014-109": "quimica_organica-28",
+  "2018-121": "quimica_organica-28",
+  "2019-108": "quimica_organica-28",
+  "2020-062": "quimica_organica-28",
+  "2015-106": "quimica_organica-29",
+  "2016-075": "quimica_organica-29",
+  "2024-093": "quimica_organica-29",
+  "2023-147": "quimica_organica-29",
+  "2018-101": "quimica_organica-29",
+  "2018-120": "quimica_organica-29",
+  "2025-101": "quimica_organica-29",
+  "2017-081": "quimica_organica-29",
+  "2024-112": "quimica_organica-29",
+  "2020-053": "quimica_organica-29",
+  "2018-113": "quimica_organica-29",
+  "2016-112": "quimica_organica-29",
+  "2015-103": "quimica_organica-29",
+  "2024-115": "quimica_organica-29",
+  "2024-119": "quimica_organica-29",
+  "2019-094": "quimica_organica-29",
+  "2022-165": "quimica_organica-29",
+  "2022-190": "quimica_organica-30",
+  "2017-099": "quimica_organica-30",
+  "2015-088": "quimica_organica-30",
+  "2015-231": "quimica_organica-30",
+  "2018-115": "quimica_organica-30",
+  "2020-052": "quimica_organica-30",
+  "2015-099": "quimica_organica-30",
+  "2017-082": "quimica_organica-30",
+  "2026-083": "quimica_organica-30",
+  "2020-056": "quimica_organica-30",
+  "2014-093": "quimica_organica-30",
+  "2026-075": "quimica_organica-30",
+  "2025-208": "quimica_organica-31",
+  "2026-046": "quimica_organica-31",
+  "2016-227": "quimica_organica-31",
+  "2020-070": "quimica_organica-31",
+  "2016-083": "quimica_organica-31",
+  "2024-110": "quimica_organica-31",
+  "2019-114": "quimica_organica-31",
+  "2017-118": "quimica_organica-31",
+  "2014-096": "quimica_organica-31",
+  "2018-091": "quimica_organica-31",
+  "2020-059": "quimica_organica-31",
+  "2018-088": "quimica_organica-31",
+  "2023-127": "quimica_organica-31",
+  "2017-093": "quimica_organica-31",
+  "2015-227": "quimica_organica-31",
+  "2019-112": "quimica_organica-31",
+  "2016-082": "quimica_organica-31",
+  "2024-092": "quimica_organica-31",
+  "2022-183": "quimica_organica-32",
+  "2023-136": "quimica_organica-32",
+  "2014-088": "quimica_organica-32",
+  "2017-089": "quimica_organica-32",
+  "2015-113": "quimica_organica-32",
+  "2017-116": "quimica_organica-33",
+  "2014-086": "quimica_organica-33",
+  "2015-086": "quimica_organica-33",
+  "2026-069": "quimica_organica-33",
+  "2022-180": "quimica_organica-33",
+  "2020-058": "quimica_organica-33",
+  "2021-061": "quimica_organica-33",
+  "2026-071": "quimica_organica-33",
+  "2016-091": "quimica_organica-34",
+  "2019-122": "quimica_organica-34",
+  "2018-090": "quimica_organica-34",
+  "2014-079": "quimica_organica-34",
+  "2019-120": "quimica_organica-34",
+  "2016-092": "quimica_organica-34",
+  "2025-087": "quimica_organica-34",
+  "2014-083": "quimica_organica-34",
+  "2015-109": "quimica_organica-34",
+  "2014-087": "quimica_organica-34",
+  "2023-128": "quimica_organica-34",
+  "2024-098": "quimica_organica-34",
+  "2022-192": "quimica_organica-34",
+  "2023-129": "quimica_organica-34",
+  "2017-103": "quimica_organica-34",
+  "2022-191": "quimica_organica-34",
+  "2022-203": "quimica_organica-34",
+  "2025-085": "quimica_organica-34",
+  "2018-117": "quimica_organica-35",
+  "2025-086": "quimica_organica-35",
+  "2022-185": "quimica_organica-35",
+  "2015-091": "quimica_organica-35",
+  "2024-118": "quimica_organica-35",
+  "2016-120": "quimica_organica-35",
+  "2021-058": "quimica_organica-35",
+  "2022-161": "quimica_organica-35",
+  "2019-096": "quimica_organica-35",
+  "2023-135": "quimica_organica-35",
+  "2019-116": "quimica_organica-35",
+  "2026-058": "quimica_organica-35",
+  "2015-098": "quimica_organica-35",
+  "2022-195": "quimica_organica-35",
+  "2021-036": "quimica_organica-35",
+  "2020-068": "quimica_organica-35",
+  "2019-105": "quimica_organica-35",
+  "2021-060": "quimica_organica-35",
+  "2024-097": "quimica_organica-35",
+  "2026-055": "quimica_organica-35",
+  "2019-229": "quimica_organica-35",
+  "2019-111": "quimica_organica-35",
+  "2018-046": "quimica_organica-36",
+  "2020-129": "quimica_organica-36",
+  "2019-097": "quimica_organica-36",
+  "2025-084": "quimica_organica-36",
+  "2024-090": "quimica_organica-36",
+  "2026-048": "quimica_organica-36",
+  "2016-102": "quimica_organica-36",
+  "2017-084": "quimica_organica-36",
+  "2014-005": "quimica_organica-36",
+  "2024-184": "quimica_organica-36",
+  "2019-138": "quimica_organica-36",
+  "2014-114": "quimica_organica-37",
+  "2026-073": "quimica_organica-37",
+  "2017-230": "quimica_organica-37",
+  "2018-116": "quimica_organica-37",
+  "2017-092": "quimica_organica-37",
+  "2019-003": "quimica_organica-37",
+  "2024-091": "quimica_organica-37",
+  "2026-066": "quimica_organica-37",
+  "2022-176": "quimica_organica-37",
+  "2021-053": "quimica_organica-37",
+  "2019-109": "quimica_organica-37",
+  "2016-077": "quimica_organica-38",
+  "2026-080": "quimica_organica-38",
+  "2024-207": "quimica_organica-38",
+  "2025-089": "quimica_organica-38"
+ }
+}

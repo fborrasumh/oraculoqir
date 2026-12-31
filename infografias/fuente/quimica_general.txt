@@ -1,0 +1,140 @@
+@quimica_general-01|Principio|Qué fija|Ejemplo|Resultado
+a1=Número cuántico principal; a2=Número cuántico l; a3=Regla de Hund; a4=Heisenberg; a5=Pauli
+b1=Radio de Bohr; b2=Series espectrales; b3=Forma del orbital; b4=Electrones desapareados; b5=Posición y momento; b6=Signo de la función de onda
+c1=Balmer; c2=Lyman; c3=Orbitales d; c4=Carbono aislado; c5=Fermiones
+d1=Termina en n = 2; d2=Límite: ionización del hidrógeno; d3=d(xy) y d(yz) entre ejes; d4=Paramagnético
+a1>b1 lo aumenta con n² 1; a1>b2 define el nivel final 2,3; a2>b3 fija, con máximo n − 1 5,6; a3>b4 hace máximos 9; a4>b5 impide conocer a la vez 7; a5>b6 obliga a cambiar 8
+b2>c1 incluyen 2,17; b2>c2 incluyen 3,17; b3>c3 distingue 6,13; b4>c4 tiene dos 10; b6>c5 al intercambiar dos 8
+c1>d1 se reconoce porque 2; c2>d2 su límite da 3; c3>d3 los sitúa 13,19; c4>d4 por eso es 10
+T Series del hidrógeno|Nivel final|Zona del espectro
+r Lyman|n = 1|Ultravioleta|3,17
+r Balmer|n = 2|Visible|2,17
+r Paschen|—|Infrarrojo|17
+@quimica_general-02|Concepto|Efecto|Magnitud|Ejemplo
+a1=Orbital enlazante; a2=Orbital antienlazante; a3=Átomos pequeños; a4=Enlace π; a5=Electrón desapareado
+b1=Menor energía que los atómicos; b2=Enlace más débil; b3=Mejor solapamiento; b4=Solapamiento lateral
+c1=Orden de enlace; c2=Fuerza del enlace; c3=Paramagnetismo
+d1=CN⁺, enlace largo; d2=N₂ y CO; d3=B₂; d4=Eteno frente a etano; d5=NO, radical libre
+a1>b1 tiene 4; a2>b2 ocupado, produce 3; a3>b3 permiten 2; a4>b4 se forma por 16; a5>c3 causa 14
+b1>c1 suma en el 10; b2>c1 resta en el 3,10; b3>c2 aumenta la 2; b4>c2 aporta menos 16
+c1>d1 si baja, alarga 5; c1>d2 vale 3 en 13; c2>d4 no llega al doble en 7,16; c3>d3 se observa en 6,14; a5>d5 define 9
+T Orden de enlace de diatómicas|Orden|Rasgo
+r N₂ y CO|3|Isoelectrónicas|8,13
+r NO|2,5|Radical libre|9,13
+r O₂|2|Paramagnético|12,13
+@quimica_general-03|Molécula|Forma|Rasgo|Consecuencia
+a1=CO₂; a2=SO₂; a3=Ozono; a4=NH₃; a5=H₂O; a6=HCN
+b1=Lineal; b2=Angular; b3=Piramidal
+c1=Hibridación sp; c2=Orden de enlace 1,5; c3=Grupo C₃ᵥ; c4=Pares libres
+d1=Dipolos anulados; d2=Molécula polar, buen disolvente; d3=Ángulo más cerrado
+a1>b1 es 3; a2>b2 es 4; a3>b2 es 5; a4>b3 es 13; a5>b2 es 13; a6>c1 su carbono tiene 7
+b1>c1 corresponde a 7,11; b2>c4 se debe a 10,13; b3>c3 pertenece al 8; a3>c2 tiene 5
+a1>d1 tiene 15; c4>d3 producen 10; a5>d2 por su forma es 6
+T Zonas de densidad electrónica|Geometría|Ángulo
+r Dos|Lineal|180°|11
+r Tres|Trigonal plana|120°|11
+r Cuatro|Tetraédrica|109,5°|11
+@quimica_general-04|Sustancia|Fuerza dominante|Rasgo|Efecto
+a1=BaO y NaI; a2=Agua; a3=HF; a4=Acetileno; a5=Metano; a6=Anfipáticos
+b1=Atracción ion-ion; b2=Enlace de hidrógeno; b3=Fuerzas de dispersión
+c1=Hasta 4 enlaces por molécula; c2=Crece con el tamaño; c3=Regiones polar y apolar
+d1=Ebullición muy alta; d2=Hielo menos denso; d3=Ebullición muy baja; d4=Micelas y bicapas
+a1>b1 se unen por 8,11; a2>b2 se une por 2; a3>b2 tiene el más fuerte 3; a4>b3 solo tiene 6; a5>b3 solo tiene 7,12; a6>c3 tienen 10
+b2>c1 en el agua llega a 14; b3>c2 su fuerza 12
+b1>d1 causa 8; c1>d2 crea una red con huecos 15; a5>d3 tiene 7; c3>d4 permite formar 16
+T Puntos de ebullición, de mayor a menor|Tipo|Causa
+r BaO y NaI|Sólidos iónicos|Atracción ion-ion|8,11
+r H₂O|Molecular|Varios enlaces de hidrógeno|13,14
+r HF|Molecular|Enlace de hidrógeno fuerte, pero menos por molécula|3,13
+@quimica_general-05|Especie|Tipo|Razón|Resultado
+a1=HI y HBr; a2=HF; a3=HClO₄; a4=BCl₃; a5=NH₃; a6=Amiduro de sodio
+b1=Ácido fuerte; b2=Ácido débil; b3=Ácido de Lewis; b4=Base de Lewis; b5=Base muy fuerte
+c1=Enlace H−X débil; c2=Más oxígenos; c3=Boro sin par de electrones; c4=Cede su par libre
+d1=Ionización completa en agua; d2=Enlace coordinado
+a1>b1 son 1; a2>b2 es 2; a3>b1 es 3; a4>b3 es 7; a5>b4 es 9; a6>b5 es 6
+a1>c1 lo deben a 12; a3>c2 lo debe a 13; b3>c3 se explica por 7; b4>c4 se define porque 18
+b1>d1 tiene 15; c3>d2 acepta el par en el 8; c4>d2 aporta el par al 8
+T Definiciones de ácido y base|Ácido|Base
+r Arrhenius|Libera H⁺|Libera OH⁻|16
+r Brønsted|Cede protones|Acepta protones|17
+r Lewis|Acepta un par|Cede un par|18
+@quimica_general-06|Situación|Relación|Cálculo|Conclusión
+a1=Ácido débil y su base; a2=Semineutralización; a3=Ácido muy diluido; a4=Equivalencia HF + NaOH; a5=Sal de ácido y base débiles
+b1=Henderson-Hasselbalch; b2=Protones del agua; b3=Hidrólisis del anión
+c1=pH = pKa; c2=pKa + 1 si la base es 10 veces el ácido; c3=7 + ½ (pKa − pKb)
+d1=Capacidad máxima; d2=pH junto a 7; d3=pH mayor que 7; d4=No depende de la concentración
+a1>b1 se calcula con 18; a2>c1 cumple 5; a3>b2 obliga a sumar 24; a4>b3 presenta 14; a5>c3 su pH es 20
+b1>c1 con partes iguales da 1; b1>c2 da 3; b2>d2 deja el 11,12
+c1>d1 coincide con la 1; b3>d3 produce 14; c3>d4 por eso 15
+T Cociente base/ácido y pH|Ejemplo|pH
+r Partes iguales|HA 0,20 M repartido|pKa|1,2
+r Base 10 veces mayor|pKa 5,7|6,7|3
+r Ácido 100 veces mayor|Dos órdenes de magnitud|pKa − 2|4
+@quimica_general-07|Factor|Actúa sobre|Efecto|Ejemplo
+a1=Ion común; a2=pH ácido; a3=Ligando complejante; a4=Electrolito sin iones comunes; a5=Dilución
+b1=Equilibrio de solubilidad; b2=Anión básico; b3=Catión; b4=Coeficientes de actividad; b5=Grado de disociación
+c1=Menos soluble; c2=Más soluble
+d1=AgCl con KCl; d2=CaF₂ a pH menor que 3; d3=AgCl con NH₃
+a1>b1 desplaza el 3; a2>b2 protona al 4,11; a3>b3 retira el 12; a4>b4 reduce los 13; a5>b5 aumenta el 7
+b1>c1 deja la sal 3; b2>c2 deja la sal 4; b3>c2 deja la sal 12; b4>c2 deja la sal algo 13
+c1>d1 se ve en 3; c2>d2 se ve en 4; c2>d3 se ve en 12
+T Kps según la fórmula|Ejemplo|Kps
+r Sal 1:1|AgCl|S²|8
+r Sal 1:2|PbCl₂|4S³|2,9
+@quimica_general-08|Pieza|Proceso|Ejemplo|Resultado
+a1=Ánodo; a2=Cátodo; a3=Reductor; a4=Oxidante; a5=Desproporción
+b1=Oxidación; b2=Reducción; b3=Ambas en la misma especie
+c1=Fe²⁺ con H₂O₂; c2=Pb | Pb²⁺; c3=Acero junto a cobre
+d1=Potencial positivo; d2=Reacción espontánea; d3=Corrosión galvánica
+a1>b1 es donde ocurre la 1; a2>b2 es donde ocurre la 6; a3>b1 sufre la 2; a4>b2 sufre la 3; a5>b3 produce 4
+b1>c1 la sufre el hierro en 2; b1>c2 ocurre a la izquierda en 6; b1>c3 la sufre el acero 8,13
+a2>d1 su E° menos el del ánodo da 5; d1>d2 indica 10; c3>d3 sufre 8
+T Estado de oxidación del carbono|Molécula|Valor
+r Cloroformo|CHCl₃|+2|7
+r Formaldehído|H₂CO|0|7
+@quimica_general-09|Isótopo|Proceso|Cambio en el núcleo|Dato clave
+a1=Radio-226; a2=Molibdeno-99; a3=Cobalto-60; a4=Titanio; a5=⁹⁰Sr
+b1=Emisión alfa; b2=Emisión beta; b3=Radiación gamma; b4=Captura electrónica
+c1=Z baja 2; c2=Z sube 1; c3=A y Z no cambian; c4=Z baja 1
+d1=Radón-222; d2=Tecnecio-99; d3=Radioterapia; d4=Escandio; d5=Un cuarto tras dos semividas
+a1>b1 sufre 3; a2>b2 sufre 4; a3>b3 se usa por su 5; a4>b4 sufre 6; a5>d5 queda en 8
+b1>c1 hace que 2,9; b2>c2 hace que 10; b3>c3 deja igual: 12; b4>c4 hace que 6,11
+c1>d1 da 3; c2>d2 da 4; b3>d3 se usa en 5; c4>d4 da 6
+T Qué cambia en cada emisión|A|Z
+r Alfa|Baja 4|Baja 2|9
+r Beta negativa|No cambia|Sube 1|10
+r Gamma|No cambia|No cambia|12
+@quimica_general-10|Ley|Magnitud|Relación|Ejemplo
+a1=Dalton; a2=Graham; a3=Gas a volumen constante; a4=Dilución; a5=Avogadro
+b1=Masas que se combinan; b2=Velocidad de difusión; b3=Presión y temperatura; b4=Concentración y volumen; b5=Moléculas en un mol
+c1=Enteros sencillos; c2=Inversa a la raíz de la masa molar; c3=P₂ = P₁·T₂/T₁; c4=C₁V₁ = C₂V₂; c5=Comparar en moles
+d1=5 mL para 500 mL; d2=36 g de agua
+a1>b1 compara 1; a2>b2 trata de 6; a3>b3 relaciona 5; a4>b4 cambia 12; a5>b5 cuenta 2
+b1>c1 guardan relación de 1; b2>c2 es 6; b3>c3 cumplen 5; b4>c4 cumplen 12; b5>c5 permiten 13
+c4>d1 da 7; c5>d2 da 4
+T Leyes de los gases|Se mantiene fijo|Relación
+r Boyle|Temperatura|PV constante|10
+r Charles|Presión|V/T constante|10
+r Gas a volumen constante|Volumen|P₂ = P₁·T₂/T₁|5
+@quimica_general-11|Material|Estructura o proceso|Propiedad|Consecuencia
+a1=Cerámicos; a2=Metales; a3=Termoplásticos; a4=Compuestos; a5=Semiconductores
+b1=Barbotina de arcilla; b2=Recocido; b3=Matriz y fibras; b4=Vibración de la red
+c1=Duros y frágiles; c2=Ductilidad; c3=Ablandamiento reversible; c4=Conductividad
+d1=Fractura sin deformación; d2=Baja al calentar; d3=Sube al calentar
+a1>b1 se moldean con 2; a2>b2 se ablandan con 17; a3>c3 tienen 4; a4>b3 se forman con 5; a2>b4 calentados, aumentan su 16
+a1>c1 son 1; b2>c2 mejora la 17; b4>c4 reduce la 16
+c1>d1 por eso sufren 1,8; a2>d2 su conductividad 11; a5>d3 su conductividad 15
+T Metales frente a semiconductores|Conductividad al calentar|Causa
+r Metales|Disminuye|La red dispersa los electrones|11,16
+r Semiconductores|Aumenta|—|15
+@quimica_general-12|Sustancia|Clase|Proceso|Efecto
+a1=SO₂; a2=Óxidos de nitrógeno; a3=CO; a4=Ozono; a5=Nitrato
+b1=Contaminante primario; b2=Contaminante secundario; b3=Gas de síntesis
+c1=Se forma en la atmósfera; c2=Reducción a nitrito; c3=Vapor de agua sobre carbón
+d1=Lluvia ácida; d2=Smog fotoquímico; d3=Metahemoglobinemia; d4=Fabricar metanol
+a1>b1 es 9; a2>d1 causan 5; a3>b1 es 6,9; a4>b2 es 10; a5>c2 sufre 11; a3>b3 forma con hidrógeno el 4
+b2>c1 se define porque 10; b3>c3 se obtiene con 12
+a1>d1 causa 5; b2>d2 forma parte del 6,10; c2>d3 provoca 7,11; b3>d4 sirve para 4
+T Etiquetado de productos químicos|Significado
+r Frases H|Indicaciones de peligro|8
+r Frases P|Consejos de prudencia|13

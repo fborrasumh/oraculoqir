@@ -1,0 +1,339 @@
+@quimica_inorganica-01|Red|Apilamiento|Coordinación|Ocupación
+a1=Hexagonal compacta; a2=Cúbica centrada en las caras; a3=Centrada en el cuerpo; a4=Cúbica simple
+b1=AB; b2=ABC; b3=2 átomos por celda; b4=1 átomo por celda
+c1=Coordinación 12; c2=Coordinación 8; c3=Coordinación 6
+d1=74 %; d2=68 %; d3=52 %
+a1>b1 se apila en 3; a2>b2 se apila en 6; a3>b3 tiene 4; a4>b4 tiene 4
+b1>c1 da 2; b2>c1 da 2; b3>c2 da 7; b4>c3 da 8
+c1>d1 ocupa el 1; c2>d2 ocupa el 7; c3>d3 ocupa el 8
+T Celdas cúbicas|Átomos|Coordinación|Ocupación
+r Simple|1|6|52 %|4,8
+r Centrada en el cuerpo|2|8|68 %|4,7
+r Centrada en las caras|4|12|74 %|1,2,4
+@quimica_inorganica-02|Red de base|Huecos ocupados|Estructura|Ejemplo
+a1=Cúbico compacto; a2=Hexagonal compacto
+b1=Mitad de los tetraédricos; b2=Todos los tetraédricos; b3=Todos los octaédricos; b4=Octaédricos y tetraédricos en parte
+c1=Blenda; c2=Wurtzita; c3=Fluorita y antifluorita; c4=Niquelina; c5=Espinela
+d1=BeO; d2=CaF₂; d3=NiAs; d4=Fe₃O₄ inversa; d5=FeCr₂O₄ normal; d6=ZnS
+a1>c1 forma la 1; a2>c2 forma la 2; a1>b2 puede tener llenos 3,4; a2>b3 puede tener llenos 5
+b1>c1 define la 1; b1>c2 define la 2; b2>c3 define la 3,4; b3>c4 define la 5; b4>c5 define la 6
+c1>d6 la adopta 12; c2>d1 la adopta 2; c3>d2 la adopta 4; c4>d3 es 5; c5>d4 incluye 7; c5>d5 incluye 7
+T Estructuras tipo|Empaquetamiento|Huecos con cationes
+r Blenda|Cúbico|Mitad de los tetraédricos|1
+r Wurtzita|Hexagonal|Mitad de los tetraédricos|2
+r Antifluorita|Cúbico|Todos los tetraédricos|3
+r NiAs|Hexagonal|Todos los octaédricos|5
+@quimica_inorganica-03|Causa|Defecto|Material|Resultado
+a1=Dopante del grupo 15; a2=Dopante del grupo 13; a3=Falta de cationes; a4=Vapor de metal alcalino; a5=Cr³⁺ en lugar de Al³⁺
+b1=Electrón de más; b2=Hueco electrónico; b3=Vacante catiónica; b4=Electrón en vacante aniónica
+c1=Silicio con arsénico; c2=Silicio con galio; c3=Wustita; c4=Rubí
+d1=Semiconductor tipo n; d2=Semiconductor tipo p; d3=Oxidación de otros cationes; d4=Centro F
+a1>b1 aporta un 17; a2>b2 crea un 8,17; a3>b3 crea una 2; a4>b4 deja un 5,16; a5>c4 da color al 6
+b1>c1 se da en 7,17; b2>c2 se da en 8,17; b3>c3 se da en 3; b4>d4 forma el 16
+c1>d1 es 7; c2>d2 es 8; b3>d3 se compensa con 2
+T Defectos intrínsecos|Qué ocurre|Densidad
+r Schottky|Faltan un catión y un anión|Baja|1,14
+r Frenkel|Un ion pasa a un intersticio|No cambia|1,15
+@quimica_inorganica-04|Ion|Propiedad|Enlace|Consecuencia
+a1=Mg²⁺ y O²⁻; a2=Be²⁺; a3=Yoduro; a4=Sn(IV); a5=Ag⁺
+b1=Carga alta; b2=Tamaño pequeño; b3=Muy polarizable; b4=Sin configuración de gas noble
+c1=Gran energía reticular; c2=Carácter covalente
+d1=AlI₃ funde a baja temperatura; d2=Fusión alta; d3=SnCl₄ molecular
+a1>b1 tienen 1,9; a2>b2 tiene 3; a3>b3 es 4; a5>b4 está 13; a4>d3 forma 5
+b1>c1 produce 9; b2>c2 favorece el 11; b3>c2 favorece el 12; b4>c2 favorece el 13
+c2>d1 explica que 4,14; c1>d2 implica 1,9; a4>c2 tiene en su cloruro 5
+T Factores de Fajans|Más covalente|Más iónico
+r Catión|Pequeño y muy cargado|Grande y poco cargado|11
+r Anión|Grande y muy cargado|Pequeño|12
+@quimica_inorganica-05|Material|Orden de los momentos|Rasgo|Uso o cambio
+a1=Fe, Co y Ni; a2=Fe₃O₄; a3=Antiferromagnético; a4=BaTiO₃; a5=Imán duro
+b1=Paralelos; b2=Antiparalelos desiguales; b3=Antiparalelos iguales
+c1=Momento neto; c2=Momento nulo; c3=Polarización sin campo; c4=Coercitividad y remanencia altas
+d1=Paramagnético sobre la temperatura de Curie; d2=Temperatura de Néel; d3=Imanes permanentes
+a1>b1 tienen momentos 8,10; a2>b2 tiene momentos 8; a3>b3 tiene momentos 1; a4>c3 presenta 5,12; a5>c4 tiene 3
+b1>c1 dan 8; b2>c1 dan 8; b3>c2 dan 1
+a1>d1 se vuelve 2; a3>d2 lo pierde en la 9; c4>d3 sirve para 11
+T Tipos de magnetismo|Momentos vecinos|Momento neto
+r Ferromagnético|Paralelos|Sí|8
+r Ferrimagnético|Antiparalelos desiguales|Sí|8
+r Antiferromagnético|Antiparalelos iguales|No|1
+@quimica_inorganica-06|Metal|Tratamiento o entorno|Resultado|Rasgo
+a1=Acero; a2=Aluminio; a3=Plomo; a4=Dos metales unidos; a5=Cobre
+b1=Temple en agua; b2=Aire; b3=Ácido sulfúrico concentrado; b4=Electrolito; b5=Aleado con cinc
+c1=Martensita; c2=Capa de óxido; c3=PbSO₄ insoluble; c4=Corrosión galvánica; c5=Latón
+d1=Pasivación; d2=Se corroe el más activo
+a1>b1 se endurece con 3; a2>b2 resiste al 9; a3>b3 resiste al 15; a4>b4 en contacto con un 8; a5>b5 se usa 2
+b1>c1 forma 3; b2>c2 crea una 9; b3>c3 crea 19; b4>c4 permite la 8; b5>c5 da 2
+c2>d1 es una 19; c3>d1 es una 19; c4>d2 implica que 8
+T Fallos de los metales|Causa|Signo
+r Fractura dúctil|—|Copa y cono|6
+r Fatiga|Tensión cíclica|Fallo a baja tensión|5
+r Corrosión intergranular|Ataque en bordes de grano|—|7
+@quimica_inorganica-07|Diagrama|Representa|Lectura|Ejemplo
+a1=Frost; a2=Latimer; a3=Pourbaix; a4=Ellingham
+b1=nE° y estado de oxidación; b2=Potenciales en serie; b3=Potencial y pH; b4=ΔG° y temperatura
+c1=Dismutación; c2=Estabilidad en agua; c3=Reducción de óxidos
+d1=Cu⁺ da Cu²⁺ y Cu; d2=Co³⁺ oxida el agua; d3=El carbono como reductor
+a1>b1 enfrenta 14; a2>b2 ordena 3; a3>b3 enfrenta 15; a4>b4 enfrenta 16
+b1>c1 detecta por encima de la línea la 1; b2>c1 detecta con el E° de la derecha la 3; b3>c2 delimita la 5; b4>c3 predice la 16
+c1>d1 explica que 4; c2>d2 explica que 10; c3>d3 justifica 6,17
+T Diagramas redox|Ejes|Sirve para
+r Frost|nE° y estado de oxidación|Ver qué especie dismuta|1,14
+r Pourbaix|Potencial y pH|Ver qué especie es estable en agua|5,15
+r Ellingham|ΔG° y temperatura|Elegir el reductor de un óxido|6,16
+@quimica_inorganica-08|Reactivo|Medio|Proceso|Producto
+a1=Cl₂; a2=Cianógeno; a3=KBr; a4=HF; a5=I₂
+b1=Base en frío; b2=Ácido sulfúrico concentrado; b3=Vidrio; b4=Yoduro
+c1=Dismutación; c2=Oxidación del bromuro; c3=Ataque a la sílice; c4=Complejación
+d1=Hipoclorito; d2=Cianuro y cianato; d3=Bromo, no HBr; d4=SiF₄; d5=Triyoduro
+a1>b1 reacciona con 2,16; a2>c1 sufre 14; a3>b2 tratado con 7; a4>b3 ataca al 13; a5>b4 se disuelve con 11,17
+b1>c1 provoca la 2; b2>c2 provoca la 7; b3>c3 sufre 13; b4>c4 produce 17
+c1>d1 del cloro da 2; c1>d2 del cianógeno da 14; c2>d3 deja 7; c3>d4 da 13; c4>d5 da 17
+T Tendencias de los halógenos|Orden
+r Poder oxidante|F₂ > Cl₂ > Br₂ > I₂|15
+r Ebullición de HX|HF, muy superior; luego HI > HBr > HCl|8
+@quimica_inorganica-09|Elemento|Compuesto o dato|Rasgo|Consecuencia
+a1=Xenón; a2=Radón; a3=Helio; a4=Argón
+b1=Fluoruros; b2=Óxidos; b3=Gas radiactivo
+c1=XeF₂ lineal; c2=XeF₄ plano-cuadrada; c3=Descendientes radiactivos
+d1=Agentes fluorantes; d2=Explosivos; d3=Riesgo ambiental; d4=Ebullición más baja; d5=El más abundante en el aire
+a1>b1 forma 2,3; a1>b2 forma 2,4; a2>b3 es 6; a3>d4 tiene la 11; a4>d5 es 12
+b1>c1 incluyen 5; b1>c2 incluyen 5; b3>c3 origina 6
+b1>d1 son 3; b2>d2 son 4; c3>d3 causan 6
+T Fluoruros de xenón|Pares libres|Geometría
+r XeF₂|3|Lineal|5,9
+r XeF₄|2|Plano-cuadrada|5,9
+@quimica_inorganica-10|Especie|Origen|Comportamiento|Resultado
+a1=O₂; a2=O₃; a3=H₂O₂; a4=H₂; a5=Hidruro
+b1=Destilación del aire; b2=Electrólisis del agua; b3=Alótropo del oxígeno
+c1=Paramagnético; c2=Oxidante; c3=Desproporción; c4=Reductor; c5=Básico
+d1=Cede un oxígeno; d2=H₂O y O₂; d3=Saturación de grasas; d4=Libera H₂ del agua
+a1>b1 se obtiene por 6; a2>b3 es 2; a4>b2 el verde procede de 10; a1>c1 es 1; a2>c2 es buen 3; a3>c3 sufre 4; a5>c4 es 7; a5>c5 es 7
+c2>d1 a veces 3; c3>d2 da 17; a4>d3 se usa en la 9; c5>d4 por eso 18
+T Orden de enlace O−O|Orden
+r O₂⁺|2,5|15
+r O₂|2|15
+r Ozono|1,5|2
+r Peróxido|1|15
+@quimica_inorganica-11|Especie|Carácter|Reacción|Producto
+a1=Sulfito; a2=Persulfato; a3=SO₂; a4=Tiosulfato; a5=H₂S
+b1=Reductor; b2=Oxidante fuerte; b3=Molécula angular
+c1=Con azufre elemental; c2=Oxidación exotérmica; c3=Con yodo; c4=Con SO₂ y óxidos de hierro
+d1=S₂O₃²⁻; d2=SO₃; d3=Tetrationato; d4=Azufre y agua
+a1>b1 es 1; a2>b2 es 1; a3>b3 es una 6; a4>b1 es 18
+a1>c1 reacciona 2; a3>c2 sufre 4; a4>c3 reacciona 18; a5>c4 reacciona 3
+c1>d1 da 2; c2>d2 da 4,15; c3>d3 da 18; c4>d4 da 3
+T Oxoaniones del azufre|Comportamiento
+r Sulfito|Reductor|1
+r Sulfato|Poco reactivo|1
+r Persulfato|Oxidante fuerte|1
+r Tiosulfato|Reductor del yodo|18
+@quimica_inorganica-12|Especie|Reacciona con|Proceso|Resultado
+a1=N₂; a2=NH₃; a3=Ácido nítrico; a4=NO₂; a5=Na₃PO₄
+b1=Litio; b2=H₂ en caliente; b3=O₂; b4=Cobre; b5=Agua
+c1=Haber-Bosch; c2=Ostwald; c3=Dimerización; c4=Hidrólisis básica
+d1=Amoníaco; d2=NO; d3=N₂O₄ diamagnético; d4=pH básico
+a1>b1 reacciona en frío con 2; a1>b2 reacciona con 3; a2>b3 reduce al 4; a3>b4 oxida al 9; a4>c3 sufre 20; a5>b5 reacciona con 11
+b2>c1 se combina en 22; b3>c2 participa en 23; b5>c4 participa en la 11
+c1>d1 da 3,22; c2>d2 da 23; b4>d2 desprende 9; c3>d3 da 20; c4>d4 da 11
+T Óxidos de nitrógeno|Estado de oxidación|Dato
+r N₂O|+1|Anestésico|8,19
+r NO|+2|Paramagnético; no reacciona con agua|6,7,19
+r NO₂|+4|Paramagnético; dimeriza|6,19,20
+@quimica_inorganica-13|Material|Unidad|Unión|Clase o uso
+a1=Cuarzo; a2=Crisotilo; a3=Zeolitas; a4=Grafito; a5=WC
+b1=Tetraedro SiO₄; b2=Lámina de grafeno; b3=Átomos de C en huecos
+c1=Red tridimensional; c2=Láminas; c3=Enrollada; c4=Intercalación con sodio
+d1=Tectosilicato; d2=Filosilicato; d3=Nanotubo; d4=Carburo intersticial; d5=Mejor conductor
+a1>b1 se construye con 5; a2>b1 se construye con 4; a3>c1 forman una 17,16; a4>c4 admite 1; a5>b3 tiene 3,18
+b1>c1 si comparte todos los vértices da 5,16; b1>c2 si forma hojas da 16; b2>c3 puede estar 2
+c1>d1 define al 16; c2>d2 define al 7,16; c3>d3 da un 2; b3>d4 define al 3; c4>d5 da un 1
+T Silicatos|Unión de los tetraedros|Ejemplo
+r Inosilicatos|Cadenas|—|16
+r Filosilicatos|Láminas|Crisotilo, mica, talco|7,16,17
+r Tectosilicatos|Red tridimensional|Cuarzo, zeolitas|16,17
+@quimica_inorganica-14|Elemento|Compuesto|Rasgo|Consecuencia
+a1=Boro; a2=Aluminio; a3=Estaño; a4=Talio
+b1=B(OH)₃; b2=Diborano; b3=BF₃; b4=AlCl₃; b5=Casiterita; b6=Estados +1 y +3
+c1=Ácido de Lewis; c2=Tres centros, dos electrones; c3=Hibridación sp²; c4=Par inerte
+d1=Capta OH⁻ del agua; d2=Puentes B−H−B; d3=Reducción con carbono; d4=Tl(I) estable
+a1>b1 forma 1; a1>b2 forma 2; a1>b3 forma 3; a2>b4 forma 1; a3>b5 se extrae de 6; a4>b6 presenta 8
+b1>c1 es 1; b4>c1 es 1; b2>c2 tiene enlaces de 2; b3>c3 tiene 3; b6>c4 se explican por el 8
+b1>d1 actúa así: 1,10; c2>d2 corresponde a 11; b5>d3 se trata por 14; c4>d4 deja al 13
+T Estaño|Aspecto|Densidad
+r Estaño β|Plateado|—|7
+r Estaño α|Gris|Menor|7
+@quimica_inorganica-15|Metal|Reactivo|Producto|Detalle
+a1=Litio; a2=Sodio; a3=Potasio
+b1=Agua; b2=Oxígeno; b3=Amoníaco líquido; b4=Cloro
+c1=Hidrógeno; c2=Na₂O₂; c3=KO₂; c4=Electrones solvatados; c5=NaCl
+d1=Peróxido; d2=Superóxido; d3=Color azul
+a1>b1 reduce al 2; a2>b2 arde en 3; a3>b2 arde en 4; a2>b3 se disuelve en 6; a2>b4 reacciona con 5
+b1>c1 desprende 2; b2>c2 con sodio da 3; b2>c3 con potasio da 4; b3>c4 contiene 6; b4>c5 da 5
+c2>d1 es un 3; c3>d2 es un 4; c4>d3 dan 6
+T Combustión en oxígeno|Producto
+r Litio|Óxido, Li₂O|11
+r Sodio|Peróxido, Na₂O₂|3,11
+r Potasio|Superóxido, KO₂|4,11
+@quimica_inorganica-16|Compuesto|Se obtiene o actúa|Fenómeno|Resultado
+a1=CaO, cal viva; a2=Mg metálico; a3=Polifosfatos; a4=Hidrogenocarbonatos; a5=Ca(OH)₂
+b1=Con agua; b2=Capa de Mg(OH)₂; b3=Secuestro de Ca²⁺ y Mg²⁺; b4=Dureza temporal
+c1=Cal apagada; c2=Pasivación; c3=Ebullición; c4=CO₂ del aire
+d1=Menos dureza; d2=Sin corriente de H₂
+a1>b1 reacciona 1; a2>b2 se cubre con 5; a3>b3 actúan por 6; a4>b4 causan la 10; a5>c4 reacciona con 3
+b1>c1 da 1; b2>c2 produce la 5; b4>c3 se elimina por 10
+c2>d2 deja 5; b3>d1 produce 6,12; c3>d1 produce 10
+T Dureza del agua|Causa|Se elimina con
+r Temporal|Hidrogenocarbonatos|Ebullición|10
+r Permanente|Sulfatos y cloruros|Resinas o carbonato de sodio|11,12
+@quimica_inorganica-17|Elemento|Óxido|Carácter|Se disuelve en
+a1=Metales; a2=No metales; a3=Aluminio; a4=Cromo; a5=Cinc
+b1=MgO; b2=Óxidos moleculares; b3=Al₂O₃; b4=CrO₃; b5=Cr₂O₃
+c1=Básico; c2=Ácido; c3=Anfótero
+d1=Ácidos; d2=Bases fuertes; d3=Ácidos y bases
+a1>c1 dan óxido 1; a2>c2 dan óxido 1; a3>b3 forma 2; a4>b4 en estado alto da 6,10; a4>b5 en estado medio da 10; a5>c3 su óxido es 8; a2>b2 forman 4
+b3>c3 es 2; b4>c2 es 6,10; b5>c3 es 10; a1>b1 forman, por ejemplo, 3
+b1>c1 es 3; c3>d3 se disuelve en 9; c1>d1 reacciona con 9; c2>d2 reacciona con 9
+T Óxidos de cromo|Carácter
+r CrO|Básico|10
+r Cr₂O₃|Anfótero|10
+r CrO₃|Ácido y oxidante|6,10
+@quimica_inorganica-18|Metal|Estado de oxidación|Compuesto|Rasgo
+a1=Osmio; a2=Cromo; a3=Manganeso; a4=Titanio; a5=Cinc
+b1=+8; b2=Cr(VI); b3=Mn(VII); b4=Ti(IV); b5=Subcapa d llena
+c1=OsO₄; c2=Cromatos; c3=KMnO₄ y Mn₂O₇; c4=TiCl₄
+d1=Dihidroxilación cis; d2=Carcinógeno; d3=Color violeta por transferencia de carga; d4=Se hidroliza; d5=No es de transición
+a1>b1 alcanza 1; a2>b2 llega a 3; a3>b3 llega a 14; a4>b4 forma 9; a5>b5 tiene 11
+b1>c1 aparece en 1; b2>c2 aparece en 17; b3>c3 aparece en 4,16; b4>c4 aparece en 9
+c1>d1 se usa en 2; b2>d2 es 3; c3>d3 el permanganato tiene 6,16; c4>d4 en agua 9; b5>d5 implica que 11
+T Compuestos que se preguntan|Aspecto|Uso o riesgo
+r OsO₄|Molécula tetraédrica|Oxidante y tinción|2
+r KMnO₄|Disolución violeta|Oxidante|6
+r Mn₂O₇|Líquido aceitoso|—|4
+@quimica_inorganica-19|Metal|Reactivo|Papel|Especie final
+a1=Oro; a2=Osmio; a3=Mercurio
+b1=Agua regia; b2=Cianuro y aire; b3=Sulfuro
+c1=HNO₃ oxida; c2=HCl compleja; c3=O₂ oxida; c4=Blando con blando
+d1=[AuCl₄]⁻; d2=[Au(CN)₂]⁻; d3=Cinabrio, HgS; d4=No se disuelve
+a1>b1 se disuelve en 2; a1>b2 se disuelve en 3; a3>b3 se une al 6; a2>d4 en agua regia 4
+b1>c1 contiene 2; b1>c2 contiene 2; b2>c3 necesita que 9; b3>c4 es una unión de 6
+c2>d1 forma 10; c3>d2 permite formar 9; c4>d3 da 5,6
+T Disolver oro|Oxidante|Ligando
+r Agua regia|Ácido nítrico|Cloruro|2
+r Cianuración|Oxígeno del aire|Cianuro|3,9
+@quimica_inorganica-20|Elemento|Propiedad|Proceso|Aplicación
+a1=Gadolinio; a2=Uranio; a3=⁵⁹Co; a4=Lantánidos; a5=¹¹⁴Sn
+b1=7 electrones desapareados; b2=²³⁵U fisible; b3=Estado +3; b4=Número mágico, 50
+c1=Acorta T1; c2=Enriquecimiento; c3=Captura de neutrones; c4=Contracción lantánida
+d1=Contraste en resonancia; d2=⁶⁰Co; d3=Zr y Hf iguales; d4=Núcleo estable
+a1>b1 tiene 9; a2>b2 contiene poco 11; a3>c3 sufre 4; a4>b3 tienen 7; a4>c4 sufren 8; a5>b4 tiene un 6
+b1>c1 por eso 9; b2>c2 se concentra por 3
+c1>d1 sirve como 1,9; c3>d2 da 4; c4>d3 deja a 8; b4>d4 favorece un 6
+T Radioisótopos|Cómo se forma o decae
+r ⁶⁰Co|⁵⁹Co con neutrones|4
+r ²¹⁰Po|Pasa a ²⁰⁶Pb por emisión alfa|5
+@quimica_inorganica-21|Ácido|Base preferida|Tipo de unión|Ejemplo
+a1=Ácido duro; a2=Ácido blando
+b1=Base dura; b2=Base blanda
+c1=Electrostática; c2=Covalente; c3=SCN⁻ por N; c4=SCN⁻ por S
+d1=Óxido de aluminio; d2=Sulfuro de mercurio
+a1>b1 prefiere 2; a2>b2 prefiere 2; a1>c3 se une a 8; a2>c4 se une a 8
+b1>c1 da unión 7; b2>c2 da unión 7; c1>d1 predomina en el 6,7; c2>d2 predomina en el 6,7
+T Duros y blandos|Ácidos|Bases
+r Duros|H⁺, Mg²⁺, Al³⁺, Fe³⁺|F⁻, OH⁻, H₂O|3
+r Blandos|Ag⁺, Hg²⁺, Pt²⁺|I⁻, S²⁻, CN⁻|4
+@quimica_inorganica-22|Factor|Campo|Configuración|Propiedad
+a1=CO y CN⁻; a2=I⁻ y S²⁻; a3=Carga alta del metal; a4=Zn²⁺ y Cu⁺; a5=Geometría tetraédrica
+b1=Campo fuerte; b2=Campo débil; b3=Mayor desdoblamiento; b4=Δ pequeño, 4/9
+c1=Bajo espín: t₂g⁶ en d⁶; c2=Alto espín; c3=d¹⁰
+d1=Pocos electrones desapareados; d2=5 desapareados en Fe³⁺; d3=Sin color
+a1>b1 crean 2,17; a2>b2 crean 2,8; a3>b3 produce 3; a4>c3 son 6,14; a5>b4 tiene 16
+b1>c1 obliga al 4; b2>c2 permite el 5,8; b4>c2 favorece el 16
+c1>d1 deja 4; c2>d2 deja 6; c3>d3 deja el complejo 11
+T Configuraciones octaédricas|Campo débil|Campo fuerte
+r d⁴|4 desapareados|2 desapareados|5,15
+r d⁵|5 desapareados|1 desapareado|6,15
+r d⁶|4 desapareados|0 desapareados|4,15
+@quimica_inorganica-23|Complejo|Geometría|Isomería|Clave
+a1=[PtCl₂(NH₃)₂]; a2=[Co(H₂O)₄Cl₂]⁺; a3=MA₂B₂ tetraédrico; a4=Nitrito; a5=[M(en)₃]
+b1=Plano-cuadrada; b2=Octaédrica; b3=Tetraédrica
+c1=Cis y trans; c2=Un solo isómero; c3=De enlace; c4=Óptica
+d1=Efecto trans; d2=Unión por N o por O; d3=Actividad antitumoral del cis
+a1>b1 es 1; a2>b2 es 4; a3>b3 es 5; a4>c3 da isomería 7; a5>c4 da isomería 11
+b1>c1 permite 5; b2>c1 permite 4; b3>c2 tiene 5
+c1>d1 se elige con el 2,3,13; c3>d2 se debe a la 7; c1>d3 solo el cis tiene 14
+T Preparación en Pt(II)|Partida|Reactivo
+r Cis|[PtCl₄]²⁻|NH₃|13
+r Trans|[Pt(NH₃)₄]²⁺|HCl|3
+@quimica_inorganica-24|Ion|Configuración|Geometría|Comportamiento
+a1=Pt²⁺; a2=Cr³⁺; a3=Co³⁺; a4=Zn²⁺; a5=Cu⁺
+b1=d⁸ pesado; b2=d³; b3=d⁶ de bajo espín; b4=d¹⁰
+c1=Plano-cuadrada; c2=Octaédrica; c3=Tetraédrica; c4=Lineal
+d1=Diamagnético; d2=Inerte
+a1>b1 es 10; a2>b2 es 13; a3>b3 es 13; a4>b4 es 11; a5>b4 es 11
+b1>c1 prefiere la 7,10; b2>c2 prefiere la 4; b3>c2 prefiere la 5; a4>c3 con cisteína es 8; a5>c4 con cisteína es 8
+c1>d1 en Pt(II) es 7; b2>d2 es 13; b3>d2 es 5,13
+T Número de coordinación|Geometrías
+r 6|Octaedro o prisma trigonal|1
+r 7|Bipirámide pentagonal y formas monoapicadas|2,12
+r 8|Antiprisma cuadrado y dodecaedro|3
+@quimica_inorganica-25|Ligando|Modo de unión|Metal|Efecto
+a1=EDTA; a2=CO y PF₃; a3=Nitruro; a4=Amoníaco; a5=Sideróforo; a6=Corrina
+b1=Hexadentado; b2=Aceptor π; b3=Dador σ y π
+c1=Estados de oxidación bajos; c2=Estados altos; c3=Ag⁺ y Cu²⁺; c4=Fe³⁺; c5=Cobalto
+d1=Efecto quelato entrópico; d2=Disuelve AgCl; d3=Captación de hierro; d4=Cobalamina
+a1>b1 es 1; a2>b2 son 3,4; a3>b3 es 5; a4>c3 compleja 6; a5>c4 compleja 7; a6>c5 coordina 8
+b2>c1 estabiliza 11; b3>c2 estabiliza 12; b1>d1 produce un 2,13
+c3>d2 por eso el amoníaco 6; c4>d3 facilita la 7; c5>d4 forma la 8
+T Metales esenciales|Dónde actúa
+r Cinc|Anhidrasa carbónica|9
+r Cobalto|Cobalamina, con corrina|8
+r Magnesio|Clorofila|14
+r Molibdeno|Nitrogenasa|14
+@quimica_inorganica-26|Compuesto|Recuento|Regla|Analogía
+a1=[CpMn(CO)₃]; a2=Fe₂(CO)₉; a3=Fragmento Fe(CO)₄; a4=Fragmento Mn(CO)₅; a5=Pt(II) y Pd(II)
+b1=7 de Mn, 5 de Cp y 6 de CO; b2=Un enlace Fe−Fe; b3=16 electrones
+c1=18 electrones; c2=Excepción de los d⁸; c3=Isolobal
+d1=CH₂; d2=CH₃; d3=Complejo estable
+a1>b1 suma 1,7; a2>b2 necesita 3; a5>b3 tienen 11; a3>c3 es 5; a4>c3 es 10
+b1>c1 dan 1; b2>c1 completa los 3,8; b3>c2 es la 11
+c1>d3 favorece un 1; c2>d3 también da un 11; c3>d1 relaciona Fe(CO)₄ con 5; c3>d2 relaciona Mn(CO)₅ con 10
+T Electrones que aporta cada ligando|Electrones
+r CO y PR₃|2|7
+r Cp neutro|5|7
+r Haluro neutro|1|7
+@quimica_inorganica-27|Especie|Pares o elementos|Forma o grupo|Consecuencia
+a1=BrF₃; a2=ICl₄⁻; a3=B₂H₆; a4=CS₂; a5=NHF₂; a6=Molécula quiral
+b1=5 pares, 2 libres; b2=6 pares, 2 libres; b3=Centro de inversión; b4=Solo un plano; b5=Sin ejes impropios
+c1=Forma de T; c2=Plano-cuadrada; c3=D₂ₕ; c4=D∞ₕ; c5=Cₛ; c6=C₁ o Cₙ
+d1=Molécula aquiral; d2=Puede ser polar
+a1>b1 tiene 13; a2>b2 tiene 13; a3>c3 es 10; a4>c4 es 9; a5>b4 tiene 9; a6>b5 está 11
+b1>c1 dan 6; b2>c2 dan 7; b4>c5 define 9; b5>c6 se da en 11,16
+b3>d1 implica 15; c5>d2 por eso 9; b4>d1 implica 15
+T Orden de enlace|Valor
+r NO|5/2|1
+r O₂⁺|2,5|2
+r Superóxido frente a peróxido|Mayor en el superóxido|2
+@quimica_inorganica-28|Transición o término|Regla|Condición|Resultado
+a1=Banda d-d octaédrica; a2=Banda d-d tetraédrica; a3=Transferencia de carga; a4=Término ³D; a5=Cambio de espín
+b1=Laporte; b2=Selección de espín; b3=Russell-Saunders
+c1=No cambia la paridad; c2=Sin centro de inversión; c3=Cambia la multiplicidad; c4=J de |L − S| a L + S
+d1=Banda débil; d2=Banda más intensa; d3=Muy intensa; d4=J = 3, 2, 1
+a1>b1 está prohibida por 7; a5>b2 está prohibido por 1; a4>b3 se desdobla por 3; a2>c2 se da 8; a3>d3 es 9
+b1>c1 prohíbe si 2,7; b2>c3 prohíbe si 1; b3>c4 da 10
+c1>d1 da una 7; c2>d2 da una 8; c4>d4 da en ³D 3,10
+T Reglas de selección|Permite|Prohíbe
+r Espín|Misma multiplicidad|Cambio de multiplicidad|1
+r Laporte|Cambio de paridad|Transiciones g → g|2,7
+@quimica_inorganica-29|Partida|Proceso|Microestructura|Propiedad
+a1=Austenita; a2=Acero con cromo; a3=Hierro con más carbono
+b1=Enfriamiento lento; b2=Enfriamiento muy rápido; b3=Película de Cr₂O₃; b4=Supera el 2,14 %
+c1=Perlita; c2=Martensita; c3=Ferrita y cementita; c4=Fundición
+d1=Dura y frágil; d2=Inoxidable
+a1>b1 sufre un 10; a1>b2 sufre un 10; a2>b3 forma una 12; a3>b4 llega a 3
+b1>c1 da 10; b2>c2 da 10; c1>c3 es mezcla de 4; b4>c4 da 3
+c2>d1 es 11; b3>d2 lo hace 6,12
+T Fases del hierro con carbono|Estructura|Carbono
+r Ferrita α|Centrada en el cuerpo|Muy poco|7
+r Austenita γ|Centrada en las caras|Hasta 2,14 %|8
+r Cementita|Compuesto Fe₃C|—|9

@@ -1,0 +1,3832 @@
+{
+ "asig": "quimica_inorganica",
+ "temas": [
+  {
+   "id": "quimica_inorganica-01",
+   "nombre": "Empaquetamientos y celdas unidad",
+   "resumen": "Cómo se apilan los átomos en un metal: ocupación, número de coordinación y átomos por celda. Son datos fijos que se repiten.",
+   "hechos": [
+    {
+     "texto": "Los empaquetamientos cúbico compacto y hexagonal compacto ocupan el 74 % del espacio.",
+     "preguntas": [
+      "2024-071",
+      "2020-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número de coordinación en un empaquetamiento compacto es 12.",
+     "preguntas": [
+      "2023-062",
+      "2020-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El apilamiento AB de capas compactas es el hexagonal compacto.",
+     "preguntas": [
+      "2018-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La celda cúbica simple tiene 1 átomo, la centrada en el cuerpo 2 y la centrada en las caras 4.",
+     "preguntas": [
+      "2024-055",
+      "2014-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El plano de deslizamiento es el plano con mayor densidad de empaquetamiento atómico.",
+     "preguntas": [
+      "2018-075"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Datos que conviene fijar",
+     "puntos": [
+      "El apilamiento ABC es el cúbico compacto, que equivale a la celda centrada en las caras.",
+      "La celda centrada en el cuerpo tiene coordinación 8 y ocupa el 68 % del espacio.",
+      "La cúbica simple tiene coordinación 6 y ocupa el 52 %."
+     ]
+    },
+    {
+     "titulo": "Huecos",
+     "puntos": [
+      "En un empaquetamiento compacto de N esferas hay N huecos octaédricos y 2N tetraédricos.",
+      "El hueco octaédrico es mayor que el tetraédrico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué porcentaje ocupa un empaquetamiento compacto?",
+     "r": "El 74 %."
+    },
+    {
+     "p": "¿Cuántos átomos tiene la celda centrada en las caras?",
+     "r": "4."
+    },
+    {
+     "p": "¿Qué secuencia tiene el hexagonal compacto?",
+     "r": "AB."
+    },
+    {
+     "p": "¿Cuántos huecos tetraédricos hay por esfera?",
+     "r": "2."
+    },
+    {
+     "p": "¿Cuál es el número de coordinación de un empaquetamiento compacto?",
+     "r": "12."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-02",
+   "nombre": "Estructuras tipo de los sólidos iónicos",
+   "resumen": "Red de aniones y huecos ocupados por los cationes. El QIR da la definición y pide el nombre, o al revés.",
+   "hechos": [
+    {
+     "texto": "Blenda: aniones en empaquetamiento cúbico compacto y cationes en la mitad de los huecos tetraédricos.",
+     "preguntas": [
+      "2018-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Wurtzita: empaquetamiento hexagonal compacto con la mitad de los huecos tetraédricos ocupados. La adopta BeO.",
+     "preguntas": [
+      "2026-015",
+      "2016-013",
+      "2021-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Antifluorita: aniones en cúbico compacto y cationes en todos los huecos tetraédricos.",
+     "preguntas": [
+      "2021-098",
+      "2016-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fluorita, CaF₂: los cationes forman el cúbico compacto y los aniones ocupan todos los huecos tetraédricos.",
+     "preguntas": [
+      "2025-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "NiAs: aniones en hexagonal compacto y cationes en todos los huecos octaédricos.",
+     "preguntas": [
+      "2019-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Espinela: se ocupa la mitad de los huecos octaédricos y la octava parte de los tetraédricos.",
+     "preguntas": [
+      "2019-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fe₃O₄ es una espinela inversa y FeCr₂O₄ es una espinela normal.",
+     "preguntas": [
+      "2020-110",
+      "2023-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CaTiO₃ tiene estructura de perovskita.",
+     "preguntas": [
+      "2026-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fluoruro de hidrógeno sólido forma cadenas en zigzag.",
+     "preguntas": [
+      "2020-107"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas de lectura",
+     "puntos": [
+      "NaCl: cúbico compacto con todos los huecos octaédricos ocupados; coordinación 6:6.",
+      "CsCl: coordinación 8:8; no es un empaquetamiento compacto.",
+      "Blenda y wurtzita tienen coordinación 4:4 y la misma fórmula, ZnS."
+     ]
+    },
+    {
+     "titulo": "Espinelas",
+     "puntos": [
+      "Espinela normal AB₂O₄: A²⁺ en huecos tetraédricos y B³⁺ en octaédricos.",
+      "Espinela inversa: la mitad de los B³⁺ pasan a tetraédricos y A²⁺ a octaédricos.",
+      "FeCr₂O₄ es normal porque Cr³⁺, de configuración d³, prefiere mucho el hueco octaédrico."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué diferencia a la blenda de la wurtzita?",
+     "r": "El empaquetamiento: cúbico en la blenda, hexagonal en la wurtzita."
+    },
+    {
+     "p": "¿Qué huecos ocupan los cationes en NiAs?",
+     "r": "Todos los octaédricos."
+    },
+    {
+     "p": "¿Qué óxido es una espinela inversa?",
+     "r": "Fe₃O₄."
+    },
+    {
+     "p": "¿Qué huecos se ocupan en la antifluorita?",
+     "r": "Todos los tetraédricos."
+    },
+    {
+     "p": "¿Qué estructura tiene CaTiO₃?",
+     "r": "Perovskita."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-03",
+   "nombre": "Defectos cristalinos, bandas y semiconductores",
+   "resumen": "Defectos puntuales, compuestos no estequiométricos y silicio dopado. El dopado del silicio aparece casi todos los años recientes.",
+   "hechos": [
+    {
+     "texto": "Los defectos de Schottky y de Frenkel son defectos puntuales intrínsecos.",
+     "preguntas": [
+      "2022-009",
+      "2024-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con vacantes catiónicas, la electroneutralidad se logra al oxidar algunos cationes.",
+     "preguntas": [
+      "2019-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La wustita, FeO, no es estequiométrica porque le falta hierro.",
+     "preguntas": [
+      "2014-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La circonia estabilizada con óxido de calcio tiene muchas vacantes de oxígeno.",
+     "preguntas": [
+      "2016-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los centros F se producen al calentar un cristal en vapor de un metal alcalino.",
+     "preguntas": [
+      "2015-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El rubí es corindón con pequeñas cantidades de Cr³⁺, que sustituye a Al³⁺ en posiciones octaédricas.",
+     "preguntas": [
+      "2018-076",
+      "2026-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El silicio dopado con arsénico es un semiconductor extrínseco de tipo n.",
+     "preguntas": [
+      "2026-042",
+      "2024-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El silicio dopado con aluminio o galio es de tipo p: el dopante acepta electrones.",
+     "preguntas": [
+      "2019-133",
+      "2018-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La banda de conducción tiene más energía que la de valencia y está vacía a 0 K en aislantes y semiconductores.",
+     "preguntas": [
+      "2016-014",
+      "2020-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grafito conduce porque su banda prohibida es cero.",
+     "preguntas": [
+      "2014-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el enlace metálico los electrones están deslocalizados sobre un número enorme de átomos.",
+     "preguntas": [
+      "2026-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El yoduro de plata es un conductor iónico rápido.",
+     "preguntas": [
+      "2021-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El silicio amorfo absorbe la radiación mejor que el monocristalino. La afirmación contraria es falsa.",
+     "preguntas": [
+      "2025-056"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Defectos",
+     "puntos": [
+      "Schottky: faltan un catión y un anión; la densidad baja.",
+      "Frenkel: un ion pasa a un hueco intersticial; la densidad no cambia. Ejemplo: AgCl.",
+      "El centro F es un electrón atrapado en una vacante aniónica."
+     ]
+    },
+    {
+     "titulo": "Dopado",
+     "puntos": [
+      "Los elementos del grupo 15 aportan un electrón de más (tipo n); los del grupo 13 dejan un hueco (tipo p).",
+      "El rubí tiene Cr³⁺ y es rojo; la esmeralda es berilo con Cr³⁺ y es verde."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿De qué tipo es el Si dopado con As?",
+     "r": "Tipo n."
+    },
+    {
+     "p": "¿De qué tipo es el Si dopado con Ga?",
+     "r": "Tipo p."
+    },
+    {
+     "p": "¿Qué defecto reduce la densidad?",
+     "r": "El de Schottky."
+    },
+    {
+     "p": "¿Qué da color al rubí?",
+     "r": "Cr³⁺ en el corindón."
+    },
+    {
+     "p": "¿Qué le falta a la wustita?",
+     "r": "Hierro."
+    },
+    {
+     "p": "¿Cuál es la banda prohibida del grafito?",
+     "r": "Cero."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-04",
+   "nombre": "Energía reticular, polarización y reglas de Fajans",
+   "resumen": "Por qué unos sólidos iónicos funden a más temperatura y cuándo el enlace se vuelve covalente.",
+   "hechos": [
+    {
+     "texto": "MgO tiene mayor energía reticular que otros sólidos con iones de menor carga.",
+     "preguntas": [
+      "2024-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La constante de Madelung depende del tipo de red cristalina.",
+     "preguntas": [
+      "2021-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Be²⁺ es un catión muy polarizante porque es muy pequeño.",
+     "preguntas": [
+      "2026-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "AlI₃ funde a menor temperatura que AlF₃ porque el yoduro es más polarizable.",
+     "preguntas": [
+      "2024-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "SnCl₂ es iónico y SnCl₄ es covalente.",
+     "preguntas": [
+      "2021-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que los aniones sin configuración de gas noble no sean polarizables.",
+     "preguntas": [
+      "2022-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sólidos cristalinos tienen sus partículas ordenadas en redes regulares.",
+     "preguntas": [
+      "2026-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fluoruro de calcio es insoluble en agua. La plantilla de 2015 destaca su punto de fusión relativamente bajo para un mineral.",
+     "preguntas": [
+      "2021-095",
+      "2015-022"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Energía de red",
+     "puntos": [
+      "Aumenta con la carga de los iones y disminuye con la distancia entre ellos.",
+      "Se calcula con Born-Landé o Kapustinskii y se obtiene por el ciclo de Born-Haber."
+     ]
+    },
+    {
+     "titulo": "Reglas de Fajans",
+     "puntos": [
+      "Un catión pequeño y muy cargado deforma más al anión.",
+      "Un anión grande y muy cargado se deforma más.",
+      "Un catión sin configuración de gas noble, como Ag⁺, polariza más que uno que la tiene.",
+      "Más polarización significa más carácter covalente, menor punto de fusión y menor solubilidad en agua."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué sal tiene mayor energía reticular, NaCl o MgO?",
+     "r": "MgO, por sus cargas dobles."
+    },
+    {
+     "p": "¿De qué depende la constante de Madelung?",
+     "r": "Del tipo de red."
+    },
+    {
+     "p": "¿Por qué SnCl₄ es covalente?",
+     "r": "Porque Sn(IV) es pequeño y muy cargado y polariza al cloruro."
+    },
+    {
+     "p": "¿Qué anión se polariza más, F⁻ o I⁻?",
+     "r": "I⁻."
+    },
+    {
+     "p": "¿Qué efecto tiene la polarización en el punto de fusión?",
+     "r": "Lo reduce."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-05",
+   "nombre": "Magnetismo y materiales funcionales",
+   "resumen": "Definiciones de magnetismo cooperativo y de materiales con usos técnicos.",
+   "hechos": [
+    {
+     "texto": "En el antiferromagnetismo los momentos vecinos se alinean antiparalelos y se cancelan por completo.",
+     "preguntas": [
+      "2019-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por encima de la temperatura de Curie, un ferromagnético pasa a ser paramagnético.",
+     "preguntas": [
+      "2022-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un material magnético duro tiene valores altos de campo coercitivo y de remanencia.",
+     "preguntas": [
+      "2019-224",
+      "2020-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cobalto es un metal ferromagnético.",
+     "preguntas": [
+      "2025-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ferroeléctrico es un dieléctrico que puede estar polarizado sin campo eléctrico.",
+     "preguntas": [
+      "2020-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fibra óptica es una fibra delgada de sílice de altísima pureza.",
+     "preguntas": [
+      "2022-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fibras de carbono tienen mayor módulo elástico, mayor resistencia y mayor precio que las de aramida.",
+     "preguntas": [
+      "2018-050"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Orden magnético",
+     "puntos": [
+      "Ferromagnetismo: momentos paralelos. Ferrimagnetismo: antiparalelos y desiguales, con momento neto, como Fe₃O₄.",
+      "La temperatura de Néel es la equivalente a la de Curie en un antiferromagnético.",
+      "Los metales ferromagnéticos a temperatura ambiente son Fe, Co y Ni."
+     ]
+    },
+    {
+     "titulo": "Usos",
+     "puntos": [
+      "Los imanes duros sirven como imanes permanentes; los blandos, en núcleos de transformador.",
+      "BaTiO₃ es el ferroeléctrico clásico, con estructura de perovskita."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ocurre en la temperatura de Curie?",
+     "r": "El ferromagnético pasa a paramagnético."
+    },
+    {
+     "p": "¿Qué caracteriza a un imán duro?",
+     "r": "Coercitividad y remanencia altas."
+    },
+    {
+     "p": "¿Qué temperatura corresponde al antiferromagnetismo?",
+     "r": "La de Néel."
+    },
+    {
+     "p": "¿De qué está hecha la fibra óptica?",
+     "r": "De sílice muy pura."
+    },
+    {
+     "p": "¿Qué es un ferroeléctrico?",
+     "r": "Un dieléctrico con polarización sin campo externo."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-06",
+   "nombre": "Metales y aleaciones: propiedades, tratamientos y corrosión",
+   "resumen": "Aleaciones frecuentes, tratamientos térmicos, fallos mecánicos y tipos de corrosión. Muy preguntado entre 2014 y 2021.",
+   "hechos": [
+    {
+     "texto": "La aleación Au-Ag es sustitucional y admite cualquier composición.",
+     "preguntas": [
+      "2014-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El latón es una aleación de cobre y cinc.",
+     "preguntas": [
+      "2023-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acero de bajo carbono templado en agua forma martensita.",
+     "preguntas": [
+      "2015-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El recocido es un calentamiento prolongado seguido de un enfriamiento lento.",
+     "preguntas": [
+      "2018-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fatiga es el fallo a tensiones bajas cuando la carga es cíclica.",
+     "preguntas": [
+      "2020-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fractura dúctil deja una superficie de «copa y cono».",
+     "preguntas": [
+      "2026-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corrosión intergranular ataca los bordes de grano.",
+     "preguntas": [
+      "2021-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la corrosión galvánica se corroe el metal más activo de los dos.",
+     "preguntas": [
+      "2019-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aluminio no se corroe al aire porque se cubre de una capa de óxido protectora. El galio se protege igual.",
+     "preguntas": [
+      "2020-137",
+      "2015-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sinterización une partículas de un polvo por difusión a temperatura alta.",
+     "preguntas": [
+      "2023-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La escala de Mohs mide la dureza. La arcilla es el componente principal de la porcelana.",
+     "preguntas": [
+      "2023-203",
+      "2023-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El wolframio destaca por su gran resistencia mecánica.",
+     "preguntas": [
+      "2014-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estaño aporta resistencia a la corrosión en las aleaciones.",
+     "preguntas": [
+      "2018-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El manganeso aumenta la dureza del acero.",
+     "preguntas": [
+      "2019-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El plomo no reacciona con ácido sulfúrico concentrado y el aluminio no se disuelve en ácido nítrico concentrado.",
+     "preguntas": [
+      "2019-174",
+      "2016-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plata de ley es una aleación de sustitución.",
+     "preguntas": [
+      "2020-117"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Aleaciones",
+     "puntos": [
+      "Sustitucional: átomos de tamaño y estructura parecidos. Intersticial: átomos pequeños en huecos, como C en Fe.",
+      "El bronce es cobre con estaño; el acero, hierro con carbono."
+     ]
+    },
+    {
+     "titulo": "Pasivación",
+     "puntos": [
+      "Una capa insoluble y adherente frena el ataque: Al₂O₃ en el aluminio, PbSO₄ en el plomo, Mg(OH)₂ en el magnesio.",
+      "El ácido nítrico concentrado también pasiva al hierro y al cromo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué fase da el temple del acero?",
+     "r": "Martensita."
+    },
+    {
+     "p": "¿Qué metales forman el latón?",
+     "r": "Cobre y cinc."
+    },
+    {
+     "p": "¿Por qué el aluminio resiste al aire?",
+     "r": "Por su capa de óxido."
+    },
+    {
+     "p": "¿Qué es la fatiga?",
+     "r": "El fallo por cargas cíclicas de baja tensión."
+    },
+    {
+     "p": "¿Qué mide la escala de Mohs?",
+     "r": "La dureza."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-07",
+   "nombre": "Diagramas redox y potenciales de los metales",
+   "resumen": "Frost, Latimer, Pourbaix y Ellingham, y qué especie dismuta. El QIR pide sobre todo la afirmación falsa.",
+   "hechos": [
+    {
+     "texto": "Diagrama de Frost: una especie por encima de la línea que une a sus vecinas dismuta en ellas.",
+     "preguntas": [
+      "2017-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En Frost, el poder oxidante lo indica la pendiente de la recta, no su longitud.",
+     "preguntas": [
+      "2021-099"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Latimer: una especie dismuta si el potencial a su derecha es mayor que el de su izquierda.",
+     "preguntas": [
+      "2021-096"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si E°(Cu²⁺/Cu⁺) es menor que E°(Cu⁺/Cu), el Cu⁺ dismuta en Cu²⁺ y Cu.",
+     "preguntas": [
+      "2018-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pourbaix: la línea superior es la oxidación del agua y la inferior, su reducción.",
+     "preguntas": [
+      "2023-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ellingham: las rectas tienen pendiente positiva, salvo la de CO₂ (casi nula) y la de CO (negativa).",
+     "preguntas": [
+      "2020-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El perclorato pierde poder oxidante al aumentar el pH.",
+     "preguntas": [
+      "2024-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El par de potencial más alto actúa como oxidante: Pb²⁺ frente a Zn. Ag⁺ es buen oxidante.",
+     "preguntas": [
+      "2021-168",
+      "2015-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El permanganato es un oxidante: el manganeso se reduce.",
+     "preguntas": [
+      "2026-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Co³⁺ es inestable en agua porque la oxida a oxígeno.",
+     "preguntas": [
+      "2026-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cobre metálico reduce Fe³⁺ a Fe²⁺ y pasa a Cu²⁺.",
+     "preguntas": [
+      "2015-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos Fe³⁺ oxidan SnCl₂ a SnCl₄ y consumen dos cloruros.",
+     "preguntas": [
+      "2020-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hidracina y peróxido de hidrógeno: N₂H₄ + 2 H₂O₂ → N₂ + 4 H₂O. La hidracina es el reductor.",
+     "preguntas": [
+      "2023-055"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cómo leerlos",
+     "puntos": [
+      "Frost representa nE° frente al estado de oxidación; la especie más baja es la más estable.",
+      "Pourbaix representa el potencial frente al pH: una línea horizontal no depende del pH y una vertical no implica electrones.",
+      "Ellingham representa ΔG° frente a la temperatura; un elemento reduce al óxido cuya recta queda por encima."
+     ]
+    },
+    {
+     "titulo": "Aplicación",
+     "puntos": [
+      "La recta del CO baja con la temperatura; por eso el carbono reduce a casi todos los óxidos si se calienta bastante.",
+      "Si en la semirreacción hay H⁺ entre los reactivos, el potencial baja al subir el pH."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuándo dismuta una especie según Latimer?",
+     "r": "Cuando E° a su derecha es mayor que a su izquierda."
+    },
+    {
+     "p": "¿Qué indica la pendiente en Frost?",
+     "r": "El potencial del par."
+    },
+    {
+     "p": "¿Qué óxido tiene pendiente negativa en Ellingham?",
+     "r": "CO."
+    },
+    {
+     "p": "¿Qué línea del agua es la superior en Pourbaix?",
+     "r": "La de oxidación."
+    },
+    {
+     "p": "¿Por qué Co³⁺ no es estable en agua?",
+     "r": "Porque oxida el agua a O₂."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-08",
+   "nombre": "Halógenos, oxoácidos del cloro y pseudohaluros",
+   "resumen": "Reactividad de los halógenos y de sus compuestos con hidrógeno, oxígeno y otros halógenos.",
+   "hechos": [
+    {
+     "texto": "El ácido hipocloroso es más oxidante que el hipoclorito y con HCl desprende cloro.",
+     "preguntas": [
+      "2024-066",
+      "2019-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hipoclorito de las lejías se prepara por dismutación del cloro en medio básico.",
+     "preguntas": [
+      "2021-084"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido perclórico es el más fuerte de los oxoácidos del cloro.",
+     "preguntas": [
+      "2020-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flúor forma compuestos con todos los elementos menos He, Ne y Ar.",
+     "preguntas": [
+      "2022-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los interhalógenos son, en general, oxidantes fuertes.",
+     "preguntas": [
+      "2025-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El yodo sólido tiene brillo metálico: la distancia entre moléculas es menor que la suma de los radios de Van der Waals.",
+     "preguntas": [
+      "2023-051",
+      "2019-162"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "KBr con ácido sulfúrico concentrado no sirve para preparar HBr, porque el ácido oxida el bromuro.",
+     "preguntas": [
+      "2023-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ebullición de los haluros de hidrógeno: HF es muy superior; después HCl < HBr < HI.",
+     "preguntas": [
+      "2024-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El HCl concentrado tiene cerca del 38 % en masa y es 12 M.",
+     "preguntas": [
+      "2022-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El agua de bromo se descompone con la luz y desprende oxígeno.",
+     "preguntas": [
+      "2018-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tintura de yodo contiene yodo y yoduro de potasio.",
+     "preguntas": [
+      "2019-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dicarburo, C₂²⁻, no es un pseudohaluro.",
+     "preguntas": [
+      "2020-113",
+      "2024-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El HF no se guarda en vidrio, porque lo ataca y forma SiF₄.",
+     "preguntas": [
+      "2023-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cianógeno se dismuta en medio básico en cianuro y cianato, como un halógeno.",
+     "preguntas": [
+      "2022-040"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tendencias",
+     "puntos": [
+      "El poder oxidante baja en el grupo: F₂ > Cl₂ > Br₂ > I₂.",
+      "En frío, Cl₂ y base dan hipoclorito; en caliente dan clorato.",
+      "El yoduro disuelve al yodo en agua porque forma triyoduro, I₃⁻."
+     ]
+    },
+    {
+     "titulo": "Pseudohaluros",
+     "puntos": [
+      "Son aniones que imitan a los haluros: CN⁻, SCN⁻, OCN⁻ y N₃⁻.",
+      "Los haluros de alquilo o metal no se incluyen; el criterio es que exista un ácido HX y una molécula X₂ o parecida."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se prepara la lejía?",
+     "r": "Con cloro en medio básico frío."
+    },
+    {
+     "p": "¿Con qué gases nobles no reacciona el flúor?",
+     "r": "Con He, Ne y Ar."
+    },
+    {
+     "p": "¿Por qué no se obtiene HBr con H₂SO₄ concentrado?",
+     "r": "Porque oxida el bromuro a bromo."
+    },
+    {
+     "p": "¿Qué especie disuelve el yodo en agua?",
+     "r": "El yoduro, que forma I₃⁻."
+    },
+    {
+     "p": "¿Es el C₂²⁻ un pseudohaluro?",
+     "r": "No."
+    },
+    {
+     "p": "¿En qué se dismuta el cianógeno en base?",
+     "r": "En cianuro y cianato."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-09",
+   "nombre": "Gases nobles y sus compuestos",
+   "resumen": "Propiedades de los gases nobles y química del xenón, con la geometría de sus fluoruros.",
+   "hechos": [
+    {
+     "texto": "Son gases monoatómicos, incoloros e inodoros a temperatura ambiente.",
+     "preguntas": [
+      "2025-207"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El xenón forma compuestos con flúor y con oxígeno.",
+     "preguntas": [
+      "2017-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fluoruros de xenón son bastante estables y buenos agentes fluorantes.",
+     "preguntas": [
+      "2025-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los óxidos de xenón son explosivos incluso a baja temperatura.",
+     "preguntas": [
+      "2026-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "XeF₂ es lineal y XeF₄ es plano-cuadrada.",
+     "preguntas": [
+      "2020-120",
+      "2025-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El radón preocupa porque es un gas radiactivo cuyos productos también son radiactivos.",
+     "preguntas": [
+      "2020-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oganesón, Og, pertenece a los grupos principales: es del grupo 18.",
+     "preguntas": [
+      "2020-136"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Química del xenón",
+     "puntos": [
+      "XeF₂, XeF₄ y XeF₆ se obtienen por reacción directa con F₂, según la proporción.",
+      "XeF₂ tiene 5 pares alrededor del Xe, 3 de ellos libres; XeF₄ tiene 6 pares, 2 de ellos libres.",
+      "El primer compuesto lo obtuvo Bartlett en 1962 con PtF₆."
+     ]
+    },
+    {
+     "titulo": "Datos físicos",
+     "puntos": [
+      "El helio tiene el punto de ebullición más bajo de todas las sustancias.",
+      "El argón es el gas noble más abundante en el aire, cerca del 0,9 %.",
+      "El radón-222 procede del radio-226 de la serie del uranio."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué geometría tiene XeF₄?",
+     "r": "Plano-cuadrada."
+    },
+    {
+     "p": "¿Qué geometría tiene XeF₂?",
+     "r": "Lineal."
+    },
+    {
+     "p": "¿Con qué elementos se combina el xenón?",
+     "r": "Con flúor y oxígeno, sobre todo."
+    },
+    {
+     "p": "¿Por qué es peligroso el radón?",
+     "r": "Porque es un gas radiactivo y sus descendientes también lo son."
+    },
+    {
+     "p": "¿Cómo son los óxidos de xenón?",
+     "r": "Explosivos."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-10",
+   "nombre": "Oxígeno, ozono, peróxido e hidrógeno",
+   "resumen": "Química del oxígeno y del hidrógeno, con su obtención industrial y su comportamiento redox.",
+   "hechos": [
+    {
+     "texto": "El dioxígeno es paramagnético.",
+     "preguntas": [
+      "2018-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ozono es un alótropo del dioxígeno, con orden de enlace 1,5.",
+     "preguntas": [
+      "2019-151",
+      "2025-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ozono es buen oxidante y a veces cede un átomo de oxígeno al reductor.",
+     "preguntas": [
+      "2016-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El peróxido de hidrógeno se desproporciona con facilidad si hay trazas de álcali.",
+     "preguntas": [
+      "2024-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El radio covalente del oxígeno se determina con H₂O₂, que tiene un enlace O−O sencillo.",
+     "preguntas": [
+      "2023-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oxígeno se obtiene en la industria por destilación fraccionada del aire.",
+     "preguntas": [
+      "2016-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ion hidruro es básico y reductor.",
+     "preguntas": [
+      "2025-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hidrógeno es poco reactivo a temperatura ambiente, pero reacciona vigorosamente en caliente.",
+     "preguntas": [
+      "2016-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hidrógeno satura las grasas insaturadas con catalizadores como el paladio.",
+     "preguntas": [
+      "2024-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hidrógeno verde procede de la electrólisis del agua: 2 H₂O → 2 H₂ + O₂.",
+     "preguntas": [
+      "2024-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los alcalinos reaccionan directamente con H₂ y dan hidruros MH.",
+     "preguntas": [
+      "2022-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hidruro de calcio seca el tolueno húmedo y desprende hidrógeno.",
+     "preguntas": [
+      "2020-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gas de agua es una mezcla de H₂ y CO.",
+     "preguntas": [
+      "2021-081",
+      "2026-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la atmósfera, los radicales hidroxilo terminan la cadena al reaccionar con radicales hidroperoxilo.",
+     "preguntas": [
+      "2023-071"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Especies del oxígeno",
+     "puntos": [
+      "Orden de enlace: O₂⁺ 2,5; O₂ 2; superóxido O₂⁻ 1,5; peróxido O₂²⁻ 1.",
+      "En los peróxidos el oxígeno tiene estado de oxidación −1; por eso pueden oxidarse o reducirse.",
+      "2 H₂O₂ → 2 H₂O + O₂ es la desproporción del peróxido."
+     ]
+    },
+    {
+     "titulo": "Hidrógeno",
+     "puntos": [
+      "Los hidruros salinos, como NaH, reaccionan con agua y liberan H₂.",
+      "La mayor parte del H₂ industrial procede del reformado de metano con vapor."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Es paramagnético el O₂?",
+     "r": "Sí."
+    },
+    {
+     "p": "¿Cómo se obtiene el oxígeno industrial?",
+     "r": "Por destilación fraccionada del aire."
+    },
+    {
+     "p": "¿Qué es el hidrógeno verde?",
+     "r": "El que se obtiene por electrólisis del agua con energía renovable."
+    },
+    {
+     "p": "¿Qué carácter tiene el hidruro?",
+     "r": "Básico y reductor."
+    },
+    {
+     "p": "¿Qué favorece la descomposición de H₂O₂?",
+     "r": "Las trazas de álcali."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-11",
+   "nombre": "Azufre y sus compuestos; ácido sulfúrico",
+   "resumen": "Oxoaniones del azufre, proceso Claus y fabricación de ácido sulfúrico.",
+   "hechos": [
+    {
+     "texto": "El sulfito es reductor, el sulfato es poco reactivo y el persulfato es un oxidante fuerte.",
+     "preguntas": [
+      "2024-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El azufre reacciona con sulfito y da tiosulfato, S₂O₃²⁻.",
+     "preguntas": [
+      "2023-072",
+      "2022-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El H₂S con SO₂ da azufre y agua a 300 °C con óxidos de hierro.",
+     "preguntas": [
+      "2022-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La oxidación de SO₂ a SO₃ es exotérmica. Esto condiciona el proceso industrial.",
+     "preguntas": [
+      "2020-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ácidos nítrico y sulfúrico puros son líquidos a temperatura ambiente.",
+     "preguntas": [
+      "2020-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La molécula de SO₂ es angular, con el azufre en el centro, un par libre y un ángulo próximo a 120°.",
+     "preguntas": [
+      "2017-002",
+      "2015-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SO₂ no es un componente del smog fotoquímico.",
+     "preguntas": [
+      "2023-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El polonio se disuelve en HCl concentrado y desprende hidrógeno.",
+     "preguntas": [
+      "2018-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La forma más estable del azufre es S₈, un anillo de ocho átomos en zigzag.",
+     "preguntas": [
+      "2019-139",
+      "2024-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El azufre se encadena consigo mismo más que el oxígeno.",
+     "preguntas": [
+      "2019-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al quemar azufre se forma SO₂; al quemar H₂S, SO₂ y agua.",
+     "preguntas": [
+      "2019-146",
+      "2019-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El proceso Claus elimina el H₂S del gas natural y produce azufre.",
+     "preguntas": [
+      "2022-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "SF₆ es muy inerte por razones cinéticas. Es el único hexahaluro de azufre conocido entre las opciones.",
+     "preguntas": [
+      "2021-071",
+      "2017-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que el SO₂ sea un oxidante fuerte: actúa sobre todo como reductor.",
+     "preguntas": [
+      "2025-064"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Proceso de contacto",
+     "puntos": [
+      "SO₂ se oxida a SO₃ con catalizador de V₂O₅ hacia 400-450 °C.",
+      "Una temperatura baja favorece el rendimiento y una alta favorece la velocidad: se elige un valor intermedio.",
+      "El SO₃ se absorbe en H₂SO₄ concentrado y da óleum, que después se diluye."
+     ]
+    },
+    {
+     "titulo": "Tiosulfato",
+     "puntos": [
+      "El tiosulfato reduce el yodo a yoduro y pasa a tetrationato: es la base de la yodometría.",
+      "También compleja la plata, uso clásico en fotografía.",
+      "En medio ácido se descompone en azufre y SO₂."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué se obtiene de azufre y sulfito?",
+     "r": "Tiosulfato."
+    },
+    {
+     "p": "¿Qué oxoanión del azufre es un oxidante fuerte?",
+     "r": "El persulfato."
+    },
+    {
+     "p": "¿Es exotérmico el paso de SO₂ a SO₃?",
+     "r": "Sí."
+    },
+    {
+     "p": "¿Qué catalizador usa el proceso de contacto?",
+     "r": "V₂O₅."
+    },
+    {
+     "p": "¿Qué ocurre entre H₂S y SO₂?",
+     "r": "Dan azufre y agua."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-12",
+   "nombre": "Nitrógeno, fósforo y sus compuestos",
+   "resumen": "Reactividad del dinitrógeno, óxidos de nitrógeno, nitrato de amonio y fosfatos.",
+   "hechos": [
+    {
+     "texto": "El nitrógeno forma compuestos binarios con casi todos los elementos, salvo los gases nobles.",
+     "preguntas": [
+      "2019-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El N₂ reacciona con el litio a temperatura ambiente.",
+     "preguntas": [
+      "2022-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A temperatura suficiente, N₂ y H₂ dan amoníaco.",
+     "preguntas": [
+      "2014-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El amoníaco es reductor: con O₂ da N₂ y agua. Es muy soluble en agua por los enlaces de hidrógeno.",
+     "preguntas": [
+      "2017-027",
+      "2015-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay compuestos de nitrógeno en estado de oxidación negativo: amoníaco, hidracina y azida de hidrógeno.",
+     "preguntas": [
+      "2018-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "NO y NO₂ son paramagnéticos.",
+     "preguntas": [
+      "2025-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El NO no reacciona con agua líquida.",
+     "preguntas": [
+      "2018-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El N₂O se usa como anestésico. Es falso que sea muy estable a cualquier temperatura.",
+     "preguntas": [
+      "2017-001",
+      "2022-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cobre con ácido nítrico desprende NO.",
+     "preguntas": [
+      "2019-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nitrato de amonio es higroscópico y explosivo. No reacciona como los nitratos alcalinos.",
+     "preguntas": [
+      "2022-018",
+      "2024-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las disoluciones de Na₃PO₄ no son neutras: son básicas.",
+     "preguntas": [
+      "2025-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El apatito es Ca₁₀(PO₄)₆X₂, con X = OH, Cl o F. Siempre contiene fosfato y calcio.",
+     "preguntas": [
+      "2022-015",
+      "2025-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bismuto se expande al solidificar.",
+     "preguntas": [
+      "2019-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fósforo blanco es el alótropo más reactivo y el negro, el más estable.",
+     "preguntas": [
+      "2017-004",
+      "2019-218",
+      "2022-002",
+      "2025-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El P₄ se obtiene del apatito por reducción con carbón en horno eléctrico.",
+     "preguntas": [
+      "2021-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fosfano, PH₃, es algo soluble en agua y da disoluciones neutras.",
+     "preguntas": [
+      "2020-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que todos los elementos del grupo 15 salvo el fósforo formen pentabromuros.",
+     "preguntas": [
+      "2024-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el proceso Ostwald, los gases deben permanecer muy poco tiempo en el reactor.",
+     "preguntas": [
+      "2017-008"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Óxidos de nitrógeno",
+     "puntos": [
+      "N₂O (+1), NO (+2), N₂O₃ (+3), NO₂ (+4) y N₂O₅ (+5).",
+      "El NO₂ dimeriza a N₂O₄, que es diamagnético, al enfriar.",
+      "El cobre da NO con ácido nítrico diluido y NO₂ con el concentrado."
+     ]
+    },
+    {
+     "titulo": "Industria",
+     "puntos": [
+      "Haber-Bosch: hierro como catalizador, 400-500 °C y presión alta.",
+      "Ostwald: el amoníaco se oxida a NO sobre platino y acaba en ácido nítrico.",
+      "Un número impar de electrones, como en NO y NO₂, implica paramagnetismo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Con qué metal reacciona N₂ a temperatura ambiente?",
+     "r": "Con litio."
+    },
+    {
+     "p": "¿Qué gas da el cobre con ácido nítrico diluido?",
+     "r": "NO."
+    },
+    {
+     "p": "¿Son paramagnéticos NO y NO₂?",
+     "r": "Sí, los dos."
+    },
+    {
+     "p": "¿Cuál es el uso médico del N₂O?",
+     "r": "Anestésico."
+    },
+    {
+     "p": "¿Qué pH da el Na₃PO₄?",
+     "r": "Básico."
+    },
+    {
+     "p": "¿Qué iones tiene siempre el apatito?",
+     "r": "Calcio y fosfato."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-13",
+   "nombre": "Carbono, silicio y silicatos",
+   "resumen": "Formas del carbono, carburos y clasificación de los silicatos según cómo comparten vértices.",
+   "hechos": [
+    {
+     "texto": "El grafito forma compuestos de intercalación con sodio, que conducen mejor que el grafito puro.",
+     "preguntas": [
+      "2015-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los nanotubos de pared simple son láminas de grafeno enrolladas.",
+     "preguntas": [
+      "2017-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "WC es un carburo intersticial.",
+     "preguntas": [
+      "2022-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los silicatos, cada silicio está rodeado tetraédricamente por cuatro oxígenos.",
+     "preguntas": [
+      "2019-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuarzo y casi todas las formas de la sílice tienen tetraedros SiO₄ que comparten vértices.",
+     "preguntas": [
+      "2022-023",
+      "2018-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cristobalita es una forma polimórfica de SiO₂.",
+     "preguntas": [
+      "2023-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los asbestos son silicatos en cadenas o láminas. El crisotilo, o amianto blanco, es un filosilicato.",
+     "preguntas": [
+      "2023-073",
+      "2021-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las plantillas para zeolitas ricas en silicio son cationes grandes de amonio cuaternario.",
+     "preguntas": [
+      "2015-014"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El siliciuro de calcio obtenido en horno eléctrico tiene composición CaSi₂.",
+     "preguntas": [
+      "2015-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fosgeno es COCl₂.",
+     "preguntas": [
+      "2023-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tetraetilplomo se usó como antidetonante y causó contaminación por plomo.",
+     "preguntas": [
+      "2017-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las arcillas aniónicas estabilizan el filtro solar, pero no favorecen su contacto con la piel.",
+     "preguntas": [
+      "2024-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Grafito, diamante y fullerenos son alótropos del carbono.",
+     "preguntas": [
+      "2017-030",
+      "2018-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El subóxido C₁₂O₉ se obtiene al deshidratar el ácido bencenohexacarboxílico.",
+     "preguntas": [
+      "2021-087"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación de los silicatos",
+     "puntos": [
+      "Nesosilicatos: tetraedros aislados. Sorosilicatos: parejas. Ciclosilicatos: anillos.",
+      "Inosilicatos: cadenas. Filosilicatos: láminas. Tectosilicatos: red tridimensional.",
+      "Micas, talco y arcillas son filosilicatos; cuarzo, feldespatos y zeolitas son tectosilicatos."
+     ]
+    },
+    {
+     "titulo": "Carburos",
+     "puntos": [
+      "Iónicos, como CaC₂, que da acetileno con agua; covalentes, como SiC; intersticiales, como WC.",
+      "Las formas de SiO₂ son cuarzo, tridimita y cristobalita, de menor a mayor temperatura."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué tipo de silicato es el crisotilo?",
+     "r": "Un filosilicato."
+    },
+    {
+     "p": "¿Qué tipo de carburo es WC?",
+     "r": "Intersticial."
+    },
+    {
+     "p": "¿Cuál es la fórmula del fosgeno?",
+     "r": "COCl₂."
+    },
+    {
+     "p": "¿Qué unidad básica tienen los silicatos?",
+     "r": "El tetraedro SiO₄."
+    },
+    {
+     "p": "¿De qué compuesto es polimorfo la cristobalita?",
+     "r": "De SiO₂."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-14",
+   "nombre": "Boro, aluminio, estaño y talio",
+   "resumen": "Ácidos de Lewis del grupo 13, diborano, estaño y efecto del par inerte.",
+   "hechos": [
+    {
+     "texto": "AlCl₃ es un ácido de Lewis. B(OH)₃ también: acepta OH⁻ del agua.",
+     "preguntas": [
+      "2026-067",
+      "2026-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el diborano hay enlaces de tres centros con dos electrones.",
+     "preguntas": [
+      "2025-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "BF₃ tiene hibridación sp² en el boro.",
+     "preguntas": [
+      "2020-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "BI₃ reacciona con agua de forma muy violenta.",
+     "preguntas": [
+      "2021-091"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estaño da con facilidad tetrahaluros SnX₄.",
+     "preguntas": [
+      "2016-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estaño se obtiene de la casiterita.",
+     "preguntas": [
+      "2015-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por debajo de 13 °C el estaño β, plateado, se transforma en estaño α, gris y menos denso.",
+     "preguntas": [
+      "2016-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto del par inerte explica que el talio tenga estados +1 y +3.",
+     "preguntas": [
+      "2016-026"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ácidos de Lewis del boro",
+     "puntos": [
+      "Orden de acidez: BF₃ < BCl₃ < BBr₃ < BI₃. El flúor cede densidad π al boro y reduce su acidez.",
+      "El ácido bórico es monoprótico: no cede su protón, capta un OH⁻.",
+      "El diborano tiene 12 electrones de valencia y dos puentes B−H−B."
+     ]
+    },
+    {
+     "titulo": "Par inerte",
+     "puntos": [
+      "El par ns² se vuelve menos disponible al bajar en los grupos 13 a 15.",
+      "Por eso son estables Tl(I), Pb(II) y Bi(III).",
+      "La casiterita es SnO₂ y se reduce con carbono."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por qué B(OH)₃ es ácido?",
+     "r": "Porque capta OH⁻: es un ácido de Lewis."
+    },
+    {
+     "p": "¿Qué enlace tiene el diborano?",
+     "r": "De tres centros con dos electrones."
+    },
+    {
+     "p": "¿Qué mineral es fuente de estaño?",
+     "r": "La casiterita, SnO₂."
+    },
+    {
+     "p": "¿Qué es el efecto del par inerte?",
+     "r": "La estabilidad del estado de oxidación dos unidades menor en los elementos pesados."
+    },
+    {
+     "p": "¿Cuál es el haluro de boro más ácido?",
+     "r": "BI₃."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-15",
+   "nombre": "Metales alcalinos y proceso Solvay",
+   "resumen": "Reactividad de los alcalinos con agua, oxígeno, halógenos y amoníaco, y fabricación de carbonato de sodio.",
+   "hechos": [
+    {
+     "texto": "Los alcalinos son muy reactivos porque pierden con facilidad el electrón de la última capa.",
+     "preguntas": [
+      "2016-229"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El litio reduce el agua y desprende hidrógeno.",
+     "preguntas": [
+      "2017-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sodio arde en oxígeno y da el peróxido Na₂O₂.",
+     "preguntas": [
+      "2024-047"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potasio con exceso de oxígeno da el superóxido KO₂.",
+     "preguntas": [
+      "2022-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sodio caliente en corriente de cloro da NaCl.",
+     "preguntas": [
+      "2017-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En amoníaco líquido el sodio da una disolución azul con cationes Na⁺ y electrones solvatados.",
+     "preguntas": [
+      "2018-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el proceso Solvay precipita el hidrogenocarbonato de sodio.",
+     "preguntas": [
+      "2016-012",
+      "2015-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los haluros alcalinos se obtienen al tratar los carbonatos con HX.",
+     "preguntas": [
+      "2014-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tetrafenilborato de potasio es insoluble en agua.",
+     "preguntas": [
+      "2016-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sodio da color amarillo a la llama.",
+     "preguntas": [
+      "2024-145"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Productos con oxígeno",
+     "puntos": [
+      "El litio da el óxido Li₂O; el sodio, el peróxido; K, Rb y Cs, el superóxido.",
+      "Los aniones grandes, como O₂⁻, se estabilizan con cationes grandes."
+     ]
+    },
+    {
+     "titulo": "Solvay y llama",
+     "puntos": [
+      "Solvay: NaCl + NH₃ + CO₂ + H₂O → NaHCO₃ (s) + NH₄Cl; al calentar, NaHCO₃ da Na₂CO₃.",
+      "Colores de llama: Li rojo, Na amarillo, K violeta, Ca naranja rojizo, Ba verde.",
+      "Las disoluciones azules en amoníaco son conductoras y reductoras."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué óxido forma el sodio al arder?",
+     "r": "El peróxido, Na₂O₂."
+    },
+    {
+     "p": "¿Qué óxido forma el potasio en exceso de oxígeno?",
+     "r": "El superóxido, KO₂."
+    },
+    {
+     "p": "¿Qué precipita en el proceso Solvay?",
+     "r": "NaHCO₃."
+    },
+    {
+     "p": "¿De qué color es el sodio en amoníaco líquido?",
+     "r": "Azul."
+    },
+    {
+     "p": "¿Qué color da el sodio a la llama?",
+     "r": "Amarillo."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-16",
+   "nombre": "Metales alcalinotérreos y dureza del agua",
+   "resumen": "Hidróxidos de calcio y magnesio, dureza del agua y su papel biológico.",
+   "hechos": [
+    {
+     "texto": "La cal apagada es Ca(OH)₂. Se prepara al añadir agua al óxido de calcio.",
+     "preguntas": [
+      "2021-101",
+      "2015-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La basicidad de los hidróxidos crece hacia abajo: Ca(OH)₂ es menos básico que Ba(OH)₂.",
+     "preguntas": [
+      "2025-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "NaOH y Ca(OH)₂ reaccionan con el CO₂ del aire.",
+     "preguntas": [
+      "2021-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leche de magnesia es hidróxido de magnesio.",
+     "preguntas": [
+      "2023-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El magnesio no desprende una corriente de hidrógeno en agua fría, porque se recubre de Mg(OH)₂.",
+     "preguntas": [
+      "2023-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que los polifosfatos no afecten a la dureza del agua: secuestran Ca²⁺ y Mg²⁺.",
+     "preguntas": [
+      "2024-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El calcio es el metal más abundante del cuerpo humano.",
+     "preguntas": [
+      "2022-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estroncio forma parte de algunos agentes terapéuticos contra el cáncer.",
+     "preguntas": [
+      "2020-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eflorescencia es la conversión en polvo por pérdida de agua de cristalización al aire.",
+     "preguntas": [
+      "2023-057"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dureza",
+     "puntos": [
+      "La dureza temporal se debe a los hidrogenocarbonatos y se elimina al hervir.",
+      "La dureza permanente se debe a sulfatos y cloruros de Ca y Mg.",
+      "Se corrige con resinas de intercambio, carbonato de sodio o polifosfatos."
+     ]
+    },
+    {
+     "titulo": "Tendencias",
+     "puntos": [
+      "La solubilidad de los hidróxidos crece hacia abajo; la de los sulfatos disminuye hacia abajo.",
+      "CaO es la cal viva; CaCO₃, la caliza.",
+      "El ⁸⁹Sr se fija en el hueso y se usa contra el dolor de las metástasis óseas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la cal apagada?",
+     "r": "Ca(OH)₂."
+    },
+    {
+     "p": "¿Qué contiene la leche de magnesia?",
+     "r": "Mg(OH)₂."
+    },
+    {
+     "p": "¿Cómo se elimina la dureza temporal?",
+     "r": "Al hervir el agua."
+    },
+    {
+     "p": "¿Cuál es el metal más abundante del cuerpo?",
+     "r": "El calcio."
+    },
+    {
+     "p": "¿Qué hidróxido es más básico, el de Ca o el de Ba?",
+     "r": "El de Ba."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-17",
+   "nombre": "Óxidos e hidróxidos: carácter ácido, básico y anfótero",
+   "resumen": "Clasificación de los óxidos por su estructura y por su comportamiento ácido-base.",
+   "hechos": [
+    {
+     "texto": "Los metales suelen formar óxidos básicos y los no metales, óxidos ácidos.",
+     "preguntas": [
+      "2024-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al₂O₃ es un óxido anfótero.",
+     "preguntas": [
+      "2020-130",
+      "2024-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hidróxido de magnesio no es anfótero: solo es básico.",
+     "preguntas": [
+      "2024-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por su estructura, los óxidos son moleculares, en cadenas, en capas o redes tridimensionales.",
+     "preguntas": [
+      "2018-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oxígeno puede tener coordinación plano-cuadrada, tetraédrica, octaédrica o cúbica en óxidos iónicos.",
+     "preguntas": [
+      "2017-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CrO₃ tiene cadenas de tetraedros CrO₄ que comparten vértices; es ácido y oxidante.",
+     "preguntas": [
+      "2018-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cinc reacciona con ácidos y con bases fuertes y desprende hidrógeno.",
+     "preguntas": [
+      "2019-166"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Anfóteros frecuentes",
+     "puntos": [
+      "Son anfóteros los óxidos de Al, Zn, Be, Ga, Sn, Pb y Cr(III).",
+      "Un óxido anfótero se disuelve en ácidos y en bases fuertes."
+     ]
+    },
+    {
+     "titulo": "Estado de oxidación",
+     "puntos": [
+      "Para un mismo metal, la acidez del óxido crece con el estado de oxidación: CrO básico, Cr₂O₃ anfótero y CrO₃ ácido.",
+      "Lo mismo ocurre con el manganeso: MnO es básico y Mn₂O₇ es ácido."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué óxido es anfótero, MgO o Al₂O₃?",
+     "r": "Al₂O₃."
+    },
+    {
+     "p": "¿Qué carácter tiene CrO₃?",
+     "r": "Ácido y oxidante."
+    },
+    {
+     "p": "¿Qué desprende el cinc en base fuerte?",
+     "r": "Hidrógeno."
+    },
+    {
+     "p": "¿Cómo varía la acidez con el estado de oxidación?",
+     "r": "Aumenta."
+    },
+    {
+     "p": "¿Es anfótero Mg(OH)₂?",
+     "r": "No, es básico."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-18",
+   "nombre": "Metales de transición: estados de oxidación y compuestos",
+   "resumen": "Estados de oxidación altos y compuestos llamativos de Cr, Mn, Os, Ti y sus vecinos.",
+   "hechos": [
+    {
+     "texto": "El rutenio y el osmio alcanzan el estado de oxidación +8, en RuO₄ y OsO₄.",
+     "preguntas": [
+      "2021-094",
+      "2022-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "OsO₄ es una molécula tetraédrica. Oxida C=C a cis-dioles y tiñe material biológico.",
+     "preguntas": [
+      "2018-073",
+      "2015-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los compuestos de Cr(VI) son carcinógenos.",
+     "preguntas": [
+      "2024-065",
+      "2025-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mn₂O₇ es un líquido aceitoso y denso.",
+     "preguntas": [
+      "2018-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al calentar manganeso al aire a 1000 °C se forma Mn₃O₄, su óxido más estable en esas condiciones.",
+     "preguntas": [
+      "2015-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "KMnO₄ da disoluciones violetas y oxidantes.",
+     "preguntas": [
+      "2023-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Nb y Ta prefieren el estado +5; el vanadio prefiere el +4.",
+     "preguntas": [
+      "2018-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La valencia máxima del elemento 42, el molibdeno, es +6.",
+     "preguntas": [
+      "2023-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El titanio forma los fluoruros TiF₃ y TiF₄. TiCl₄ se hidroliza en agua.",
+     "preguntas": [
+      "2023-053",
+      "2022-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No se conoce el tetrafluoruro de europio.",
+     "preguntas": [
+      "2022-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo 12 (Zn, Cd, Hg) no se considera de transición: tiene la subcapa d llena.",
+     "preguntas": [
+      "2021-092"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El sulfato de cobre pentahidratado se usa como fungicida.",
+     "preguntas": [
+      "2025-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cobalto es esencial para los seres vivos.",
+     "preguntas": [
+      "2022-008"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tendencias",
+     "puntos": [
+      "El estado de oxidación máximo crece hasta el grupo 7 (Mn, +7) y después baja, salvo Ru y Os.",
+      "En los grupos d, los estados altos son más estables al bajar en el grupo."
+     ]
+    },
+    {
+     "titulo": "Por qué",
+     "puntos": [
+      "El color de KMnO₄ se debe a una transferencia de carga del ligando al metal: Mn(VII) es d⁰.",
+      "El cromato (amarillo) y el dicromato (naranja) están en equilibrio: el ácido favorece el dicromato.",
+      "El primer potencial de ionización disminuye al bajar en un grupo principal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué metales llegan a +8?",
+     "r": "Ru y Os."
+    },
+    {
+     "p": "¿Para qué se usa OsO₄ en orgánica?",
+     "r": "Para la dihidroxilación cis de alquenos."
+    },
+    {
+     "p": "¿Qué estado del cromo es carcinógeno?",
+     "r": "Cr(VI)."
+    },
+    {
+     "p": "¿Por qué el Zn no es de transición?",
+     "r": "Porque tiene la subcapa d llena."
+    },
+    {
+     "p": "¿A qué se debe el color de KMnO₄?",
+     "r": "A una transferencia de carga."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-19",
+   "nombre": "Metales nobles: agua regia, cianuración y mercurio",
+   "resumen": "Cómo se disuelven el oro y otros metales nobles, y la química básica del mercurio.",
+   "hechos": [
+    {
+     "texto": "El agua regia es una mezcla de 3 partes de HCl y 1 de HNO₃.",
+     "preguntas": [
+      "2019-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el agua regia, el ácido nítrico oxida el oro y el clorhídrico lo compleja como cloruro de Au³⁺.",
+     "preguntas": [
+      "2014-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oro es poco reactivo, pero se disuelve en cianuro de potasio con aire.",
+     "preguntas": [
+      "2019-231"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El osmio no se disuelve en agua regia.",
+     "preguntas": [
+      "2026-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cinabrio es HgS.",
+     "preguntas": [
+      "2026-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "HgS se forma entre un ácido blando, Hg²⁺, y una base blanda, S²⁻.",
+     "preguntas": [
+      "2022-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mercurio se obtiene al calentar su sulfuro al aire.",
+     "preguntas": [
+      "2017-033"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Por qué funciona",
+     "puntos": [
+      "Al complejar el ion, baja su concentración libre y el metal se oxida con más facilidad.",
+      "En la cianuración el oro queda como [Au(CN)₂]⁻ y el oxígeno del aire es el oxidante.",
+      "En el agua regia se forma [AuCl₄]⁻, que es plano-cuadrado (Au³⁺ es d⁸)."
+     ]
+    },
+    {
+     "titulo": "Otros nobles",
+     "puntos": [
+      "Resisten el agua regia Os, Ir, Rh y Ru; se disuelven Au, Pt y Pd.",
+      "El mercurio se obtiene al tostar el cinabrio al aire."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es la composición del agua regia?",
+     "r": "3 HCl : 1 HNO₃."
+    },
+    {
+     "p": "¿Qué papel tiene el HCl en el agua regia?",
+     "r": "Compleja el Au³⁺."
+    },
+    {
+     "p": "¿Con qué se disuelve el oro además del agua regia?",
+     "r": "Con cianuro y aire."
+    },
+    {
+     "p": "¿Qué es el cinabrio?",
+     "r": "HgS."
+    },
+    {
+     "p": "¿Qué metal no se disuelve en agua regia?",
+     "r": "El osmio."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-20",
+   "nombre": "Lantánidos, uranio y química nuclear aplicada",
+   "resumen": "Gadolinio en resonancia, enriquecimiento de uranio y obtención de radioisótopos.",
+   "hechos": [
+    {
+     "texto": "Los agentes de contraste en resonancia magnética se basan en complejos de gadolinio.",
+     "preguntas": [
+      "2026-006",
+      "2024-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los lantánidos se parecen mucho entre sí en sus propiedades químicas.",
+     "preguntas": [
+      "2025-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Enriquecer uranio es aumentar la proporción de ²³⁵U frente a ²³⁸U.",
+     "preguntas": [
+      "2019-153",
+      "2015-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ⁶⁰Co se obtiene al bombardear ⁵⁹Co con neutrones.",
+     "preguntas": [
+      "2024-044",
+      "2021-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ²¹⁰Po decae a ²⁰⁶Pb al emitir una partícula alfa.",
+     "preguntas": [
+      "2022-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ¹¹⁴Sn, con Z = 50, es estable. Un número mágico de protones favorece la estabilidad.",
+     "preguntas": [
+      "2022-033"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Lantánidos",
+     "puntos": [
+      "El estado de oxidación más estable es +3; Ce llega a +4 y Eu a +2.",
+      "La contracción lantánida hace que Zr y Hf tengan casi el mismo tamaño.",
+      "Gd³⁺ tiene 7 electrones f desapareados: por eso acorta el tiempo de relajación T1 del agua."
+     ]
+    },
+    {
+     "titulo": "Núcleos",
+     "puntos": [
+      "Números mágicos: 2, 8, 20, 28, 50, 82 y 126.",
+      "El uranio natural tiene cerca del 0,7 % de ²³⁵U, que es el isótopo fisible.",
+      "El Gd³⁺ libre es tóxico; por eso se administra como quelato."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ion usan los contrastes de resonancia?",
+     "r": "Gd³⁺."
+    },
+    {
+     "p": "¿Qué es enriquecer uranio?",
+     "r": "Aumentar la proporción de ²³⁵U."
+    },
+    {
+     "p": "¿Con qué partícula se obtiene ⁶⁰Co?",
+     "r": "Con neutrones."
+    },
+    {
+     "p": "¿Cuál es el estado de oxidación típico de un lantánido?",
+     "r": "+3."
+    },
+    {
+     "p": "¿Qué efecto tiene la contracción lantánida?",
+     "r": "Iguala los tamaños de Zr y Hf."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-21",
+   "nombre": "Ácidos y bases duros y blandos (HSAB)",
+   "resumen": "Principio de Pearson y sus aplicaciones a la geoquímica y a los complejos.",
+   "hechos": [
+    {
+     "texto": "Los ácidos duros son pequeños y poco polarizables.",
+     "preguntas": [
+      "2018-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los ácidos duros prefieren bases duras, y los blandos, bases blandas.",
+     "preguntas": [
+      "2026-030"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación",
+     "puntos": [
+      "Ácidos duros: H⁺, Li⁺, Mg²⁺, Al³⁺, Fe³⁺ y Ti⁴⁺. Bases duras: F⁻, OH⁻, H₂O y NH₃.",
+      "Ácidos blandos: Cu⁺, Ag⁺, Au⁺, Hg²⁺, Cd²⁺ y Pt²⁺. Bases blandas: I⁻, S²⁻, CN⁻, CO y PR₃.",
+      "Intermedios: Fe²⁺, Co²⁺, Ni²⁺, Cu²⁺, Zn²⁺, piridina, Br⁻ y NO₂⁻."
+     ]
+    },
+    {
+     "titulo": "Consecuencias",
+     "puntos": [
+      "El aluminio aparece en la naturaleza como óxido y el mercurio como sulfuro.",
+      "La unión duro-duro es sobre todo electrostática; la blando-blando, covalente.",
+      "El SCN⁻ se une por N a los metales duros y por S a los blandos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo es un ácido duro?",
+     "r": "Pequeño, con carga alta y poco polarizable."
+    },
+    {
+     "p": "¿Qué prefiere Hg²⁺, O²⁻ o S²⁻?",
+     "r": "S²⁻."
+    },
+    {
+     "p": "¿Por qué átomo se une SCN⁻ a un metal blando?",
+     "r": "Por el azufre."
+    },
+    {
+     "p": "¿Qué enlace predomina entre especies blandas?",
+     "r": "El covalente."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-22",
+   "nombre": "Campo cristalino: desdoblamiento, espín y color",
+   "resumen": "Serie espectroquímica, configuraciones de campo fuerte y débil, y energía de estabilización. Es el tema con más peso reciente en Inorgánica.",
+   "hechos": [
+    {
+     "texto": "La serie espectroquímica ordena los ligandos por la intensidad del campo que crean, de menor a mayor.",
+     "preguntas": [
+      "2016-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CO y trifenilfosfina son ligandos de campo fuerte; el sulfuro es de campo débil.",
+     "preguntas": [
+      "2024-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El desdoblamiento crece con la carga del metal y la fuerza del ligando: hexaaquo M²⁺ < hexaaquo M³⁺ < hexaciano M³⁺.",
+     "preguntas": [
+      "2025-071",
+      "2026-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un complejo octaédrico d⁶ de campo fuerte tiene la configuración t₂g⁶ e_g⁰.",
+     "preguntas": [
+      "2026-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ion d⁴ de campo débil tiene 4 electrones desapareados.",
+     "preguntas": [
+      "2021-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fe³⁺, que es d⁵, tiene 5 electrones desapareados. Cu⁺, que es d¹⁰, no tiene ninguno.",
+     "preguntas": [
+      "2026-021",
+      "2023-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Mn²⁺ en el hexaaquo tiene configuración d⁵.",
+     "preguntas": [
+      "2026-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El yoduro, de campo débil, favorece complejos de Co²⁺ de alto espín.",
+     "preguntas": [
+      "2026-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diferencia de estabilización entre campo octaédrico y tetraédrico es máxima en d³ y d⁸.",
+     "preguntas": [
+      "2023-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cu²⁺ tiene una entalpía de hidratación mayor que la esperable por su tamaño.",
+     "preguntas": [
+      "2026-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Zn²⁺ no da complejos coloreados, porque es d¹⁰.",
+     "preguntas": [
+      "2021-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El [CoCl₄]²⁻ y los complejos de cobalto son coloreados; el [ZnCl₄]²⁻ es incoloro.",
+     "preguntas": [
+      "2025-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla de 2016 limita los casos de alto y bajo espín a d⁵ y d⁶ entre las opciones ofrecidas.",
+     "preguntas": [
+      "2016-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cu⁺ y Zn²⁺ son diamagnéticos.",
+     "preguntas": [
+      "2022-014"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas",
+     "puntos": [
+      "En octaedro, alto y bajo espín son distintos para d⁴, d⁵, d⁶ y d⁷. Con bajo espín, d⁴ deja 2 electrones desapareados y d⁵ deja 1.",
+      "Δ tetraédrico es 4/9 del octaédrico: los tetraédricos son casi siempre de alto espín.",
+      "Serie: I⁻ < Br⁻ < S²⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < bipiridina < CN⁻ < CO."
+     ]
+    },
+    {
+     "titulo": "Magnitudes",
+     "puntos": [
+      "Cada electrón en t₂g estabiliza 0,4 Δ y cada electrón en e_g desestabiliza 0,6 Δ.",
+      "Momento magnético de espín: μ = √(n(n + 2)) magnetones de Bohr.",
+      "El efecto Jahn-Teller deforma los octaedros de Cu²⁺ (d⁹) y de d⁴ de alto espín."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué configuración tiene d⁶ de campo fuerte?",
+     "r": "t₂g⁶ e_g⁰."
+    },
+    {
+     "p": "¿Cuántos electrones desapareados tiene Fe³⁺ de alto espín?",
+     "r": "5."
+    },
+    {
+     "p": "¿Por qué Zn²⁺ no da color?",
+     "r": "Porque es d¹⁰."
+    },
+    {
+     "p": "¿En qué configuraciones hay alto y bajo espín en octaedro?",
+     "r": "De d⁴ a d⁷."
+    },
+    {
+     "p": "¿Cuánto vale Δ tetraédrico respecto al octaédrico?",
+     "r": "4/9."
+    },
+    {
+     "p": "¿Qué ligando es de campo más fuerte, I⁻ o CO?",
+     "r": "CO."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-23",
+   "nombre": "Isomería y síntesis de complejos",
+   "resumen": "Isomería geométrica, de enlace y óptica, y uso del efecto trans para preparar un isómero concreto.",
+   "hechos": [
+    {
+     "texto": "El cis-platino es un complejo plano-cuadrado de Pt(II) con dos NH₃ y dos Cl⁻ en cis.",
+     "preguntas": [
+      "2014-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto trans es la influencia de un ligando en la velocidad de sustitución del que tiene enfrente.",
+     "preguntas": [
+      "2017-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El isómero trans se prepara con [Pt(NH₃)₄]²⁺ y 2 equivalentes de HCl.",
+     "preguntas": [
+      "2024-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "[Co(H₂O)₄Cl₂]⁺ presenta isomería cis/trans.",
+     "preguntas": [
+      "2026-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un complejo MA₂B₂ con dos isómeros es plano-cuadrado; si solo hay uno, es tetraédrico.",
+     "preguntas": [
+      "2024-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un complejo plano-cuadrado MA₃B, como [Pd(NH₃)Br₃]⁻, no tiene isómeros geométricos.",
+     "preguntas": [
+      "2021-082"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nitrito puede unirse por N o por O: es isomería de enlace.",
+     "preguntas": [
+      "2022-034",
+      "2026-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diastereoisomería no es una isomería constitucional.",
+     "preguntas": [
+      "2016-001"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tipos",
+     "puntos": [
+      "Constitucional: de enlace, de ionización, de coordinación y de hidratación.",
+      "Estereoisomería: geométrica (cis/trans, fac/mer) y óptica.",
+      "MA₃B₃ octaédrico da fac y mer; [M(en)₃] da dos enantiómeros."
+     ]
+    },
+    {
+     "titulo": "Efecto trans",
+     "puntos": [
+      "Orden: H₂O < NH₃ < Cl⁻ < Br⁻ < I⁻ < PR₃ < CO, CN⁻.",
+      "El cis-platino se prepara desde [PtCl₄]²⁻ con NH₃, porque Cl⁻ dirige más que NH₃.",
+      "El isómero cis es el activo contra tumores: forma aductos con guaninas del ADN."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Desde qué complejo se prepara el cis-platino?",
+     "r": "Desde [PtCl₄]²⁻."
+    },
+    {
+     "p": "¿Desde qué complejo se prepara el trans?",
+     "r": "Desde [Pt(NH₃)₄]²⁺."
+    },
+    {
+     "p": "¿Qué ligando da isomería de enlace?",
+     "r": "El nitrito, por N o por O."
+    },
+    {
+     "p": "¿Tiene isómeros geométricos un MA₂B₂ tetraédrico?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué isómeros da MA₃B₃ octaédrico?",
+     "r": "Fac y mer."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-24",
+   "nombre": "Geometría y número de coordinación de los complejos",
+   "resumen": "Qué geometrías adoptan los iones más comunes y cuáles son posibles con coordinación 6, 7 y 8.",
+   "hechos": [
+    {
+     "texto": "Los complejos ML₆ son octaédricos o de prisma trigonal.",
+     "preguntas": [
+      "2021-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con coordinación 7, la bipirámide trigonal biapicada no tiene importancia química.",
+     "preguntas": [
+      "2018-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con coordinación 8, los poliedros más estables son el antiprisma cuadrado y el dodecaedro triangular. El icosaedro no corresponde.",
+     "preguntas": [
+      "2019-135",
+      "2016-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los complejos de Cr(III) en agua son octaédricos, neutros, catiónicos o aniónicos.",
+     "preguntas": [
+      "2016-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los complejos de Co(III) son la base del conocimiento de los octaédricos. Son cinéticamente estables en agua.",
+     "preguntas": [
+      "2015-001",
+      "2019-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los complejos de Ni(II) son sobre todo octaédricos o plano-cuadrados.",
+     "preguntas": [
+      "2016-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los complejos de Pt(II) son plano-cuadrados y diamagnéticos.",
+     "preguntas": [
+      "2020-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con tiolatos de cisteína, Zn²⁺ es tetraédrico y Cu⁺ lineal.",
+     "preguntas": [
+      "2022-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los mecanismos redox entre complejos son de esfera interna o de esfera externa.",
+     "preguntas": [
+      "2018-058"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Relación con la configuración",
+     "puntos": [
+      "d⁸ de la 2.ª y 3.ª serie (Pd²⁺, Pt²⁺, Au³⁺): plano-cuadrado.",
+      "d¹⁰ (Cu⁺, Ag⁺, Zn²⁺): lineal o tetraédrico, sin preferencia por campo.",
+      "Coordinación 7: bipirámide pentagonal, octaedro monoapicado y prisma trigonal monoapicado."
+     ]
+    },
+    {
+     "titulo": "Reactividad",
+     "puntos": [
+      "Inertes: Cr(III) (d³) y Co(III) de bajo espín (d⁶). Lábiles: la mayoría de los M²⁺ de la primera serie.",
+      "Esfera interna: un ligando puente une los dos metales. Esfera externa: el electrón salta sin puente."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué geometría tiene Pt(II)?",
+     "r": "Plano-cuadrada."
+    },
+    {
+     "p": "¿Qué poliedros son típicos de coordinación 8?",
+     "r": "Antiprisma cuadrado y dodecaedro."
+    },
+    {
+     "p": "¿Qué metales dan complejos inertes?",
+     "r": "Cr(III) y Co(III) de bajo espín."
+    },
+    {
+     "p": "¿Qué distingue la esfera interna?",
+     "r": "El ligando puente."
+    },
+    {
+     "p": "¿Qué geometría prefiere Zn²⁺ con cisteínas?",
+     "r": "Tetraédrica."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-25",
+   "nombre": "Ligandos, quelatos y metales en biología",
+   "resumen": "Tipos de ligandos según su capacidad de dar o aceptar electrones, efecto quelato y metales esenciales.",
+   "hechos": [
+    {
+     "texto": "El EDTA es un ligando hexadentado.",
+     "preguntas": [
+      "2022-100",
+      "2023-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El efecto quelato es un factor entrópico: depende del número y tamaño de los anillos.",
+     "preguntas": [
+      "2016-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CO es buen aceptor π y CN⁻ es buen dador σ.",
+     "preguntas": [
+      "2018-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "PF₃ es dador σ débil y aceptor π fuerte.",
+     "preguntas": [
+      "2024-045"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El nitruro es buen dador σ y π.",
+     "preguntas": [
+      "2025-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El amoníaco disuelve AgCl y Cu(OH)₂ porque forma complejos solubles.",
+     "preguntas": [
+      "2020-132",
+      "2015-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sideróforos forman un complejo soluble de Fe³⁺ que facilita la captación de hierro.",
+     "preguntas": [
+      "2022-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la cobalamina, el cobalto está coordinado por el macrociclo corrina.",
+     "preguntas": [
+      "2025-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cinc es cofactor de la anhidrasa carbónica.",
+     "preguntas": [
+      "2021-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla de 2026 señala el etileno como el ligando con mayor constante para formar compuestos organometálicos.",
+     "preguntas": [
+      "2026-201"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Dadores y aceptores",
+     "puntos": [
+      "Los aceptores π (CO, NO⁺, PF₃, CN⁻) estabilizan estados de oxidación bajos.",
+      "Los dadores π (O²⁻, N³⁻, F⁻) estabilizan estados de oxidación altos.",
+      "El efecto quelato aumenta la entropía porque libera más moléculas de disolvente que las que retiene."
+     ]
+    },
+    {
+     "titulo": "Metales en biomoléculas",
+     "puntos": [
+      "Fe en el hemo y las ferredoxinas, Mg en la clorofila, Mo en la nitrogenasa, Cu en la citocromo oxidasa.",
+      "Los anillos quelato de 5 y 6 miembros son los más estables."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántas posiciones ocupa el EDTA?",
+     "r": "6."
+    },
+    {
+     "p": "¿A qué se debe el efecto quelato?",
+     "r": "Sobre todo a la entropía."
+    },
+    {
+     "p": "¿Qué macrociclo tiene la vitamina B12?",
+     "r": "La corrina."
+    },
+    {
+     "p": "¿Qué metal tiene la anhidrasa carbónica?",
+     "r": "Cinc."
+    },
+    {
+     "p": "¿Qué transporta un sideróforo?",
+     "r": "Fe³⁺."
+    },
+    {
+     "p": "¿Qué ligandos estabilizan estados altos?",
+     "r": "Los dadores π, como O²⁻ y N³⁻."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-26",
+   "nombre": "Organometálicos y regla de los 18 electrones",
+   "resumen": "Contar electrones de valencia, enlaces metal-metal y fragmentos isolobales.",
+   "hechos": [
+    {
+     "texto": "[CpMn(CO)₃] cumple la regla de los 18 electrones.",
+     "preguntas": [
+      "2023-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "[Fe(CO)₆]²⁺ también la cumple: 6 electrones del Fe²⁺ y 12 de los carbonilos.",
+     "preguntas": [
+      "2025-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fe₂(CO)₉ necesita un enlace Fe−Fe para cumplirla.",
+     "preguntas": [
+      "2024-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cr, Mo y W forman carbonilos mononucleares, M(CO)₆.",
+     "preguntas": [
+      "2017-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fragmento Fe(CO)₄ es isolobal con CH₂.",
+     "preguntas": [
+      "2024-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fe(CO)₅ presenta transiciones electrónicas en la región visible.",
+     "preguntas": [
+      "2021-141"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cómo contar",
+     "puntos": [
+      "CO y PR₃ aportan 2 electrones; Cp neutro, 5; un haluro neutro, 1; CO puente, 1 a cada metal.",
+      "Un enlace M−M suma 1 electrón a cada metal.",
+      "Mn₂(CO)₁₀ tiene un enlace Mn−Mn: 7 + 10 + 1 = 18."
+     ]
+    },
+    {
+     "titulo": "Analogía isolobal",
+     "puntos": [
+      "Mn(CO)₅ equivale a CH₃, Fe(CO)₄ a CH₂ y Co(CO)₃ a CH.",
+      "Los d⁸ plano-cuadrados son estables con 16 electrones.",
+      "La retrodonación M→CO debilita el enlace C−O y baja su frecuencia en infrarrojo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántos electrones aporta CO?",
+     "r": "2."
+    },
+    {
+     "p": "¿Con qué es isolobal Fe(CO)₄?",
+     "r": "Con CH₂."
+    },
+    {
+     "p": "¿Cuántos enlaces Fe−Fe tiene Fe₂(CO)₉ según la regla?",
+     "r": "Uno."
+    },
+    {
+     "p": "¿Qué carbonilo forma el cromo?",
+     "r": "Cr(CO)₆."
+    },
+    {
+     "p": "¿Cuántos electrones tienen los d⁸ plano-cuadrados?",
+     "r": "16."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-27",
+   "nombre": "Orbitales moleculares, geometría y simetría de moléculas inorgánicas",
+   "resumen": "Orden de enlace de diatómicas, forma de especies con pares libres y grupos puntuales. Los grupos puntuales se preguntan desde 2021.",
+   "hechos": [
+    {
+     "texto": "NO tiene un orden de enlace de 5/2.",
+     "preguntas": [
+      "2021-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "O₂⁺ tiene orden de enlace 2,5. El superóxido lo tiene mayor que el peróxido.",
+     "preguntas": [
+      "2025-198",
+      "2020-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El C₂⁻ es más estable que el C₂.",
+     "preguntas": [
+      "2024-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se forman tantos orbitales moleculares como orbitales atómicos se combinan.",
+     "preguntas": [
+      "2026-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la teoría de orbitales moleculares, los electrones pertenecen a toda la molécula.",
+     "preguntas": [
+      "2026-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "BrF₃ tiene forma de T.",
+     "preguntas": [
+      "2023-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "ICl₄⁻ es plano-cuadrada.",
+     "preguntas": [
+      "2026-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un elemento de simetría es un punto, una línea o un plano respecto al que se hace una operación.",
+     "preguntas": [
+      "2022-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CS₂ pertenece al grupo D∞ₕ y NHF₂ al grupo Cₛ.",
+     "preguntas": [
+      "2022-030",
+      "2021-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que B₂H₆ sea C₂ᵥ: es D₂ₕ.",
+     "preguntas": [
+      "2025-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una molécula quiral puede tener ejes de rotación propios, pero no ejes impropios. Puede ser C₁.",
+     "preguntas": [
+      "2023-063",
+      "2025-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "NO, O₂ y OF son paramagnéticas.",
+     "preguntas": [
+      "2023-058"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Recuento de pares",
+     "puntos": [
+      "BrF₃: 5 pares, 2 libres. ICl₄⁻: 6 pares, 2 libres. Los pares libres van en posiciones ecuatoriales o en trans.",
+      "SF₄ tiene forma de balancín e I₃⁻ es lineal."
+     ]
+    },
+    {
+     "titulo": "Quiralidad y simetría",
+     "puntos": [
+      "Un plano de simetría es S₁ y un centro de inversión es S₂; ambos impiden la quiralidad.",
+      "Los grupos quirales son C₁, Cₙ, Dₙ, T, O e I."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué forma tiene BrF₃?",
+     "r": "De T."
+    },
+    {
+     "p": "¿A qué grupo puntual pertenece B₂H₆?",
+     "r": "D₂ₕ."
+    },
+    {
+     "p": "¿Qué elemento de simetría excluye la quiralidad?",
+     "r": "Un eje impropio Sₙ, incluidos plano y centro."
+    },
+    {
+     "p": "¿Cuál es el orden de enlace del O₂⁺?",
+     "r": "2,5."
+    },
+    {
+     "p": "¿A qué grupo pertenece CS₂?",
+     "r": "D∞ₕ."
+    },
+    {
+     "p": "¿Qué forma tiene ICl₄⁻?",
+     "r": "Plano-cuadrada."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-28",
+   "nombre": "Espectros electrónicos, términos y configuración",
+   "resumen": "Reglas de selección, términos espectrales y periodicidad.",
+   "hechos": [
+    {
+     "texto": "Regla de selección de espín: solo se permiten transiciones entre niveles de la misma multiplicidad.",
+     "preguntas": [
+      "2025-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla de Laporte: se permiten las transiciones con cambio de paridad.",
+     "preguntas": [
+      "2017-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un término ³D tiene J = 3, 2 y 1 por el acoplamiento Russell-Saunders.",
+     "preguntas": [
+      "2025-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El átomo de carbono, de configuración p², tiene 15 microestados.",
+     "preguntas": [
+      "2023-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La configuración del magnesio es 1s² 2s² 2p⁶ 3s².",
+     "preguntas": [
+      "2026-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El primer potencial de ionización disminuye al bajar en un grupo.",
+     "preguntas": [
+      "2024-183"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Intensidad de las bandas",
+     "puntos": [
+      "Las bandas d-d de los octaedros son débiles: Laporte las prohíbe porque g → g no cambia la paridad.",
+      "En los tetraedros no hay centro de inversión y las bandas son más intensas.",
+      "Las bandas de transferencia de carga están permitidas y son muy intensas."
+     ]
+    },
+    {
+     "titulo": "Términos",
+     "puntos": [
+      "El símbolo es ²ˢ⁺¹L con J entre |L − S| y L + S.",
+      "L = 0, 1, 2, 3 corresponde a S, P, D, F.",
+      "Si la subcapa está menos que medio llena, el J menor es el más estable."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué exige la regla de espín?",
+     "r": "Que no cambie la multiplicidad."
+    },
+    {
+     "p": "¿Qué exige la regla de Laporte?",
+     "r": "Que cambie la paridad."
+    },
+    {
+     "p": "¿Qué valores de J tiene ³D?",
+     "r": "3, 2 y 1."
+    },
+    {
+     "p": "¿Por qué son más intensos los espectros de complejos tetraédricos?",
+     "r": "Porque no tienen centro de inversión."
+    },
+    {
+     "p": "¿Cómo varía la energía de ionización en un grupo?",
+     "r": "Disminuye hacia abajo."
+    }
+   ]
+  },
+  {
+   "id": "quimica_inorganica-29",
+   "nombre": "Aceros y fundiciones: el diagrama hierro-carbono",
+   "resumen": "Fases del sistema hierro-carbono y tipos de acero. Es un bloque pequeño y de definiciones.",
+   "hechos": [
+    {
+     "texto": "El acero al carbono es una aleación intersticial en la que el carbono es el primer elemento de aleación.",
+     "preguntas": [
+      "2019-171",
+      "2023-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carbono es poco soluble en hierro, porque sus tamaños son muy distintos.",
+     "preguntas": [
+      "2017-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fundición de hierro contiene más del 2,14 % de carbono en peso.",
+     "preguntas": [
+      "2018-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La perlita es una mezcla de ferrita y cementita.",
+     "preguntas": [
+      "2026-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La esferoidita tiene partículas de cementita en una matriz de ferrita α.",
+     "preguntas": [
+      "2016-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un acero necesita al menos un 11 % en peso de cromo para ser inoxidable.",
+     "preguntas": [
+      "2019-217"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases",
+     "puntos": [
+      "Ferrita α: hierro cúbico centrado en el cuerpo, disuelve muy poco carbono.",
+      "Austenita γ: hierro cúbico centrado en las caras, disuelve hasta un 2,14 % de carbono.",
+      "Cementita: el compuesto Fe₃C, duro y frágil."
+     ]
+    },
+    {
+     "titulo": "Enfriamiento",
+     "puntos": [
+      "Un enfriamiento lento de la austenita da perlita; uno muy rápido da martensita.",
+      "La martensita es la fase más dura y frágil; el revenido la hace más tenaz.",
+      "El cromo protege al acero porque forma una película pasiva de Cr₂O₃."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué fases forman la perlita?",
+     "r": "Ferrita y cementita."
+    },
+    {
+     "p": "¿Cuánto cromo necesita un acero inoxidable?",
+     "r": "Al menos un 11 %."
+    },
+    {
+     "p": "¿Qué separa a los aceros de las fundiciones?",
+     "r": "El 2,14 % de carbono."
+    },
+    {
+     "p": "¿Qué es la cementita?",
+     "r": "Fe₃C."
+    },
+    {
+     "p": "¿Qué fase da un enfriamiento muy rápido?",
+     "r": "Martensita."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2024-071": "quimica_inorganica-01",
+  "2020-112": "quimica_inorganica-01",
+  "2023-062": "quimica_inorganica-01",
+  "2020-106": "quimica_inorganica-01",
+  "2018-048": "quimica_inorganica-01",
+  "2024-055": "quimica_inorganica-01",
+  "2014-015": "quimica_inorganica-01",
+  "2018-075": "quimica_inorganica-01",
+  "2018-230": "quimica_inorganica-02",
+  "2026-015": "quimica_inorganica-02",
+  "2016-013": "quimica_inorganica-02",
+  "2021-074": "quimica_inorganica-02",
+  "2021-098": "quimica_inorganica-02",
+  "2016-024": "quimica_inorganica-02",
+  "2025-059": "quimica_inorganica-02",
+  "2019-160": "quimica_inorganica-02",
+  "2019-163": "quimica_inorganica-02",
+  "2020-110": "quimica_inorganica-02",
+  "2023-065": "quimica_inorganica-02",
+  "2026-029": "quimica_inorganica-02",
+  "2020-107": "quimica_inorganica-02",
+  "2022-009": "quimica_inorganica-03",
+  "2024-062": "quimica_inorganica-03",
+  "2019-141": "quimica_inorganica-03",
+  "2014-233": "quimica_inorganica-03",
+  "2016-018": "quimica_inorganica-03",
+  "2015-013": "quimica_inorganica-03",
+  "2018-076": "quimica_inorganica-03",
+  "2026-014": "quimica_inorganica-03",
+  "2026-042": "quimica_inorganica-03",
+  "2024-077": "quimica_inorganica-03",
+  "2019-133": "quimica_inorganica-03",
+  "2018-047": "quimica_inorganica-03",
+  "2016-014": "quimica_inorganica-03",
+  "2020-116": "quimica_inorganica-03",
+  "2014-003": "quimica_inorganica-03",
+  "2026-027": "quimica_inorganica-03",
+  "2021-104": "quimica_inorganica-03",
+  "2025-056": "quimica_inorganica-03",
+  "2024-165": "quimica_inorganica-04",
+  "2021-175": "quimica_inorganica-04",
+  "2026-036": "quimica_inorganica-04",
+  "2024-056": "quimica_inorganica-04",
+  "2021-090": "quimica_inorganica-04",
+  "2022-026": "quimica_inorganica-04",
+  "2026-025": "quimica_inorganica-04",
+  "2021-095": "quimica_inorganica-04",
+  "2015-022": "quimica_inorganica-04",
+  "2019-142": "quimica_inorganica-05",
+  "2022-019": "quimica_inorganica-05",
+  "2019-224": "quimica_inorganica-05",
+  "2020-115": "quimica_inorganica-05",
+  "2025-079": "quimica_inorganica-05",
+  "2020-108": "quimica_inorganica-05",
+  "2022-006": "quimica_inorganica-05",
+  "2018-050": "quimica_inorganica-05",
+  "2014-001": "quimica_inorganica-06",
+  "2023-049": "quimica_inorganica-06",
+  "2015-015": "quimica_inorganica-06",
+  "2018-057": "quimica_inorganica-06",
+  "2020-119": "quimica_inorganica-06",
+  "2026-033": "quimica_inorganica-06",
+  "2021-078": "quimica_inorganica-06",
+  "2019-145": "quimica_inorganica-06",
+  "2020-137": "quimica_inorganica-06",
+  "2015-027": "quimica_inorganica-06",
+  "2023-048": "quimica_inorganica-06",
+  "2023-203": "quimica_inorganica-06",
+  "2023-046": "quimica_inorganica-06",
+  "2014-007": "quimica_inorganica-06",
+  "2018-077": "quimica_inorganica-06",
+  "2019-136": "quimica_inorganica-06",
+  "2019-174": "quimica_inorganica-06",
+  "2016-022": "quimica_inorganica-06",
+  "2020-117": "quimica_inorganica-06",
+  "2017-006": "quimica_inorganica-07",
+  "2021-099": "quimica_inorganica-07",
+  "2021-096": "quimica_inorganica-07",
+  "2018-069": "quimica_inorganica-07",
+  "2023-201": "quimica_inorganica-07",
+  "2020-133": "quimica_inorganica-07",
+  "2024-060": "quimica_inorganica-07",
+  "2021-168": "quimica_inorganica-07",
+  "2015-004": "quimica_inorganica-07",
+  "2026-012": "quimica_inorganica-07",
+  "2026-008": "quimica_inorganica-07",
+  "2015-020": "quimica_inorganica-07",
+  "2020-033": "quimica_inorganica-07",
+  "2023-055": "quimica_inorganica-07",
+  "2024-066": "quimica_inorganica-08",
+  "2019-137": "quimica_inorganica-08",
+  "2021-084": "quimica_inorganica-08",
+  "2020-126": "quimica_inorganica-08",
+  "2022-005": "quimica_inorganica-08",
+  "2025-201": "quimica_inorganica-08",
+  "2023-051": "quimica_inorganica-08",
+  "2019-162": "quimica_inorganica-08",
+  "2023-067": "quimica_inorganica-08",
+  "2024-078": "quimica_inorganica-08",
+  "2022-022": "quimica_inorganica-08",
+  "2018-066": "quimica_inorganica-08",
+  "2019-144": "quimica_inorganica-08",
+  "2020-113": "quimica_inorganica-08",
+  "2024-050": "quimica_inorganica-08",
+  "2023-079": "quimica_inorganica-08",
+  "2022-040": "quimica_inorganica-08",
+  "2025-207": "quimica_inorganica-09",
+  "2017-010": "quimica_inorganica-09",
+  "2025-055": "quimica_inorganica-09",
+  "2026-035": "quimica_inorganica-09",
+  "2020-120": "quimica_inorganica-09",
+  "2025-049": "quimica_inorganica-09",
+  "2020-134": "quimica_inorganica-09",
+  "2020-136": "quimica_inorganica-09",
+  "2018-053": "quimica_inorganica-10",
+  "2019-151": "quimica_inorganica-10",
+  "2025-167": "quimica_inorganica-10",
+  "2016-019": "quimica_inorganica-10",
+  "2024-068": "quimica_inorganica-10",
+  "2023-042": "quimica_inorganica-10",
+  "2016-021": "quimica_inorganica-10",
+  "2025-054": "quimica_inorganica-10",
+  "2016-005": "quimica_inorganica-10",
+  "2024-067": "quimica_inorganica-10",
+  "2024-197": "quimica_inorganica-10",
+  "2022-032": "quimica_inorganica-10",
+  "2020-109": "quimica_inorganica-10",
+  "2021-081": "quimica_inorganica-10",
+  "2026-028": "quimica_inorganica-10",
+  "2023-071": "quimica_inorganica-10",
+  "2024-048": "quimica_inorganica-11",
+  "2023-072": "quimica_inorganica-11",
+  "2022-007": "quimica_inorganica-11",
+  "2022-020": "quimica_inorganica-11",
+  "2020-122": "quimica_inorganica-11",
+  "2020-138": "quimica_inorganica-11",
+  "2017-002": "quimica_inorganica-11",
+  "2015-026": "quimica_inorganica-11",
+  "2023-069": "quimica_inorganica-11",
+  "2018-067": "quimica_inorganica-11",
+  "2019-139": "quimica_inorganica-11",
+  "2024-070": "quimica_inorganica-11",
+  "2019-131": "quimica_inorganica-11",
+  "2019-146": "quimica_inorganica-11",
+  "2019-168": "quimica_inorganica-11",
+  "2022-001": "quimica_inorganica-11",
+  "2021-071": "quimica_inorganica-11",
+  "2017-025": "quimica_inorganica-11",
+  "2025-064": "quimica_inorganica-11",
+  "2019-165": "quimica_inorganica-12",
+  "2022-016": "quimica_inorganica-12",
+  "2014-020": "quimica_inorganica-12",
+  "2017-027": "quimica_inorganica-12",
+  "2015-029": "quimica_inorganica-12",
+  "2018-059": "quimica_inorganica-12",
+  "2025-057": "quimica_inorganica-12",
+  "2018-068": "quimica_inorganica-12",
+  "2017-001": "quimica_inorganica-12",
+  "2022-037": "quimica_inorganica-12",
+  "2019-219": "quimica_inorganica-12",
+  "2022-018": "quimica_inorganica-12",
+  "2024-072": "quimica_inorganica-12",
+  "2025-067": "quimica_inorganica-12",
+  "2022-015": "quimica_inorganica-12",
+  "2025-060": "quimica_inorganica-12",
+  "2019-134": "quimica_inorganica-12",
+  "2017-004": "quimica_inorganica-12",
+  "2019-218": "quimica_inorganica-12",
+  "2022-002": "quimica_inorganica-12",
+  "2025-051": "quimica_inorganica-12",
+  "2021-079": "quimica_inorganica-12",
+  "2020-131": "quimica_inorganica-12",
+  "2024-042": "quimica_inorganica-12",
+  "2017-008": "quimica_inorganica-12",
+  "2015-005": "quimica_inorganica-13",
+  "2017-034": "quimica_inorganica-13",
+  "2022-021": "quimica_inorganica-13",
+  "2019-150": "quimica_inorganica-13",
+  "2022-023": "quimica_inorganica-13",
+  "2018-079": "quimica_inorganica-13",
+  "2023-045": "quimica_inorganica-13",
+  "2023-073": "quimica_inorganica-13",
+  "2021-075": "quimica_inorganica-13",
+  "2015-014": "quimica_inorganica-13",
+  "2015-006": "quimica_inorganica-13",
+  "2023-077": "quimica_inorganica-13",
+  "2017-005": "quimica_inorganica-13",
+  "2024-049": "quimica_inorganica-13",
+  "2017-030": "quimica_inorganica-13",
+  "2018-061": "quimica_inorganica-13",
+  "2021-087": "quimica_inorganica-13",
+  "2026-067": "quimica_inorganica-14",
+  "2026-039": "quimica_inorganica-14",
+  "2025-080": "quimica_inorganica-14",
+  "2020-135": "quimica_inorganica-14",
+  "2021-091": "quimica_inorganica-14",
+  "2016-007": "quimica_inorganica-14",
+  "2015-011": "quimica_inorganica-14",
+  "2016-015": "quimica_inorganica-14",
+  "2016-026": "quimica_inorganica-14",
+  "2016-229": "quimica_inorganica-15",
+  "2017-031": "quimica_inorganica-15",
+  "2024-047": "quimica_inorganica-15",
+  "2022-024": "quimica_inorganica-15",
+  "2017-023": "quimica_inorganica-15",
+  "2018-080": "quimica_inorganica-15",
+  "2016-012": "quimica_inorganica-15",
+  "2015-030": "quimica_inorganica-15",
+  "2014-009": "quimica_inorganica-15",
+  "2016-004": "quimica_inorganica-15",
+  "2024-145": "quimica_inorganica-15",
+  "2021-101": "quimica_inorganica-16",
+  "2015-018": "quimica_inorganica-16",
+  "2025-065": "quimica_inorganica-16",
+  "2021-072": "quimica_inorganica-16",
+  "2023-060": "quimica_inorganica-16",
+  "2023-050": "quimica_inorganica-16",
+  "2024-074": "quimica_inorganica-16",
+  "2022-013": "quimica_inorganica-16",
+  "2020-123": "quimica_inorganica-16",
+  "2023-057": "quimica_inorganica-16",
+  "2024-041": "quimica_inorganica-17",
+  "2020-130": "quimica_inorganica-17",
+  "2024-206": "quimica_inorganica-17",
+  "2024-043": "quimica_inorganica-17",
+  "2018-064": "quimica_inorganica-17",
+  "2017-021": "quimica_inorganica-17",
+  "2018-072": "quimica_inorganica-17",
+  "2019-166": "quimica_inorganica-17",
+  "2021-094": "quimica_inorganica-18",
+  "2022-003": "quimica_inorganica-18",
+  "2018-073": "quimica_inorganica-18",
+  "2015-024": "quimica_inorganica-18",
+  "2024-065": "quimica_inorganica-18",
+  "2025-050": "quimica_inorganica-18",
+  "2018-074": "quimica_inorganica-18",
+  "2015-003": "quimica_inorganica-18",
+  "2023-054": "quimica_inorganica-18",
+  "2018-065": "quimica_inorganica-18",
+  "2023-056": "quimica_inorganica-18",
+  "2023-053": "quimica_inorganica-18",
+  "2022-025": "quimica_inorganica-18",
+  "2022-011": "quimica_inorganica-18",
+  "2021-092": "quimica_inorganica-18",
+  "2025-066": "quimica_inorganica-18",
+  "2022-008": "quimica_inorganica-18",
+  "2019-169": "quimica_inorganica-19",
+  "2014-016": "quimica_inorganica-19",
+  "2019-231": "quimica_inorganica-19",
+  "2026-124": "quimica_inorganica-19",
+  "2026-001": "quimica_inorganica-19",
+  "2022-012": "quimica_inorganica-19",
+  "2017-033": "quimica_inorganica-19",
+  "2026-006": "quimica_inorganica-20",
+  "2024-063": "quimica_inorganica-20",
+  "2025-077": "quimica_inorganica-20",
+  "2019-153": "quimica_inorganica-20",
+  "2015-008": "quimica_inorganica-20",
+  "2024-044": "quimica_inorganica-20",
+  "2021-103": "quimica_inorganica-20",
+  "2022-038": "quimica_inorganica-20",
+  "2022-033": "quimica_inorganica-20",
+  "2018-060": "quimica_inorganica-21",
+  "2026-030": "quimica_inorganica-21",
+  "2016-003": "quimica_inorganica-22",
+  "2024-075": "quimica_inorganica-22",
+  "2025-071": "quimica_inorganica-22",
+  "2026-038": "quimica_inorganica-22",
+  "2026-031": "quimica_inorganica-22",
+  "2021-085": "quimica_inorganica-22",
+  "2026-021": "quimica_inorganica-22",
+  "2023-076": "quimica_inorganica-22",
+  "2026-037": "quimica_inorganica-22",
+  "2026-011": "quimica_inorganica-22",
+  "2023-059": "quimica_inorganica-22",
+  "2026-019": "quimica_inorganica-22",
+  "2021-089": "quimica_inorganica-22",
+  "2025-063": "quimica_inorganica-22",
+  "2016-006": "quimica_inorganica-22",
+  "2022-014": "quimica_inorganica-22",
+  "2014-013": "quimica_inorganica-23",
+  "2017-003": "quimica_inorganica-23",
+  "2024-073": "quimica_inorganica-23",
+  "2026-013": "quimica_inorganica-23",
+  "2024-069": "quimica_inorganica-23",
+  "2021-082": "quimica_inorganica-23",
+  "2022-034": "quimica_inorganica-23",
+  "2026-007": "quimica_inorganica-23",
+  "2016-001": "quimica_inorganica-23",
+  "2021-105": "quimica_inorganica-24",
+  "2018-055": "quimica_inorganica-24",
+  "2019-135": "quimica_inorganica-24",
+  "2016-233": "quimica_inorganica-24",
+  "2016-023": "quimica_inorganica-24",
+  "2015-001": "quimica_inorganica-24",
+  "2019-167": "quimica_inorganica-24",
+  "2016-025": "quimica_inorganica-24",
+  "2020-121": "quimica_inorganica-24",
+  "2022-031": "quimica_inorganica-24",
+  "2018-058": "quimica_inorganica-24",
+  "2022-100": "quimica_inorganica-25",
+  "2023-028": "quimica_inorganica-25",
+  "2016-008": "quimica_inorganica-25",
+  "2018-070": "quimica_inorganica-25",
+  "2024-045": "quimica_inorganica-25",
+  "2025-052": "quimica_inorganica-25",
+  "2020-132": "quimica_inorganica-25",
+  "2015-039": "quimica_inorganica-25",
+  "2022-039": "quimica_inorganica-25",
+  "2025-072": "quimica_inorganica-25",
+  "2021-026": "quimica_inorganica-25",
+  "2026-201": "quimica_inorganica-25",
+  "2023-066": "quimica_inorganica-26",
+  "2025-062": "quimica_inorganica-26",
+  "2024-064": "quimica_inorganica-26",
+  "2017-015": "quimica_inorganica-26",
+  "2024-079": "quimica_inorganica-26",
+  "2021-141": "quimica_inorganica-26",
+  "2021-150": "quimica_inorganica-27",
+  "2025-198": "quimica_inorganica-27",
+  "2020-111": "quimica_inorganica-27",
+  "2024-174": "quimica_inorganica-27",
+  "2026-152": "quimica_inorganica-27",
+  "2026-132": "quimica_inorganica-27",
+  "2023-043": "quimica_inorganica-27",
+  "2026-209": "quimica_inorganica-27",
+  "2022-068": "quimica_inorganica-27",
+  "2022-030": "quimica_inorganica-27",
+  "2021-073": "quimica_inorganica-27",
+  "2025-053": "quimica_inorganica-27",
+  "2023-063": "quimica_inorganica-27",
+  "2025-058": "quimica_inorganica-27",
+  "2023-058": "quimica_inorganica-27",
+  "2025-061": "quimica_inorganica-28",
+  "2017-228": "quimica_inorganica-28",
+  "2025-173": "quimica_inorganica-28",
+  "2023-041": "quimica_inorganica-28",
+  "2026-150": "quimica_inorganica-28",
+  "2024-183": "quimica_inorganica-28",
+  "2019-171": "quimica_inorganica-29",
+  "2023-064": "quimica_inorganica-29",
+  "2017-009": "quimica_inorganica-29",
+  "2018-054": "quimica_inorganica-29",
+  "2026-032": "quimica_inorganica-29",
+  "2016-011": "quimica_inorganica-29",
+  "2019-217": "quimica_inorganica-29"
+ }
+}

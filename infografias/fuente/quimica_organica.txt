@@ -1,0 +1,448 @@
+@quimica_organica-01|Causa|Efecto|Especie estabilizada|Rasgo
+a1=Electrones π deslocalizados; a2=Enlaces C−H vecinos; a3=Átomos electronegativos; a4=Hibridación sp²; a5=Carácter s alto
+b1=Resonancia; b2=Hiperconjugación; b3=Efecto inductivo
+c1=Catión alilo; c2=Carboxilato; c3=Alquenos sustituidos; c4=Carbocatión; c5=Acetileno
+d1=Plano trigonal; d2=C−H más ácido
+a1>b1 producen 4; a2>b2 producen 6; a3>b3 producen 7; a4>c4 está en 3; a5>c5 se da en 14
+b1>c1 estabiliza al 5; b1>c2 estabiliza al 7; b3>c2 ayuda al 7; b2>c3 estabiliza a 6
+c4>d1 es 3; c5>d2 tiene 14
+T Hibridación del carbono|Ejemplo|Longitud C−C
+r sp³|Etano|1,54 Å|15
+r sp²|Etileno|1,34 Å|1,15
+r sp|Acetileno|1,20 Å|14,15
+@quimica_organica-02|Estructura|Magnitud|Tendencia|Ejemplo
+a1=Más masa; a2=Más ramificación; a3=Enlaces de hidrógeno; a4=Alta simetría; a5=Triple enlace
+b1=Punto de ebullición; b2=Punto de fusión; b3=Grado de insaturación
+c1=Sube; c2=Baja; c3=Suma 2
+d1=Yodometano sobre clorometano; d2=Etanamida; d3=Neopentano; d4=CₙH₂ₙ₋₆ con dos
+a1>b1 influye en el 12; a2>b1 influye en el 12; a3>b1 influyen en el 3; a4>b2 influye en el 13; a5>b3 aumenta el 11
+b1>c1 con masa y puentes de H 3,12; b1>c2 al ramificar 12; b2>c1 con simetría 13; b3>c3 por cada uno 11
+c1>d1 explica el orden 4,12; c1>d2 explica el valor de 3; c1>d3 explica el valor de 13; c3>d4 lleva a 7
+T Densidad frente al agua|Ejemplos
+r Mayor|CH₂Cl₂, CHCl₃, CCl₄|5,14
+r Menor|Éter, hexano, tolueno|14
+@quimica_organica-03|Grupo|Prioridad|Como sustituyente|Ejemplo
+a1=Ácido carboxílico; a2=Éster; a3=Amida; a4=Nitrilo; a5=Tiol; a6=Nitro
+b1=La más alta; b2=Sobre nitrilo y carbonilos; b3=Sobre aldehído y cetona; b4=Siempre prefijo
+c1=Metoxicarbonil; c2=Ciano; c3=Sulfanil
+d1=−COOCH₃; d2=−SH; d3=−CN
+a1>b1 tiene 2; a2>b2 tiene 3; a3>b2 tiene 3; a4>b3 tiene 4; a6>b4 se nombra 10
+a2>c1 metílico pasa a 5; a4>c2 pasa a 11; a5>c3 pasa a 5
+c1>d1 nombra a 5; c2>d3 nombra a 11; c3>d2 nombra a 5
+T Prefijo de cada grupo|Prefijo
+r −OH|Hidroxi|11
+r −SH|Sulfanil|5
+r C=O|Oxo|11
+r −CN|Ciano|11
+@quimica_organica-04|Relación|Condición|Ejemplo|Consecuencia
+a1=Enantiómeros; a2=Diastereómeros; a3=Forma meso; a4=Isómeros constitucionales
+b1=Imágenes especulares; b2=No son imágenes especulares; b3=Centros con plano interno; b4=Distinta conectividad
+c1=(2R,3R) y (2S,3S); c2=(2R,3R) y (2R,3S); c3=cis-1,2-dibromociclobutano
+d1=Giran la luz en sentidos opuestos; d2=Propiedades físicas distintas; d3=Molécula aquiral
+a1>b1 son 1,6; a2>b2 son 5; a3>b3 tiene 7; a4>b4 tienen 13
+b1>c1 como 6; b2>c2 como 5; b3>c3 como 7
+c1>d1 tienen 4; c2>d2 tienen 5; c3>d3 es 7
+T Número de estereoisómeros|Centros|Total
+r 2-bromo-3-clorobutano|2|4|9
+r 1,2-diclorociclopropano|2, con forma meso|3|10
+r Aldohexosa|4|16|11
+@quimica_organica-05|Partida|Herramienta|Intermedio|Resultado
+a1=Racemato; a2=Sustrato aquiral; a3=Butano
+b1=Reactivo quiral puro; b2=Fase estacionaria quiral; b3=Catalizador quiral; b4=Bromación en C2
+c1=Par de diastereómeros; c2=Cristalización
+d1=Enantiómeros separados; d2=Producto ópticamente activo; d3=Racemato nuevo
+a1>b1 se trata con 2,3; a1>b2 se pasa por 9; a2>b3 reacciona con 4; a3>b4 sufre 6
+b1>c1 da 3; c1>c2 se separa por 7; b2>d1 da 9; b3>d2 da 4; b4>d3 da 6
+c2>d1 da 7
+T Selectividad|Qué significa
+r Estereoselectiva|Prefiere un estereoisómero|5,10
+r Estereoespecífica|El reactivo decide la configuración del producto|10
+@quimica_organica-06|Molécula|Conformación|Posición de los grupos|Razón
+a1=Etano; a2=Butano; a3=trans-1-cloro-3-etilciclohexano; a4=β-D-glucopiranosa; a5=terc-butilciclohexano
+b1=Alternada; b2=Anti; b3=Silla
+c1=Uno axial y otro ecuatorial; c2=Todos ecuatoriales; c3=terc-Butilo ecuatorial
+d1=Menor energía; d2=Etilo más voluminoso; d3=Fija la silla
+a1>b1 prefiere la 7; a2>b2 prefiere la 8; a3>c1 tiene 6,10; a4>c2 tiene 5; a5>c3 lleva el 11
+b1>d1 tiene 7; b2>d1 tiene 8; b3>c2 permite 5; c1>d2 en ecuatorial el 6
+c3>d3 por eso 11
+T Ciclohexanos disustituidos|Dos ecuatoriales posibles|Siempre axial y ecuatorial
+r 1,2|Trans|Cis|9,10
+r 1,3|Cis|Trans|9,10
+r 1,4|Trans|Cis|9,10
+@quimica_organica-07|Par|Proceso|Rasgo|Resultado
+a1=Ceto y enol; a2=Imina y enamina; a3=Anómeros α y β; a4=Formas resonantes
+b1=Tautomería; b2=Mutarrotación; b3=Solo se mueven electrones
+c1=Migra un protón; c2=Forma abierta; c3=Catálisis ácida o básica
+d1=Isómeros constitucionales; d2=Cambia la rotación óptica; d3=No existen por separado
+a1>b1 se relacionan por 1; a2>b1 se relacionan por 8; a3>b2 se equilibran por 4; a4>b3 en ellas 7
+b1>c1 implica que 2; b2>c2 pasa por la 9; b1>c3 se acelera con 6; b2>d2 se nota porque 4
+c1>d1 da 2; b3>d3 por eso 7
+T Tautómeros y formas resonantes|Se mueven|¿Existen por separado?
+r Tautómeros|Un átomo y electrones|Sí|2,7
+r Formas resonantes|Solo electrones|No|3,7
+@quimica_organica-08|Especie|Electrones π|Clase|Regla
+a1=Catión ciclopropenilo; a2=Catión ciclopentadienilo; a3=Anión ciclopentadienilo; a4=Catión tropilio; a5=Ciclooctatetraeno
+b1=2 electrones; b2=4 electrones; b3=6 electrones; b4=Sin planaridad
+c1=Aromático; c2=Antiaromático; c3=No aromático
+d1=4n + 2 en anillo plano; d2=4n en anillo plano
+a1>b1 tiene 1; a2>b2 tiene 2; a3>b3 tiene 10; a4>b3 tiene 10; a5>b4 está 9
+b1>c1 lo hacen 1,4; b2>c2 lo hacen 2; b3>c1 lo hacen 10; b4>c3 lo hace 9
+c1>d1 cumple 7; c2>d2 cumple 8
+T Iones cíclicos|Electrones π|Clase
+r Ciclopropenilo, catión|2|Aromático|1
+r Ciclopentadienilo, catión|4|Antiaromático|2
+r Ciclopentadienilo, anión|6|Aromático|10
+@quimica_organica-09|Compuesto|Efecto|Consecuencia|Aplicación
+a1=Fenol; a2=4-Nitrofenol; a3=Trifluoroetanol; a4=Anilina; a5=Ácido benzoico
+b1=Resonancia del anión; b2=Grupo que retira electrones; b3=Par del N deslocalizado
+c1=Más ácido; c2=Menos básico; c3=Más ácido que el ácido carbónico
+d1=Se disuelve en bicarbonato
+a1>b1 se explica por 1; a2>b2 lleva un 3,18; a3>b2 lleva 4,18; a4>b3 tiene su 19; a5>c3 es 7
+b1>c1 lo hace 1; b2>c1 lo hace 18; b3>c2 lo hace 10,19
+c3>d1 por eso 8
+T pKa orientativos|pKa
+r Ácido carboxílico|5|16
+r Fenol|10|16
+r Alcohol|16-18|16
+r Alquino terminal|25|16
+@quimica_organica-10|Factor|Etapa|Consecuencia|Ejemplo
+a1=Sustrato primario; a2=Buen nucleófilo; a3=Buen grupo saliente
+b1=Ataque por detrás; b2=Etapa única concertada; b3=Yoduro
+c1=Inversión; c2=Segundo orden
+d1=cis pasa a trans en el ciclohexano; d2=(R)-2-clorobutano con cianuro; d3=Sin intermedios
+a1>b1 permite el 3,11; a2>b1 realiza el 2; a3>b3 es el 4; a3>b2 sale en la 2; a2>b2 participa en la 10
+b1>c1 causa 1,2; b2>c2 da cinética de 10; b2>d3 transcurre 9
+c1>d1 hace que 5; c1>d2 se ve en 6
+T SN2 y SN1|SN2|SN1
+r Etapas|Una|Dos o más|9
+r Configuración|Inversión|Racemización, a menudo parcial|1,6
+r Mejor sustrato|Metilo y primario|Terciario|3,11
+@quimica_organica-11|Sustrato|Paso|Intermedio|Resultado
+a1=Haluro terciario; a2=Bromuro de difenilmetilo; a3=2-Bromo-3,3-dimetilbutano; a4=3-Yodo-2-metilhexano
+b1=Disociación lenta de C−X; b2=Migración de metilo; b3=Migración de hidruro
+c1=Carbocatión plano; c2=Catión terciario
+d1=Racemización parcial; d2=Primer orden; d3=Producto transpuesto
+a1>b1 sufre la 1,9; a2>b1 sufre muy rápido la 4; a3>b2 sufre 5; a4>b3 sufre 6
+b1>c1 forma un 1; b2>c2 forma un 5,11; b3>c2 forma un 6,11
+c1>d1 explica la 3,12; b1>d2 da cinética de 2; c2>d3 da el 5
+T Factores que favorecen cada vía|SN1|SN2
+r Sustrato|Terciario|Primario|9,10
+r Disolvente|Polar prótico|—|9
+r Nucleófilo|Débil|—|9
+@quimica_organica-12|Nucleófilo|Con|Tipo de paso|Producto
+a1=Azida; a2=Tiolato; a3=Sulfuro; a4=Trifenilfosfina
+b1=DMF; b2=Haluro de alquilo; b3=Tosilato
+c1=Aprótico: anión libre; c2=SN2; c3=Buen grupo saliente
+d1=Sulfuro orgánico; d2=Sal de sulfonio; d3=Sal de fosfonio
+a1>b1 reacciona mejor en 4; a2>b2 ataca al 7; a3>b2 ataca al 6; a4>b2 ataca al 8
+b1>c1 es disolvente 4,10; b3>c3 contiene un 5; c1>c2 acelera la 10; b2>c2 sufre 7
+a2>d1 da 7; a3>d2 da 6; a4>d3 da 8
+T Disolventes|Tipo
+r DMSO y acetonitrilo|Polar aprótico|3
+r DMF|Polar aprótico|4
+r Agua y alcoholes|Polar prótico|13
+@quimica_organica-13|Base o grupo|Mecanismo|Requisito|Producto
+a1=terc-Butóxido; a2=Metóxido o etóxido; a3=Amonio cuaternario; a4=Medio ácido
+b1=E2; b2=E1
+c1=H y grupo saliente antiperiplanares; c2=Carbocatión; c3=Base voluminosa
+d1=Alqueno de Hofmann; d2=Alqueno de Zaitsev; d3=Transposiciones
+a1>b1 provoca 2; a2>b1 provocan 1,4; a3>b1 sale en la 11; a4>b2 favorece la 12
+b1>c1 exige 6,17; b2>c2 pasa por un 9; a1>c3 es una 3
+c3>d1 lleva al 3; a2>d2 llevan al 4,5; a3>d1 lleva al 10; c2>d3 permite 9
+T Base y regioselectividad|Regla|Ejemplo
+r terc-Butóxido|Hofmann|1-Buteno desde 1-bromobutano|3
+r Metóxido o etóxido|Zaitsev|2-Metil-2-buteno|4
+@quimica_organica-14|Reactivo|Condición|Intermedio|Resultado
+a1=Cl₂; a2=Br₂; a3=HBr; a4=NBS
+b1=Luz ultravioleta; b2=Peróxidos; b3=Estado de transición tardío
+c1=Radical alquilo; c2=Radical alílico; c3=Radical más estable
+d1=Mezcla poco selectiva; d2=Producto anti-Markovnikov; d3=Bromuro alílico; d4=Ataque selectivo
+a1>b1 reacciona con 4; a2>b3 tiene un 11; a3>b2 necesita 5; a4>c2 forma el 7
+b1>c1 genera un 8; b3>c3 favorece el 11; b2>c1 genera un 5
+c1>d1 con cloro da 3; c3>d4 da un 2; c2>d3 da un 7; b2>d2 llevan al 5,6
+T Halogenación de alcanos|Selectividad|Causa
+r Cloro|Baja|—|3
+r Bromo|Alta|Postulado de Hammond|2,10
+@quimica_organica-15|Reactivo|Intermedio|Selectividad|Producto
+a1=HX; a2=H₂O en ácido; a3=Br₂; a4=Br₂ en agua; a5=Hg(OAc)₂ y etanol
+b1=Carbocatión; b2=Ion bromonio; b3=Ion mercurinio
+c1=Markovnikov; c2=Adición anti; c3=Posible transposición
+d1=Alcohol; d2=Dibromuro; d3=Halohidrina trans; d4=Éter
+a1>b1 forma 14; a2>b1 forma 14; a3>b2 forma 15; a4>b2 forma 7,15; a5>b3 forma 16
+b1>c1 sigue 1,14; b1>c3 permite 3,14; b2>c2 obliga a 5,15; b3>c1 sigue 16
+c1>d1 con agua da 2; c2>d2 con bromo da 5; c2>d3 con agua da 7; b3>d4 con etanol y NaBH₄ da 12
+T Alqueno simétrico con Br₂|Producto
+r trans|Meso|6,17
+r cis|Racemato|17
+@quimica_organica-16|Reactivo|Producto|Estereoquímica|Paso siguiente
+a1=OsO₄; a2=mCPBA; a3=BH₃ y H₂O₂; a4=O₃ y Me₂S; a5=Carbeno
+b1=Diol sin; b2=Epóxido; b3=Alcohol; b4=Aldehídos y cetonas; b5=Ciclopropano
+c1=Adición sin; c2=Conserva la geometría; c3=Anti-Markovnikov
+d1=HIO₄ da dos carbonilos; d2=Agua ácida da diol anti; d3=PCC da el carbonilo
+a1>b1 da un 3; a2>b2 da un 6; a3>b3 da un 1; a4>b4 da 8,16; a5>b5 da un 11
+b1>c1 se forma por 14; b2>c2 y además 6; b3>c3 es 1; b3>c1 se forma por 15
+b1>d1 después 10; b2>d2 después 7; b3>d3 después 12
+T Dioles a partir de alquenos|Adición|Reactivo
+r Diol sin|Sin|OsO₄|3,14
+r Diol anti|Anti|mCPBA y agua ácida|7,14
+@quimica_organica-17|Reactivo|Actúa sobre|Intermedio|Producto
+a1=H₂ con Lindlar; a2=Na en NH₃; a3=Hg²⁺ y ácido; a4=NaNH₂; a5=Exceso de HCl
+b1=Alquino interno; b2=Alquino terminal
+c1=Enol; c2=Acetiluro; c3=Haluro de vinilo
+d1=Alqueno cis; d2=Alqueno trans; d3=Metilcetona; d4=Alquino más largo; d5=Dihaluro geminal
+a1>b1 reduce al 1; a2>b1 reduce al 2; a3>b2 hidrata al 3; a4>b2 desprotona al 14; a5>b2 se adiciona dos veces al 5
+b2>c1 con agua da un 13; b2>c2 con base da un 14; b2>c3 con 1 mol de HX da un 4
+a1>d1 da el 1; a2>d2 da el 2; c1>d3 pasa a 3,13; c2>d4 con haluro primario da un 7,15; c3>d5 con más HX da un 5
+T Reducción de alquinos|Producto
+r H₂ con Lindlar|Alqueno cis|1
+r Na en NH₃ líquido|Alqueno trans|2
+@quimica_organica-18|Sustrato|Reacción|Clase|Producto
+a1=Butadieno y eteno; a2=Ciclopentadieno; a3=Dieno no conjugado; a4=Éter alil vinílico; a5=2,4,6-Octatrieno; a6=Butadieno y Br₂
+b1=Diels-Alder; b2=Cope; b3=Claisen; b4=Electrociclación; b5=Adición conjugada
+c1=Cicloadición [4+2]; c2=[3,3]-sigmatrópica; c3=Disrotatoria térmica
+d1=Ciclohexeno; d2=4-Pentenal; d3=cis-Dimetilciclohexadieno; d4=Productos 1,2 y 1,4
+a1>b1 dan 2; a2>b1 dimeriza por 3; a3>b2 sufre 7; a4>b3 sufre 8; a5>b4 sufre 9; a6>b5 sufre 6
+b1>c1 es una 1; b2>c2 es 7; b3>c2 es 8; b4>c3 con seis electrones es 13
+c1>d1 forma un 2; b3>d2 da 8; c3>d3 da 9; b5>d4 da 6
+T Control de la adición a dienos|Producto|Temperatura
+r Cinético|1,2|Baja|12
+r Termodinámico|1,4|Alta|12
+@quimica_organica-19|Sustrato|Oxidante o reactivo|Condición|Producto
+a1=Alcohol primario; a2=Fenol; a3=Tiol; a4=Pinacol; a5=Fenóxido
+b1=PCC; b2=Dicromato; b3=Swern, con DMSO; b4=Ácido crómico; b5=Yodo; b6=Ácido sulfúrico; b7=CO₂ a presión
+c1=Medio anhidro; c2=Medio acuoso ácido
+d1=Aldehído; d2=Ácido carboxílico; d3=Quinona; d4=Disulfuro; d5=Pinacolona; d6=Ácido salicílico
+a1>b1 se trata con 2; a1>b2 se trata con 3; a1>b3 se trata con 4; a2>b4 se trata con 5; a3>b5 se trata con 7; a4>b6 se calienta con 6; a5>b7 reacciona con 8
+b1>c1 trabaja en 11; b3>c1 trabaja en 11; b2>c2 trabaja en 3
+c1>d1 se detiene en el 2,11; c2>d2 llega al 3; b4>d3 da 5; b5>d4 da 7; b6>d5 da 6; b7>d6 da 8
+T Oxidación de alcoholes|PCC o Swern|Dicromato ácido
+r Primario|Aldehído|Ácido carboxílico|2,3,4
+r Secundario|Cetona|Cetona|10
+r Terciario|—|—|10
+@quimica_organica-20|Partida|Condición|Punto de ataque|Producto
+a1=Alcóxido; a2=Epóxido; a3=Halohidrina
+b1=Haluro primario; b2=Medio básico; b3=Medio ácido; b4=Base
+c1=SN2; c2=Carbono menos sustituido; c3=Carbono más sustituido
+d1=Éter; d2=Producto anti; d3=Epóxido
+a1>b1 ataca al 1; a2>b2 se abre en 6; a2>b3 se abre en 7; a3>b4 se trata con 5
+b1>c1 permite la 1; b2>c2 dirige al 6; b3>c3 dirige al 7,16
+c1>d1 da el 1; c2>d2 da el 8; b4>d3 da el 5
+T Apertura de epóxidos|Entra por|Ejemplo
+r Medio básico|El carbono menos sustituido|Metóxido de sodio|6
+r Medio ácido|El carbono más sustituido|Metanol en ácido|7
+@quimica_organica-21|Reactivo|Electrófilo|Intermedio|Producto
+a1=Grignard; a2=Cuprato de Gilman
+b1=Formaldehído; b2=Cetona; b3=Éster; b4=Óxido de etileno; b5=CO₂; b6=Nitrilo; b7=Enona
+c1=Alcóxido; c2=Cetona intermedia; c3=Enolato
+d1=Alcohol primario; d2=Alcohol terciario; d3=Ácido carboxílico; d4=Cetona
+a1>b1 ataca al 4; a1>b2 ataca a la 2; a1>b3 ataca dos veces al 5; a1>b4 abre el 7; a1>b5 ataca al 8; a1>b6 ataca al 12; a2>b7 da adición 1,4 a la 15
+b3>c2 pasa por una 5; b2>c1 pasa a 11; b7>c3 pasa a 15
+b1>d1 da 4; b4>d1 da 7; c1>d2 da 2; c2>d2 reacciona otra vez y da 5; b5>d3 da 8; b6>d4 da 12; c3>d4 da otra 15
+T Producto de un Grignard|Alcohol que da
+r Formaldehído|Primario|4
+r Aldehído|Secundario|3
+r Cetona|Terciario|2
+r Éster|Terciario, con dos grupos iguales|5
+@quimica_organica-22|Reactivos|Electrófilo|Producto|Problema o uso
+a1=HNO₃ y H₂SO₄; a2=R−X y AlCl₃; a3=RCOCl y AlCl₃; a4=Br₂ y FeBr₃
+b1=Catión nitronio; b2=Carbocatión; b3=Catión acilo; b4=Bromo activado
+c1=Nitroareno; c2=Alquilbenceno; c3=Aril cetona; c4=Bromobenceno
+d1=Transposición y polialquilación; d2=Reducción a alquilo primario
+a1>b1 generan 4; a2>b2 generan 16; a3>b3 generan 7; a4>b4 generan 14
+b1>c1 da 4; b2>c2 da 5; b3>c3 da 7; b4>c4 da 3
+c2>d1 sufre 6,16; c3>d2 permite la 8
+T Friedel-Crafts|Transposición|Polisustitución
+r Alquilación|Sí|Sí|6,16
+r Acilación|—|No|17
+@quimica_organica-23|Grupo|Efecto sobre el anillo|Orientación|Ejemplo
+a1=−OH y −OR; a2=Metilo; a3=Halógenos; a4=−NO₂ y −COOH; a5=−CF₃
+b1=Activante; b2=Desactivante
+c1=Orto y para; c2=Meta
+d1=4-Cloroanilina desde clorobenceno; d2=1,3-Dinitrobenceno; d3=Ácido 3-nitrobenzoico
+a1>b1 es 1; a2>b1 es 2; a3>b2 es 4; a4>b2 es 17; a5>b2 es 2,17
+a1>c1 dirige a 1; a2>c1 dirige a 2; a3>c1 dirige a 4; b2>c2 salvo en halógenos dirige a 17
+c1>d1 explica la 10; c2>d2 explica el 3; c2>d3 explica el 8
+T Sustituyentes del benceno|Reactividad|Posición
+r −OH, −OR, −NR₂|Activan mucho|Orto y para|1,16
+r Alquilo|Activa poco|Orto y para|2,16
+r Halógeno|Desactiva|Orto y para|4
+r −NO₂, −COOH, −CF₃|Desactivan|Meta|3,17
+@quimica_organica-24|Partida|Reactivo|Reacción|Producto
+a1=Sal de diazonio; a2=Haluro de arilo; a3=Anilina
+b1=Sales de Cu(I); b2=Tetrafluoroborato; b3=H₃PO₂; b4=Agua caliente; b5=Fenol; b6=NaNH₂; b7=Ácido nitroso
+c1=Sandmeyer; c2=Schiemann; c3=Bencino
+d1=ArCl, ArBr, ArCN; d2=ArF; d3=ArH; d4=Fenol obtenido; d5=Colorante azoico; d6=Mezcla de anilinas
+a1>b1 reacciona con 3; a1>b2 forma 4; a1>b3 reacciona con 5; a1>b4 reacciona con 2; a1>b5 se acopla con 6; a2>b6 reacciona con 8; a3>b7 da diazonio con 1
+b1>c1 es la 3; b2>c2 es la 4; b6>c3 forma 8
+c1>d1 da 12; c2>d2 da 4; b3>d3 da 5; b4>d4 da 2; b5>d5 da 6; c3>d6 da 9,13
+T Del diazonio a cada producto|Reactivo
+r Cloruro, bromuro o nitrilo de arilo|Sales de Cu(I)|3,12
+r Fluoruro de arilo|Reacción de Schiemann|4
+r Fenol|Agua caliente|2
+r Areno sin N|Ácido hipofosforoso|5
+@quimica_organica-25|Nucleófilo|Intermedio|Producto|Utilidad
+a1=HCN; a2=Alcohol; a3=Agua; a4=NH₃ y cianuro
+b1=Alcóxido con ciano; b2=Hemiacetal; b3=Hidrato; b4=Aminonitrilo
+c1=Cianohidrina; c2=Acetal; c3=α-Aminoácido
+d1=Protección frente a bases; d2=Se deshace en ácido
+a1>b1 forma un 3; a2>b2 forma un 4; a3>b3 forma un 7; a4>b4 forma un 8
+b1>c1 da la 3; b2>c2 con más alcohol da un 4; b4>c3 se hidroliza a 8
+c2>d1 sirve de 5,11; c2>d2 por eso 5
+T Acetales|Medio ácido|Medio básico
+r Agua|Se hidrolizan|Estables|5
+r Organolíticos|—|Estables|5
+@quimica_organica-26|Reactivo de nitrógeno|Intermedio|Producto|Uso
+a1=Amina primaria; a2=Amina secundaria; a3=Hidroxilamina; a4=Hidracina
+b1=Hemiaminal
+c1=Imina; c2=Enamina; c3=Oxima; c4=Hidrazona
+d1=Aminación reductora; d2=Alquilación α sin exceso; d3=Transposición de Beckmann
+a1>b1 pasa por un 2; a1>c1 da 1; a2>c2 da 3; a3>c3 da 5; a4>c4 da 6
+b1>c1 pierde agua y da 2; c1>d1 se reduce en la 7,8; c2>d2 permite la 4,13
+c3>d3 es la partida de la 15
+T Derivados del carbonilo|Reactivo|Producto
+r Con R−NH₂|Amina primaria|Imina|1
+r Con R₂NH|Amina secundaria|Enamina|3
+r Con NH₂OH|Hidroxilamina|Oxima|5
+@quimica_organica-27|Reactivo|Reacción|Medio o intermedio|Producto
+a1=Iluro de fósforo; a2=Perácido; a3=Hidracina y KOH; a4=Zn(Hg) y HCl
+b1=Wittig; b2=Baeyer-Villiger; b3=Wolff-Kishner; b4=Clemmensen
+c1=Betaína; c2=Medio básico; c3=Medio ácido
+d1=Alqueno; d2=Éster o lactona; d3=CH₂
+a1>b1 participa en 1; a2>b2 participa en 5; a3>b3 participan en 7; a4>b4 participan en 8
+b1>c1 pasa por la 2; b3>c2 trabaja en 7; b4>c3 trabaja en 8
+c1>d1 se descompone en 1; b2>d2 da un 5,6; c2>d3 lleva a 7; c3>d3 lleva a 8
+T Desoxigenación de C=O|Reactivos|Medio
+r Wolff-Kishner|Hidracina y KOH|Básico|7
+r Clemmensen|Zn(Hg) y HCl|Ácido|8
+@quimica_organica-28|Reductor|Sustrato|Selectividad|Producto
+a1=LiAlH₄; a2=NaBH₄; a3=DIBAL; a4=Li en NH₃
+b1=Ácido carboxílico; b2=Cetona o aldehído; b3=Nitrilo; b4=Indol; b5=Amida
+c1=No toca éster ni alqueno; c2=Se detiene en el aldehído
+d1=Alcohol primario; d2=Alcohol; d3=Aldehído; d4=4,7-Dihidroindol; d5=Amina
+a1>b1 reduce al 1; a1>b5 reduce la 11; a2>b2 reduce 3; a3>b3 reduce al 6; a4>b4 reduce al 9; a2>c1 en general 3,5; a3>c2 en frío 12
+b1>d1 da 1; b5>d5 da 11; b2>d2 da 3; b3>d3 con DIBAL da 6; b4>d4 da 9
+c2>d3 por eso da 6
+T Hidruros|Aldehídos y cetonas|Ésteres y ácidos
+r NaBH₄|Sí|No|3,5
+r LiAlH₄|Sí|Sí|1,10
+@quimica_organica-29|Sustrato|Condición|Reacción|Producto
+a1=Aldehído con H en α; a2=Aldehído sin H en α; a3=Metilcetona; a4=Ácido carboxílico; a5=Cetona y aldehído aromático
+b1=Base y calor; b2=Base concentrada; b3=Halógeno en base; b4=Br₂ y fósforo
+c1=Condensación aldólica; c2=Cannizzaro; c3=Haloformo; c4=Hell-Volhard-Zelinsky; c5=Claisen-Schmidt
+d1=Enal o enona; d2=Carboxilato y alcohol; d3=Haloformo y carboxilato; d4=α-Bromoácido
+a1>b1 reacciona con 4; a2>b2 reacciona con 13; a3>b3 reacciona con 12; a4>b4 reacciona con 14; a5>c5 dan la 6
+b1>c1 produce la 1; b2>c2 produce la 13; b3>c3 produce la 12; b4>c4 es la 14
+c1>d1 da 1; c2>d2 da 13; c3>d3 da 16; c4>d4 da 14; c5>d1 da 6
+T Halogenación en α|Resultado
+r En ácido|Un solo halógeno|11
+r En base|Halogenación múltiple|10
+@quimica_organica-30|Partida|Reacción|Etapa clave|Producto
+a1=Éster con H en α; a2=Éster malónico; a3=Acetoacetato; a4=Enolato y enona; a5=Amina y acrilato
+b1=Claisen; b2=Síntesis malónica; b3=Síntesis acetilacética; b4=Michael
+c1=Descarboxilación; c2=Adición 1,4; c3=Aldólica posterior
+d1=β-Cetoéster; d2=Ácido acético sustituido; d3=Metilcetona; d4=1,5-Dicarbonílico; d5=Bicíclico de Robinson
+a1>b1 sufre la 1; a2>b2 se usa en la 4; a3>b3 se usa en la 5; a4>b4 participan en la 6; a5>c2 dan una 9,16
+b1>d1 da un 1; b2>c1 termina con 14; b3>c1 termina con 14; b4>c2 es una 6; b4>c3 seguida de una 8
+c1>d2 en la malónica da 4; c1>d3 en la acetilacética da 5; c2>d4 da un 6; c3>d5 da el 8
+T Síntesis con 1,3-dicarbonílicos|Producto
+r Malónica|Ácido acético sustituido|4
+r Acetilacética|Metilcetona sustituida|5
+@quimica_organica-31|Derivado|Reactivo|Proceso|Producto
+a1=Cloruro de ácido; a2=Ácido carboxílico; a3=Éster; a4=Amida; a5=Nitrilo; a6=Hidroxiácido
+b1=Alcóxido; b2=Alcohol y ácido; b3=Amina; b4=P₂O₅; b5=Agua y ácido
+c1=Fischer; c2=Deshidratación; c3=Hidrólisis
+d1=Éster obtenido; d2=Amida obtenida; d3=Nitrilo obtenido; d4=Ácido obtenido; d5=Lactona
+a1>b1 reacciona con 2; a2>b2 reacciona con 3; a3>b3 reacciona con 7; a4>b4 reacciona con 9; a5>b5 reacciona con 10; a6>d5 da 6
+b1>d1 da 2; b2>c1 es la 3; b3>d2 da 7; b4>c2 provoca la 9; b5>c3 provoca la 10
+c1>d1 da 3; c2>d3 da 9; c3>d4 da 10
+T Orden de reactividad|Puesto
+r Cloruro de ácido|Más reactivo|1
+r Anhídrido|Segundo|1
+r Éster|Tercero|1
+r Amida|Menos reactivo|1
+@quimica_organica-32|Partida|Reacción|Intermedio|Producto
+a1=Haluro primario; a2=Amida primaria; a3=Oxima; a4=Nitrilo
+b1=Gabriel; b2=Hofmann; b3=Beckmann; b4=LiAlH₄
+c1=Ftalimida alquilada; c2=Isocianato; c3=Migración en anti
+d1=Amina primaria; d2=Amina con un carbono menos; d3=Amida
+a1>b1 se usa en 5; a2>b2 se usa en 2; a3>b3 se usa en 4; a4>b4 se reduce con 10
+b1>c1 pasa por 5; b2>c2 pasa por 7; b3>c3 implica 8; b4>d1 da 10
+c1>d1 libera la 5; c2>d2 da la 2,7; c3>d3 da la 4
+T Reacciones con nombre|Partida|Producto
+r Gabriel|Haluro primario|Amina primaria|5
+r Hofmann|Amida primaria|Amina con un carbono menos|2
+r Beckmann|Oxima|Amida|4
+@quimica_organica-33|Socio|Reacción|Paso propio|Producto
+a1=Organoboro; a2=Alquino terminal; a3=Alqueno; a4=Organoestaño; a5=Organocinc
+b1=Suzuki; b2=Sonogashira; b3=Heck; b4=Stille; b5=Negishi
+c1=Base que activa el boro; c2=Cu(I) como cocatalizador; c3=Eliminación de β-hidruro; c4=Transmetalación
+d1=Biarilo; d2=Enino o aril alquino; d3=Dieno o estireno
+a1>b1 define 3; a2>b2 define 2; a3>b3 define 4; a4>b4 define 5; a5>b5 define 5
+b1>c1 necesita 6; b2>c2 usa 2; b3>c3 termina con 8; b4>c4 pasa por 7; b5>c4 pasa por 7
+b1>d1 da 3; c2>d2 da 2; c3>d3 da 4
+T Acoplamientos|Socio del haluro
+r Suzuki|Organoboro|3
+r Sonogashira|Alquino terminal|2
+r Heck|Alqueno|4
+r Stille|Organoestaño|5
+@quimica_organica-34|Heteroátomo|Tamaño|Anillo|Aparece en
+a1=Un nitrógeno; a2=Dos nitrógenos en 1,3; a3=Un oxígeno; a4=Un azufre
+b1=5 miembros; b2=6 miembros; b3=4 miembros
+c1=Pirrol; c2=Imidazol; c3=Pirimidina; c4=Oxetano; c5=Tiofeno; c6=Furano
+d1=Indol y porfirinas; d2=Histidina e histamina; d3=Purina
+a1>c1 forma, con cinco átomos, el 6; a2>b1 puede estar en 5; a2>b2 puede estar en 3; a3>b3 puede estar en 2; a3>c6 forma el 6; a4>c5 forma el 7
+b1>c2 da el 5; b2>c3 da la 3; b3>c4 da el 2
+c1>d1 está en 8,12; c2>d2 está en 5; c3>d3 forma parte de la 15; c2>d3 forma parte de la 15
+T Diazinas|Posición de los nitrógenos
+r Piridazina|1,2|4,13
+r Pirimidina|1,3|3,13
+r Pirazina|1,4|13
+@quimica_organica-35|Heterociclo|Reactivo|Posición|Producto
+a1=Piridina; a2=Pirrol; a3=Indol; a4=Furano; a5=2-Metoxianilina
+b1=Electrófilo; b2=Amiduro de sodio; b3=Perácido; b4=Br₂ en metanol; b5=Glicerol y ácido
+c1=C3; c2=C2; c3=Nitrógeno
+d1=3-Bromopiridina; d2=2-Aminopiridina; d3=N-óxido; d4=2,5-Dimetoxidihidrofurano; d5=8-Metoxiquinolina; d6=2-Nitropirrol
+a1>b1 reacciona mal con un 14; a1>b2 reacciona con 2; a1>b3 reacciona con 5; a4>b4 reacciona con 9; a5>b5 reacciona con 11; a3>c1 reacciona en 8; a2>c2 reacciona en 7,15
+b1>c1 en la piridina va a 1,14; b2>c2 va a 2,14; b3>c3 va al 5
+c1>d1 da 1; c2>d2 da 2; c3>d3 da el 5; b4>d4 da 9; b5>d5 da 11; c2>d6 da 7
+T Posición del electrófilo|Posición
+r Piridina|C3|1,14
+r Pirrol y furano|C2|7,15
+r Indol|C3|8
+@quimica_organica-36|Monómero o agente|Proceso|Polímero|Rasgo
+a1=Etileno; a2=Tetrafluoroetileno; a3=Ácido adípico y diamina; a4=Azufre y caucho; a5=Plastificante
+b1=Ziegler-Natta; b2=Adición; b3=Condensación; b4=Vulcanización
+c1=Polietileno de alta densidad; c2=Teflón; c3=Nailon 66; c4=Caucho entrecruzado
+d1=Cadenas lineales; d2=Inerte; d3=Menor Tg
+a1>b1 polimeriza con 11; a2>b2 polimeriza por 12; a3>b3 reaccionan por 12; a4>b4 sufren 7; a5>d3 produce 8
+b1>c1 da 11; b2>c2 da 6; b3>c3 da 5; b4>c4 da 7
+c1>d1 tiene 11,14; c2>d2 es 6
+T Tacticidad|Grupos laterales
+r Isotáctico|Al mismo lado|10
+r Sindiotáctico|Alternados|10
+r Atáctico|Al azar|2,10
+@quimica_organica-37|Unidad|Transformación|Producto|Dato
+a1=Isopreno; a2=Glucosa; a3=Galactosa; a4=Aminoácido C-terminal; a5=Ácido cinámico
+b1=Unión de tres unidades; b2=Oxidación del C1; b3=Reducción; b4=Anclaje a poliestireno; b5=Unión de dos unidades
+c1=Sesquiterpeno; c2=Ácido glucónico; c3=Galactitol; c4=Síntesis de Merrifield; c5=Cumarina; c6=Monoterpeno
+d1=15 carbonos; d2=10 carbonos; d3=Forma meso; d4=Avanza de C a N
+a1>b1 participa en la 6; a1>b5 participa en la 6; a2>b2 sufre 2; a3>b3 sufre 9; a4>b4 se une por 4; a5>c5 es precursor de la 5
+b1>c1 da 1; b5>c6 da 1; b2>c2 da 2; b3>c3 da 9; b4>c4 inicia la 4
+c1>d1 tiene 1; c6>d2 tiene 1; c3>d3 es una 9; c4>d4 por eso 10
+T Terpenos|Carbonos
+r Monoterpeno|10|1
+r Sesquiterpeno|15|1
+r Diterpeno|20|1
+r Triterpeno|30|6
+@quimica_organica-38|Señal|Regla|Grupo|Compuesto
+a1=Doblete y septeto; a2=Singlete de 9H; a3=Singlete de 3H a 3,2 ppm; a4=Señal a 6,5-8,5 ppm
+b1=n + 1 vecinos; b2=Sin protones vecinos; b3=Anisotropía diamagnética
+c1=Isopropilo; c2=terc-Butilo; c3=Metoxilo; c4=Protón aromático
+d1=2-Bromopropano; d2=2-Metoxi-2-metilpropano
+a1>b1 se explica por 6; a2>b2 indica 6,9; a3>b2 indica 3,6; a4>b3 se explica por 4
+b1>c1 señala un 10; b2>c2 con 9H es 9; b2>c3 con 3H junto a O es 3,8; b3>c4 desapantalla al 4
+c1>d1 aparece en 2; c2>d2 aparece en 3; c3>d2 aparece en 3
+T Desplazamientos de ¹H|ppm
+r Alquilo|0,9-1,5|8
+r Aromático|6,5-8,5|8
+r Aldehído|9-10|8

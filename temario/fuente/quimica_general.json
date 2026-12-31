@@ -1,0 +1,1603 @@
+{
+ "asig": "quimica_general",
+ "temas": [
+  {
+   "id": "quimica_general-01",
+   "nombre": "Estructura atómica y números cuánticos",
+   "resumen": "El átomo de hidrógeno, los números cuánticos, los orbitales y las reglas de llenado. El QIR pide aplicar las reglas a casos concretos: una transición, un término o un orbital imposible.",
+   "hechos": [
+    {
+     "texto": "El radio de las órbitas de Bohr crece con n²: si la primera mide 0,5 Å, la segunda mide 2,0 Å.",
+     "preguntas": [
+      "2024-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La serie de Balmer termina en n = 2. Su tercera línea es la transición de n = 5 a n = 2.",
+     "preguntas": [
+      "2021-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía de ionización del hidrógeno coincide con el límite de la serie de Lyman, que parte de n = 1.",
+     "preguntas": [
+      "2020-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número cuántico principal toma valores enteros desde uno hasta infinito.",
+     "preguntas": [
+      "2017-019"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El valor de l llega como máximo a n − 1. Por eso la función (3, 3, 0) no representa ningún orbital.",
+     "preguntas": [
+      "2021-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un electrón 4d tiene n = 4, l = 2, m entre −2 y +2 y espín +1/2 o −1/2.",
+     "preguntas": [
+      "2021-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El principio de Heisenberg impide conocer a la vez, con precisión, la posición y el momento de una partícula.",
+     "preguntas": [
+      "2026-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Principio de Pauli: la función de onda cambia de signo al intercambiar dos fermiones.",
+     "preguntas": [
+      "2022-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Regla de Hund: el estado fundamental tiene el mayor número de electrones desapareados. Sirve para predecir el término fundamental.",
+     "preguntas": [
+      "2022-079",
+      "2018-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un átomo de carbono aislado es paramagnético, con dos electrones desapareados.",
+     "preguntas": [
+      "2015-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El helio excitado puede ser singulete, con espín total nulo, o triplete, con espín total no nulo.",
+     "preguntas": [
+      "2021-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La configuración p¹ solo da el término ²P. La configuración p² tiene 15 microestados.",
+     "preguntas": [
+      "2024-076",
+      "2017-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los orbitales d(xy) y d(yz) se sitúan entre los ejes de coordenadas, no a lo largo de ellos.",
+     "preguntas": [
+      "2023-117"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Contar estados",
+     "puntos": [
+      "Los microestados de una subcapa son combinaciones: para p² se eligen 2 huecos entre 6, es decir, 15.",
+      "Los términos de p² son ³P, ¹D y ¹S. El fundamental es ³P por la regla de Hund.",
+      "La multiplicidad de espín vale 2S + 1: singulete si S = 0, doblete si S = 1/2, triplete si S = 1."
+     ]
+    },
+    {
+     "titulo": "Orbitales y espectros",
+     "puntos": [
+      "Lyman emite en el ultravioleta, Balmer en el visible y Paschen en el infrarrojo.",
+      "Un orbital tiene n − 1 nodos en total, y l de ellos son angulares.",
+      "Los orbitales d(z²) y d(x²−y²) apuntan a lo largo de los ejes; los otros tres, entre ellos.",
+      "Trampa QIR: si l = n, la combinación es imposible, aunque m y el espín sean correctos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo varía el radio de Bohr con n?",
+     "r": "Crece con n²."
+    },
+    {
+     "p": "¿En qué nivel terminan las transiciones de Balmer?",
+     "r": "En n = 2."
+    },
+    {
+     "p": "¿Cuántos microestados tiene p²?",
+     "r": "15."
+    },
+    {
+     "p": "¿Qué término único tiene p¹?",
+     "r": "²P."
+    },
+    {
+     "p": "¿Qué orbitales d se sitúan entre los ejes?",
+     "r": "d(xy), d(xz) y d(yz)."
+    },
+    {
+     "p": "¿Cuál es el valor máximo de l para un n dado?",
+     "r": "n − 1."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-02",
+   "nombre": "Enlace químico y orbitales moleculares",
+   "resumen": "Enlace iónico y covalente, orden de enlace y teoría de orbitales moleculares. El QIR compara longitudes, energías y magnetismo de moléculas diatómicas.",
+   "hechos": [
+    {
+     "texto": "Los compuestos iónicos fundidos conducen la corriente. Es falso que actúen como aislantes.",
+     "preguntas": [
+      "2022-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un enlace covalente es más fuerte cuando los átomos son pequeños, porque sus orbitales solapan mejor.",
+     "preguntas": [
+      "2025-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un orbital antienlazante ocupado debilita el enlace entre dos átomos.",
+     "preguntas": [
+      "2022-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los orbitales enlazantes tienen menos energía que los orbitales atómicos de partida, no más.",
+     "preguntas": [
+      "2026-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A menor orden de enlace, mayor longitud. CN⁺ tiene el enlace más largo de su serie.",
+     "preguntas": [
+      "2022-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La molécula B₂ es paramagnética.",
+     "preguntas": [
+      "2022-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La energía del doble enlace del eteno supera a la del enlace del etano, pero no llega a ser el doble.",
+     "preguntas": [
+      "2026-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "N₂ y CO son isoelectrónicas: tienen el mismo número de electrones.",
+     "preguntas": [
+      "2024-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un radical libre tiene un electrón desapareado. La molécula de NO es un ejemplo.",
+     "preguntas": [
+      "2019-157",
+      "2014-010"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Teoría de orbitales moleculares",
+     "puntos": [
+      "Orden de enlace = (electrones enlazantes − antienlazantes) / 2.",
+      "Se forman tantos orbitales moleculares como orbitales atómicos se combinan.",
+      "O₂ es paramagnético por dos electrones desapareados en orbitales π antienlazantes; Lewis no lo explica.",
+      "N₂ y CO tienen orden de enlace 3; NO, 2,5; O₂, 2; F₂, 1.",
+      "B₂ tiene dos electrones desapareados en orbitales π enlazantes."
+     ]
+    },
+    {
+     "titulo": "Tipos de enlace",
+     "puntos": [
+      "El sólido iónico es duro y frágil y no conduce; conduce fundido o disuelto porque sus iones se mueven.",
+      "El enlace π solapa lateralmente y es más débil que el σ; por eso C=C no dobla la energía de C−C.",
+      "La energía de red crece con la carga de los iones y disminuye con su tamaño."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo se calcula el orden de enlace?",
+     "r": "(Electrones enlazantes − antienlazantes) / 2."
+    },
+    {
+     "p": "¿Qué hace un orbital antienlazante ocupado?",
+     "r": "Debilita el enlace."
+    },
+    {
+     "p": "¿Con qué molécula es isoelectrónico el N₂?",
+     "r": "Con CO."
+    },
+    {
+     "p": "¿Conducen los compuestos iónicos fundidos?",
+     "r": "Sí, porque sus iones se mueven."
+    },
+    {
+     "p": "¿Por qué C=C no tiene el doble de energía que C−C?",
+     "r": "Porque el enlace π es más débil que el σ."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-03",
+   "nombre": "Geometría molecular, hibridación y simetría",
+   "resumen": "Forma de las moléculas según la repulsión de pares, hibridación del átomo central y grupos puntuales. Las preguntas suelen pedir la forma de moléculas pequeñas.",
+   "hechos": [
+    {
+     "texto": "La teoría RPECV explica de forma cualitativa la estructura de las moléculas.",
+     "preguntas": [
+      "2021-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ángulo de enlace decrece en este orden: BeCl₂ > BCl₃ > CCl₄ > NCl₃ > Cl₂O.",
+     "preguntas": [
+      "2022-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La molécula de CO₂ es lineal.",
+     "preguntas": [
+      "2026-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La molécula de SO₂ es angular, con el azufre en el centro.",
+     "preguntas": [
+      "2024-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ozono es angular, tiene dos formas resonantes y un orden de enlace de 1,5.",
+     "preguntas": [
+      "2026-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el agua fuera lineal, sería peor disolvente, porque perdería su momento dipolar.",
+     "preguntas": [
+      "2025-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "HCN y CO₂ tienen la misma hibridación, sp, en el átomo central.",
+     "preguntas": [
+      "2022-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El amoníaco pertenece al grupo puntual C₃ᵥ.",
+     "preguntas": [
+      "2024-054"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una molécula polar puede pertenecer al grupo C∞ᵥ, como HCl.",
+     "preguntas": [
+      "2024-059"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas RPECV",
+     "puntos": [
+      "Los pares libres repelen más que los pares enlazantes y cierran el ángulo.",
+      "Dos zonas de densidad dan forma lineal (180°), tres trigonal plana (120°) y cuatro tetraédrica (109,5°).",
+      "Cinco zonas dan bipirámide trigonal y seis zonas dan octaedro.",
+      "NH₃ es piramidal (107°) y H₂O es angular (104,5°) por sus pares libres."
+     ]
+    },
+    {
+     "titulo": "Simetría y polaridad",
+     "puntos": [
+      "Solo los grupos Cₙ, Cₙᵥ y Cₛ (y C₁) permiten un momento dipolar permanente.",
+      "Un centro de inversión anula el momento dipolar: por eso CO₂, de grupo D∞ₕ, es apolar.",
+      "H₂O es C₂ᵥ, BF₃ es D₃ₕ, CH₄ es T_d y SF₆ es O_h."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué grupo puntual tiene el NH₃?",
+     "r": "C₃ᵥ."
+    },
+    {
+     "p": "¿Qué forma y orden de enlace tiene el ozono?",
+     "r": "Angular y 1,5."
+    },
+    {
+     "p": "¿Qué hibridación tiene el carbono en HCN y CO₂?",
+     "r": "sp."
+    },
+    {
+     "p": "¿Qué efecto tienen los pares libres sobre el ángulo?",
+     "r": "Lo cierran."
+    },
+    {
+     "p": "¿Es polar el CO₂?",
+     "r": "No: es lineal y sus dipolos se anulan."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-04",
+   "nombre": "Fuerzas intermoleculares y propiedades físicas",
+   "resumen": "Enlace de hidrógeno, fuerzas de Van der Waals y su efecto en el punto de ebullición. Es un bloque breve, pero se repite casi cada año.",
+   "hechos": [
+    {
+     "texto": "El enlace de hidrógeno une un átomo electronegativo con un hidrógeno unido a otro átomo electronegativo de otra molécula.",
+     "preguntas": [
+      "2022-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las moléculas de agua se unen entre sí por enlaces de hidrógeno, y por eso el agua es líquida a temperatura ambiente.",
+     "preguntas": [
+      "2018-202",
+      "2015-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fuerza del enlace de hidrógeno decrece en el orden H−F > H−O > H−N.",
+     "preguntas": [
+      "2021-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla de 2023 admite que N y Cl forman enlaces de hidrógeno.",
+     "preguntas": [
+      "2023-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las fuerzas de Van der Waals son las atracciones entre especies neutras.",
+     "preguntas": [
+      "2023-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acetileno gaseoso solo presenta fuerzas de dispersión. Bastan para condensarlo con más presión o menos temperatura.",
+     "preguntas": [
+      "2019-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metano tiene un punto de ebullición muy bajo: es pequeño y apolar.",
+     "preguntas": [
+      "2023-114"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden de ebullición: BaO > NaI > H₂O > HF > NH₃. Los sólidos iónicos van primero.",
+     "preguntas": [
+      "2026-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El agua se expande al congelarse.",
+     "preguntas": [
+      "2019-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los compuestos anfipáticos tienen regiones polares y apolares.",
+     "preguntas": [
+      "2019-017"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Orden de fuerza",
+     "puntos": [
+      "De mayor a menor: ion-ion, ion-dipolo, enlace de hidrógeno, dipolo-dipolo y dispersión.",
+      "La dispersión de London crece con el tamaño y la polarizabilidad de la molécula.",
+      "HF hierve antes que H₂O, aunque su enlace sea más fuerte, porque el agua forma más enlaces por molécula."
+     ]
+    },
+    {
+     "titulo": "El agua",
+     "puntos": [
+      "Cada molécula de agua puede formar hasta 4 enlaces de hidrógeno.",
+      "El hielo es menos denso que el agua líquida porque su red deja huecos.",
+      "Los anfipáticos forman micelas y bicapas en agua: ocultan su parte apolar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué fuerzas hay entre moléculas de acetileno?",
+     "r": "Fuerzas de dispersión."
+    },
+    {
+     "p": "¿Cuál es el orden de fuerza del enlace de hidrógeno?",
+     "r": "H−F > H−O > H−N."
+    },
+    {
+     "p": "¿Por qué el agua hierve a más temperatura que HF?",
+     "r": "Porque forma más enlaces de hidrógeno por molécula."
+    },
+    {
+     "p": "¿Qué es un compuesto anfipático?",
+     "r": "El que tiene una región polar y otra apolar."
+    },
+    {
+     "p": "¿Qué le pasa al volumen del agua al congelarse?",
+     "r": "Aumenta."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-05",
+   "nombre": "Fuerza de ácidos y bases, y ácidos de Lewis",
+   "resumen": "Qué ácido es más fuerte y por qué, y qué es un ácido o una base de Lewis. Los haluros de hidrógeno y el BCl₃ son los ejemplos preferidos.",
+   "hechos": [
+    {
+     "texto": "HI es el haluro de hidrógeno más ácido. HBr también es un ácido fuerte.",
+     "preguntas": [
+      "2023-080",
+      "2015-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "HF es un ácido débil en agua. La plantilla lo explica por sus fuertes enlaces de hidrógeno con H₃O⁺ y fluoruro.",
+     "preguntas": [
+      "2018-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido perclórico es uno de los ácidos más fuertes.",
+     "preguntas": [
+      "2025-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un ácido poliprótico como H₃PO₄, la primera constante de ionización es la mayor.",
+     "preguntas": [
+      "2026-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dihidrogenofosfato de sodio da una disolución de carácter ácido.",
+     "preguntas": [
+      "2020-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El amiduro de sodio es una base muy fuerte.",
+     "preguntas": [
+      "2015-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "BCl₃ es un ácido de Lewis excelente: al boro le falta un par de electrones.",
+     "preguntas": [
+      "2025-074",
+      "2026-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "NH₃ y BF₃ forman un enlace covalente coordinado: el nitrógeno cede el par al boro.",
+     "preguntas": [
+      "2026-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metano no es base de Lewis, porque no tiene pares libres. CH₃OH, H₂S y NH₃ sí lo son.",
+     "preguntas": [
+      "2021-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido nítrico 0,1 M es un ácido fuerte y su pH es menor que 7.",
+     "preguntas": [
+      "2016-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El amoníaco del laboratorio es una disolución concentrada del gas en agua.",
+     "preguntas": [
+      "2014-011"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Tendencias",
+     "puntos": [
+      "En un grupo, la acidez del hidrácido crece hacia abajo porque el enlace H−X se debilita: HF < HCl < HBr < HI.",
+      "En los oxoácidos, más oxígenos dan más acidez: HClO < HClO₂ < HClO₃ < HClO₄.",
+      "Cuanto más fuerte es un ácido, más débil es su base conjugada.",
+      "El agua iguala a los ácidos fuertes: todos se ionizan por completo (efecto nivelador)."
+     ]
+    },
+    {
+     "titulo": "Tres definiciones",
+     "puntos": [
+      "Arrhenius: el ácido libera H⁺ y la base OH⁻ en agua.",
+      "Brønsted: el ácido cede protones y la base los acepta.",
+      "Lewis: el ácido acepta un par de electrones y la base lo cede."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el haluro de hidrógeno más ácido?",
+     "r": "HI."
+    },
+    {
+     "p": "¿Por qué BCl₃ es ácido de Lewis?",
+     "r": "Porque el boro tiene un hueco para un par de electrones."
+    },
+    {
+     "p": "¿Qué constante de H₃PO₄ es mayor?",
+     "r": "La primera."
+    },
+    {
+     "p": "¿Por qué CH₄ no es base de Lewis?",
+     "r": "Porque no tiene pares libres."
+    },
+    {
+     "p": "¿Cómo varía la acidez de los oxoácidos del cloro?",
+     "r": "Crece con el número de oxígenos."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-06",
+   "nombre": "pH, hidrólisis y disoluciones amortiguadoras",
+   "resumen": "Cálculo de pH y ecuación de Henderson-Hasselbalch. Es el tema más preguntado de Química general y casi siempre con un cálculo corto.",
+   "hechos": [
+    {
+     "texto": "Cuando pH = pKa, el ácido y su base conjugada tienen la misma concentración. Ahí la capacidad amortiguadora es máxima.",
+     "preguntas": [
+      "2019-040",
+      "2022-115",
+      "2025-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si HA es 0,20 M en total y pH = pKa, la concentración de A⁻ es 0,10 M.",
+     "preguntas": [
+      "2021-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si A⁻ es 10 veces HA, pH = pKa + 1. Con pKa 5,7 el pH es 6,7.",
+     "preguntas": [
+      "2021-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si HA es 100 veces A⁻, pH = pKa − 2.",
+     "preguntas": [
+      "2026-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al neutralizar la mitad de un ácido débil, pH = pKa. Con ácido fórmico, el pH es 3,8.",
+     "preguntas": [
+      "2021-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ácido acético 0,4 mol más NaOH 0,2 mol en un litro forman un tampón.",
+     "preguntas": [
+      "2024-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "KCl y HCl no forman un tampón, porque HCl es un ácido fuerte.",
+     "preguntas": [
+      "2020-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al añadir acetato a ácido acético, el pH sube por efecto del ion común.",
+     "preguntas": [
+      "2023-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ácido débil 0,01 M con pKa 4,2 tiene un pH de 3,1.",
+     "preguntas": [
+      "2014-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "HCl 0,02 M diluido al doble queda 0,01 M y su pH es 2.",
+     "preguntas": [
+      "2018-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con ácidos o bases muy diluidos (10⁻⁸ o 10⁻⁹ M) manda el agua y el pH queda junto a 7.",
+     "preguntas": [
+      "2025-123",
+      "2024-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pH de HCl 10⁻⁸ M es algo menor que 7, nunca 8.",
+     "preguntas": [
+      "2017-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pH neutro es 7,00 solo a 25 °C.",
+     "preguntas": [
+      "2026-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el punto de equivalencia de HF con NaOH el pH es mayor que 7, porque F⁻ se hidroliza.",
+     "preguntas": [
+      "2026-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una sal de ácido débil y base débil el pH no depende de la concentración. El cianato de amonio da 6,36.",
+     "preguntas": [
+      "2020-004",
+      "2023-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al subir la temperatura aumenta la constante de hidrólisis.",
+     "preguntas": [
+      "2024-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Entre disoluciones de igual concentración, tiene menor pH la del ácido más fuerte presente. HF 0,1 M es ácido.",
+     "preguntas": [
+      "2024-143"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas que hay que saber",
+     "puntos": [
+      "Henderson-Hasselbalch: pH = pKa + log([A⁻]/[HA]).",
+      "Ácido débil: pH ≈ ½ (pKa − log C).",
+      "Sal de ácido débil y base débil: pH ≈ 7 + ½ (pKa − pKb).",
+      "A 25 °C, pKa + pKb = 14 para un par conjugado."
+     ]
+    },
+    {
+     "titulo": "Tampones",
+     "puntos": [
+      "Un tampón es útil en el intervalo pKa ± 1.",
+      "La capacidad amortiguadora crece con la concentración total del par.",
+      "Trampa QIR: al diluir un ácido por debajo de 10⁻⁷ M hay que sumar los protones del agua."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué pH hay en la semineutralización de un ácido débil?",
+     "r": "pH = pKa."
+    },
+    {
+     "p": "Si [A⁻]/[HA]",
+     "r": "10, ¿cuánto vale el pH? = pKa + 1."
+    },
+    {
+     "p": "¿Qué pH tiene HCl 10⁻⁸ M?",
+     "r": "Algo menor que 7."
+    },
+    {
+     "p": "¿Por qué KCl/HCl no es un tampón?",
+     "r": "Porque HCl es un ácido fuerte."
+    },
+    {
+     "p": "¿Qué pH hay en la equivalencia de un ácido débil con base fuerte?",
+     "r": "Mayor que 7."
+    },
+    {
+     "p": "¿En qué intervalo es útil un tampón?",
+     "r": "En pKa ± 1."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-07",
+   "nombre": "Solubilidad y electrolitos",
+   "resumen": "Producto de solubilidad, efecto del ion común y comportamiento de los electrolitos. El QIR pide decidir si un precipitado se disuelve más o menos.",
+   "hechos": [
+    {
+     "texto": "El producto de solubilidad es el producto de las concentraciones de los iones, cada una elevada a su coeficiente.",
+     "preguntas": [
+      "2026-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En PbCl₂, el producto de solubilidad vale 4S³.",
+     "preguntas": [
+      "2024-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ion común reduce la solubilidad: KCl reduce la de AgCl y CaCl₂ reduce la de CaSO₄.",
+     "preguntas": [
+      "2016-045",
+      "2019-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "CaF₂ se disuelve más a pH menor que 3, porque el fluoruro se protona.",
+     "preguntas": [
+      "2015-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fuerza iónica depende de la carga y la concentración de todos los iones de la disolución.",
+     "preguntas": [
+      "2018-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un electrolito da disoluciones no ideales incluso cuando está muy diluido.",
+     "preguntas": [
+      "2018-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grado de disociación de un electrolito débil es máximo a dilución infinita.",
+     "preguntas": [
+      "2018-009"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Relación entre Kps y solubilidad",
+     "puntos": [
+      "Sal 1:1, como AgCl: Kps = S².",
+      "Sal 1:2 o 2:1, como PbCl₂ o Ag₂CrO₄: Kps = 4S³.",
+      "Precipita sólido cuando el producto iónico supera a Kps."
+     ]
+    },
+    {
+     "titulo": "Qué cambia la solubilidad",
+     "puntos": [
+      "El ion común la reduce; un pH ácido la aumenta si el anión es básico.",
+      "Un ligando que compleja al catión la aumenta: NH₃ disuelve AgCl.",
+      "Un electrolito sin iones comunes la aumenta un poco, porque baja los coeficientes de actividad.",
+      "Fuerza iónica: I = ½ Σ c·z². La carga pesa al cuadrado."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuánto vale Kps de PbCl₂ en función de S?",
+     "r": "4S³."
+    },
+    {
+     "p": "¿Qué efecto tiene el ion común?",
+     "r": "Reduce la solubilidad."
+    },
+    {
+     "p": "¿Por qué CaF₂ se disuelve más en ácido?",
+     "r": "Porque el fluoruro se protona."
+    },
+    {
+     "p": "¿Cuándo es máxima la disociación de un electrolito débil?",
+     "r": "A dilución infinita."
+    },
+    {
+     "p": "¿Cuál es la fórmula de la fuerza iónica?",
+     "r": "I = ½ Σ c·z²."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-08",
+   "nombre": "Oxidación-reducción y pilas",
+   "resumen": "Identificar oxidante y reductor, calcular estados de oxidación y describir una pila. Las preguntas son directas y se resuelven con dos reglas.",
+   "hechos": [
+    {
+     "texto": "En el ánodo de una pila galvánica ocurre la oxidación.",
+     "preguntas": [
+      "2026-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reductor es la especie que se oxida: I⁻ frente a MnO₂ y Fe²⁺ frente a H₂O₂.",
+     "preguntas": [
+      "2017-068",
+      "2018-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oxidante es la especie que se reduce y gana electrones.",
+     "preguntas": [
+      "2022-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En una desproporción, la misma especie se oxida y se reduce a la vez.",
+     "preguntas": [
+      "2023-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Potencial de la reacción = E° del cátodo − E° del ánodo. Con 1,69 V y 0,34 V se obtiene +1,35 V.",
+     "preguntas": [
+      "2024-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la notación de una pila, el ánodo va a la izquierda: Pb | Pb²⁺ || Cu²⁺ | Cu.",
+     "preguntas": [
+      "2022-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El carbono tiene estado de oxidación +2 en el cloroformo y 0 en el formaldehído.",
+     "preguntas": [
+      "2020-065",
+      "2023-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un tubo de acero unido a uno de cobre se corroe cerca de la unión. Es corrosión galvánica.",
+     "preguntas": [
+      "2017-024"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Reglas prácticas",
+     "puntos": [
+      "El hidrógeno suele tener +1 y el oxígeno −2; en los peróxidos el oxígeno tiene −1.",
+      "La reacción es espontánea si su potencial es positivo, porque ΔG° = −nFE°.",
+      "El potencial no se multiplica al ajustar los coeficientes: es una magnitud intensiva.",
+      "El puente salino mantiene la neutralidad eléctrica de las dos semipilas."
+     ]
+    },
+    {
+     "titulo": "Corrosión",
+     "puntos": [
+      "En un par galvánico se corroe el metal más activo, que actúa como ánodo.",
+      "El ánodo de sacrificio de cinc o magnesio protege al hierro."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ocurre en el ánodo?",
+     "r": "La oxidación."
+    },
+    {
+     "p": "¿Cuál es el estado de oxidación del C en CHCl₃?",
+     "r": "+2."
+    },
+    {
+     "p": "¿Cuál es el estado de oxidación del C en el formaldehído?",
+     "r": "0."
+    },
+    {
+     "p": "¿Cómo se calcula el potencial de una pila?",
+     "r": "E° del cátodo − E° del ánodo."
+    },
+    {
+     "p": "¿Qué es una desproporción?",
+     "r": "Una misma especie se oxida y se reduce a la vez."
+    },
+    {
+     "p": "¿Se multiplica E° al ajustar la reacción?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-09",
+   "nombre": "Núcleo atómico y radiactividad",
+   "resumen": "Tipos de emisión, cambios del núcleo y semivida. Es un tema corto con preguntas muy predecibles.",
+   "hechos": [
+    {
+     "texto": "Las partículas beta son electrones que emite el núcleo.",
+     "preguntas": [
+      "2016-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La emisión alfa reduce el número atómico en dos unidades.",
+     "preguntas": [
+      "2018-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El radio-226 pasa a radón-222 al emitir una partícula alfa.",
+     "preguntas": [
+      "2023-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tecnecio-99 metaestable se obtiene del molibdeno-99 por emisión beta.",
+     "preguntas": [
+      "2024-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cobalto-60 se usa en radioterapia por su radiación gamma.",
+     "preguntas": [
+      "2026-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la captura electrónica el número atómico baja una unidad: el titanio pasa a escandio.",
+     "preguntas": [
+      "2023-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El núcleo del deuterio tiene un protón y un neutrón.",
+     "preguntas": [
+      "2022-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tras dos semividas queda la cuarta parte: 1,00 µg de ⁹⁰Sr pasa a 0,25 µg en 58 años.",
+     "preguntas": [
+      "2024-168"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cambios en A y Z",
+     "puntos": [
+      "Alfa: A baja 4 y Z baja 2. Es un núcleo de helio.",
+      "Beta negativa: A no cambia y Z sube 1; un neutrón pasa a protón.",
+      "Positrón o captura electrónica: A no cambia y Z baja 1.",
+      "Gamma: no cambian A ni Z; el núcleo pierde energía."
+     ]
+    },
+    {
+     "titulo": "Cinética y uso",
+     "puntos": [
+      "La desintegración es de primer orden: t½ = ln 2 / λ, y no depende de la temperatura.",
+      "El poder de penetración crece de alfa a beta y de beta a gamma.",
+      "El cobalto-60 emite además partículas beta, pero en la terapia se usan sus fotones gamma."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué son las partículas beta?",
+     "r": "Electrones emitidos por el núcleo."
+    },
+    {
+     "p": "¿Cómo cambia Z en la emisión alfa?",
+     "r": "Baja 2."
+    },
+    {
+     "p": "¿Cómo cambia Z en la captura electrónica?",
+     "r": "Baja 1."
+    },
+    {
+     "p": "¿De qué isótopo procede el ⁹⁹ᵐTc?",
+     "r": "Del molibdeno-99."
+    },
+    {
+     "p": "¿Qué fracción queda tras dos semividas?",
+     "r": "Un cuarto."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-10",
+   "nombre": "Leyes de la química, moles y gases",
+   "resumen": "Leyes ponderales, número de Avogadro, reactivo limitante y leyes de los gases. Las preguntas son de cálculo inmediato o de definición.",
+   "hechos": [
+    {
+     "texto": "Ley de Dalton o de las proporciones múltiples: las masas que se combinan con una masa fija guardan una relación de enteros sencillos.",
+     "preguntas": [
+      "2020-140",
+      "2019-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número de Avogadro es el número de moléculas que hay en un mol.",
+     "preguntas": [
+      "2017-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La masa atómica del carbono es la masa de 6,022·10²³ átomos, promediada según la abundancia de sus isótopos.",
+     "preguntas": [
+      "2014-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con 10 g de hidrógeno y 32 g de oxígeno se obtienen 36 g de agua. El oxígeno es el reactivo limitante.",
+     "preguntas": [
+      "2023-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A volumen constante, P₂ = P₁·T₂/T₁.",
+     "preguntas": [
+      "2022-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ley de Graham: la velocidad de difusión es inversamente proporcional a la raíz cuadrada de la masa molar.",
+     "preguntas": [
+      "2019-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para preparar 500 mL de reactivo 0,1 M desde uno 10 M se toman 5 mL.",
+     "preguntas": [
+      "2021-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número 0.0670 tiene 3 cifras significativas.",
+     "preguntas": [
+      "2014-021"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Leyes ponderales y de los gases",
+     "puntos": [
+      "Lavoisier: la masa se conserva. Proust: un compuesto tiene composición fija.",
+      "Boyle: PV es constante a temperatura constante. Charles: V/T es constante a presión constante.",
+      "Gas ideal: PV = nRT, con la temperatura en kelvin."
+     ]
+    },
+    {
+     "titulo": "Cálculo",
+     "puntos": [
+      "Dilución: C₁V₁ = C₂V₂.",
+      "El reactivo limitante es el que da menos producto; se compara en moles, no en gramos.",
+      "Los ceros a la izquierda no son significativos; los ceros finales tras el decimal sí lo son."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ley describe CO y CO₂ con masas en relación sencilla?",
+     "r": "La de las proporciones múltiples, de Dalton."
+    },
+    {
+     "p": "¿Qué dice la ley de Graham?",
+     "r": "La difusión es inversa a la raíz de la masa molar."
+    },
+    {
+     "p": "¿Cuántas cifras significativas tiene 0.0670?",
+     "r": "Tres."
+    },
+    {
+     "p": "¿Qué fórmula se usa en una dilución?",
+     "r": "C₁V₁ = C₂V₂."
+    },
+    {
+     "p": "¿En qué unidad se compara el reactivo limitante?",
+     "r": "En moles."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-11",
+   "nombre": "Materiales: cerámicos, polímeros, compuestos y metales",
+   "resumen": "Propiedades y procesado de los materiales. Se preguntó mucho entre 2015 y 2017, y de los metales se pregunta su conductividad.",
+   "hechos": [
+    {
+     "texto": "Los materiales cerámicos son duros y frágiles.",
+     "preguntas": [
+      "2015-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La barbotina es una suspensión de arcilla y otros materiales no plásticos en agua.",
+     "preguntas": [
+      "2017-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una vitrocerámica es policristalina de grano fino. Se obtiene al cristalizar un vidrio con tratamiento térmico.",
+     "preguntas": [
+      "2017-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los termoplásticos se ablandan al calentarse y se endurecen al enfriarse, de forma reversible.",
+     "preguntas": [
+      "2017-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La matriz de un material compuesto puede ser polimérica, metálica o cerámica.",
+     "preguntas": [
+      "2015-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La madera no puede ser la fase matriz de un compuesto fibroso.",
+     "preguntas": [
+      "2017-233"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un compuesto estructural resiste bien la tracción, la compresión y la torsión.",
+     "preguntas": [
+      "2017-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fractura frágil ocurre sin deformación apreciable y por propagación rápida de fisuras.",
+     "preguntas": [
+      "2017-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ductilidad mide la deformación plástica que soporta un material hasta la rotura.",
+     "preguntas": [
+      "2017-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El recocido mantiene el material a temperatura elevada y después lo enfría lentamente.",
+     "preguntas": [
+      "2015-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La conductividad eléctrica de los metales disminuye al subir la temperatura.",
+     "preguntas": [
+      "2024-058",
+      "2024-186",
+      "2020-139"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Comparación",
+     "puntos": [
+      "Los termoestables tienen enlaces cruzados y no se vuelven a fundir; los termoplásticos sí.",
+      "Los elastómeros se deforman mucho y recuperan su forma.",
+      "La madera es un compuesto natural: fibras de celulosa en una matriz de lignina."
+     ]
+    },
+    {
+     "titulo": "Conductividad y tratamientos",
+     "puntos": [
+      "En los semiconductores la conductividad aumenta con la temperatura, al revés que en los metales.",
+      "En los metales, la vibración de la red dispersa los electrones y aumenta la resistencia.",
+      "El temple enfría rápido y endurece el acero; el recocido lo ablanda y elimina tensiones."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo cambia la conductividad de un metal al calentarlo?",
+     "r": "Disminuye."
+    },
+    {
+     "p": "¿Qué es la barbotina?",
+     "r": "Una suspensión de arcilla en agua."
+    },
+    {
+     "p": "¿Qué diferencia a un termoplástico de un termoestable?",
+     "r": "El termoplástico se reblandece de forma reversible."
+    },
+    {
+     "p": "¿Qué es el recocido?",
+     "r": "Calentar un tiempo y enfriar lentamente."
+    },
+    {
+     "p": "¿Qué mide la ductilidad?",
+     "r": "La deformación plástica hasta la rotura."
+    }
+   ]
+  },
+  {
+   "id": "quimica_general-12",
+   "nombre": "Alótropos, gases industriales y contaminación",
+   "resumen": "Formas alotrópicas, mezclas industriales y contaminantes frecuentes. Son preguntas de memoria.",
+   "hechos": [
+    {
+     "texto": "El azufre es el elemento con más formas alotrópicas.",
+     "preguntas": [
+      "2021-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Diamante, grafito, fullerenos y nanotubos son alótropos del carbono.",
+     "preguntas": [
+      "2021-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gas de agua es una mezcla de hidrógeno y monóxido de carbono.",
+     "preguntas": [
+      "2025-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gas de síntesis para fabricar metanol es CO con hidrógeno.",
+     "preguntas": [
+      "2015-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "SO₂ y los óxidos de nitrógeno son los principales causantes de la lluvia ácida.",
+     "preguntas": [
+      "2018-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El monóxido de carbono no es un contaminante secundario del smog fotoquímico.",
+     "preguntas": [
+      "2024-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El exceso de nitrato en el agua de consumo puede causar metahemoglobinemia o «síndrome del bebé azul».",
+     "preguntas": [
+      "2023-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el Reglamento CLP, las indicaciones de peligro son las frases H.",
+     "preguntas": [
+      "2023-030"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Contaminación",
+     "puntos": [
+      "Un contaminante primario se emite directamente, como CO, NO y SO₂.",
+      "Un contaminante secundario se forma en la atmósfera, como el ozono y el nitrato de peroxiacetilo.",
+      "El nitrato se reduce a nitrito, que oxida el Fe²⁺ de la hemoglobina a Fe³⁺."
+     ]
+    },
+    {
+     "titulo": "Industria y seguridad",
+     "puntos": [
+      "El gas de agua se obtiene al pasar vapor de agua sobre carbón al rojo.",
+      "Las frases P del CLP son consejos de prudencia.",
+      "Las frases R y S del sistema antiguo se sustituyeron por las H y P."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué contiene el gas de agua?",
+     "r": "CO e hidrógeno."
+    },
+    {
+     "p": "¿Qué elemento tiene más alótropos?",
+     "r": "El azufre."
+    },
+    {
+     "p": "¿Qué gases causan la lluvia ácida?",
+     "r": "SO₂ y óxidos de nitrógeno."
+    },
+    {
+     "p": "¿Qué indican las frases H?",
+     "r": "Los peligros."
+    },
+    {
+     "p": "¿Qué ion causa el síndrome del bebé azul?",
+     "r": "El nitrato."
+    },
+    {
+     "p": "¿Es el CO un contaminante secundario?",
+     "r": "No, es primario."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2024-051": "quimica_general-01",
+  "2021-149": "quimica_general-01",
+  "2020-159": "quimica_general-01",
+  "2017-019": "quimica_general-01",
+  "2021-145": "quimica_general-01",
+  "2021-169": "quimica_general-01",
+  "2026-155": "quimica_general-01",
+  "2022-052": "quimica_general-01",
+  "2022-079": "quimica_general-01",
+  "2018-049": "quimica_general-01",
+  "2015-028": "quimica_general-01",
+  "2021-154": "quimica_general-01",
+  "2024-076": "quimica_general-01",
+  "2017-017": "quimica_general-01",
+  "2023-117": "quimica_general-01",
+  "2022-004": "quimica_general-02",
+  "2025-068": "quimica_general-02",
+  "2022-063": "quimica_general-02",
+  "2026-024": "quimica_general-02",
+  "2022-054": "quimica_general-02",
+  "2022-058": "quimica_general-02",
+  "2026-060": "quimica_general-02",
+  "2024-052": "quimica_general-02",
+  "2019-157": "quimica_general-02",
+  "2014-010": "quimica_general-02",
+  "2021-152": "quimica_general-03",
+  "2022-067": "quimica_general-03",
+  "2026-023": "quimica_general-03",
+  "2024-053": "quimica_general-03",
+  "2026-004": "quimica_general-03",
+  "2025-078": "quimica_general-03",
+  "2022-053": "quimica_general-03",
+  "2024-054": "quimica_general-03",
+  "2024-059": "quimica_general-03",
+  "2022-055": "quimica_general-04",
+  "2018-202": "quimica_general-04",
+  "2015-198": "quimica_general-04",
+  "2021-076": "quimica_general-04",
+  "2023-044": "quimica_general-04",
+  "2023-120": "quimica_general-04",
+  "2019-173": "quimica_general-04",
+  "2023-114": "quimica_general-04",
+  "2026-020": "quimica_general-04",
+  "2019-222": "quimica_general-04",
+  "2019-017": "quimica_general-04",
+  "2023-080": "quimica_general-05",
+  "2015-234": "quimica_general-05",
+  "2018-063": "quimica_general-05",
+  "2025-075": "quimica_general-05",
+  "2026-018": "quimica_general-05",
+  "2020-124": "quimica_general-05",
+  "2015-111": "quimica_general-05",
+  "2025-074": "quimica_general-05",
+  "2026-005": "quimica_general-05",
+  "2026-010": "quimica_general-05",
+  "2021-042": "quimica_general-05",
+  "2016-049": "quimica_general-05",
+  "2014-011": "quimica_general-05",
+  "2019-040": "quimica_general-06",
+  "2022-115": "quimica_general-06",
+  "2025-157": "quimica_general-06",
+  "2021-125": "quimica_general-06",
+  "2021-137": "quimica_general-06",
+  "2026-104": "quimica_general-06",
+  "2021-135": "quimica_general-06",
+  "2024-146": "quimica_general-06",
+  "2020-016": "quimica_general-06",
+  "2023-033": "quimica_general-06",
+  "2014-069": "quimica_general-06",
+  "2018-006": "quimica_general-06",
+  "2025-123": "quimica_general-06",
+  "2024-142": "quimica_general-06",
+  "2017-075": "quimica_general-06",
+  "2026-142": "quimica_general-06",
+  "2026-123": "quimica_general-06",
+  "2020-004": "quimica_general-06",
+  "2023-029": "quimica_general-06",
+  "2024-175": "quimica_general-06",
+  "2024-143": "quimica_general-06",
+  "2026-103": "quimica_general-07",
+  "2024-209": "quimica_general-07",
+  "2016-045": "quimica_general-07",
+  "2019-188": "quimica_general-07",
+  "2015-072": "quimica_general-07",
+  "2018-033": "quimica_general-07",
+  "2018-015": "quimica_general-07",
+  "2018-009": "quimica_general-07",
+  "2026-090": "quimica_general-08",
+  "2017-068": "quimica_general-08",
+  "2018-043": "quimica_general-08",
+  "2022-071": "quimica_general-08",
+  "2023-061": "quimica_general-08",
+  "2024-137": "quimica_general-08",
+  "2022-076": "quimica_general-08",
+  "2020-065": "quimica_general-08",
+  "2023-052": "quimica_general-08",
+  "2017-024": "quimica_general-08",
+  "2016-010": "quimica_general-09",
+  "2018-052": "quimica_general-09",
+  "2023-074": "quimica_general-09",
+  "2024-061": "quimica_general-09",
+  "2026-009": "quimica_general-09",
+  "2023-040": "quimica_general-09",
+  "2022-206": "quimica_general-09",
+  "2024-168": "quimica_general-09",
+  "2020-140": "quimica_general-10",
+  "2019-149": "quimica_general-10",
+  "2017-011": "quimica_general-10",
+  "2014-008": "quimica_general-10",
+  "2023-078": "quimica_general-10",
+  "2022-062": "quimica_general-10",
+  "2019-223": "quimica_general-10",
+  "2021-112": "quimica_general-10",
+  "2014-021": "quimica_general-10",
+  "2015-016": "quimica_general-11",
+  "2017-029": "quimica_general-11",
+  "2017-028": "quimica_general-11",
+  "2017-022": "quimica_general-11",
+  "2015-021": "quimica_general-11",
+  "2017-233": "quimica_general-11",
+  "2017-035": "quimica_general-11",
+  "2017-032": "quimica_general-11",
+  "2017-026": "quimica_general-11",
+  "2015-017": "quimica_general-11",
+  "2024-058": "quimica_general-11",
+  "2024-186": "quimica_general-11",
+  "2020-139": "quimica_general-11",
+  "2021-100": "quimica_general-12",
+  "2021-088": "quimica_general-12",
+  "2025-073": "quimica_general-12",
+  "2015-108": "quimica_general-12",
+  "2018-071": "quimica_general-12",
+  "2024-046": "quimica_general-12",
+  "2023-075": "quimica_general-12",
+  "2023-030": "quimica_general-12"
+ }
+}
