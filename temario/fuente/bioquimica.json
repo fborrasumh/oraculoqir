@@ -1,0 +1,5145 @@
+{
+ "asig": "bioquimica",
+ "temas": [
+  {
+   "id": "bioquimica-01",
+   "nombre": "Aminoácidos: estructura y clasificación",
+   "resumen": "Cadenas laterales, aminoácidos esenciales y residuos que se modifican. Tema seguro en casi todos los exámenes.",
+   "hechos": [
+    {
+     "texto": "Tienen cadena lateral positiva a pH neutro la lisina, la arginina y, en parte, la histidina.",
+     "preguntas": [
+      "2016-191",
+      "2025-028",
+      "2024-002",
+      "2017-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La arginina tiene el pKa más alto de los aminoácidos proteicos, por su grupo guanidino.",
+     "preguntas": [
+      "2018-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La histidina puede estar neutra o positiva cerca del pH 7. Por eso es la que más amortigua.",
+     "preguntas": [
+      "2016-163",
+      "2021-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Contienen azufre la metionina, con un grupo tioéter, y la cisteína.",
+     "preguntas": [
+      "2018-164",
+      "2023-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La leucina es alifática. La lisina no tiene solo grupos metilo o metileno en su cadena.",
+     "preguntas": [
+      "2016-132",
+      "2022-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La treonina tiene una cadena lateral sin carga.",
+     "preguntas": [
+      "2014-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se fosforilan la serina, la treonina y la tirosina, no la alanina.",
+     "preguntas": [
+      "2019-033",
+      "2017-217",
+      "2014-134",
+      "2019-027",
+      "2014-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los azúcares se unen a serina y treonina (enlace O) y a asparagina (enlace N).",
+     "preguntas": [
+      "2017-194",
+      "2014-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Son esenciales la leucina y la valina. La alanina no lo es.",
+     "preguntas": [
+      "2024-021",
+      "2026-176",
+      "2022-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La letra E corresponde al ácido glutámico.",
+     "preguntas": [
+      "2023-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las cadenas polares compiten con las sales por el agua de solvatación.",
+     "preguntas": [
+      "2015-203"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Clasificación",
+     "puntos": [
+      "Apolares: G, A, V, L, I, P, M. Aromáticos: F, Y, W. Polares sin carga: S, T, C, N, Q. Ácidos: D, E. Básicos: K, R, H.",
+      "Esenciales: H, I, L, K, M, F, T, W y V."
+     ]
+    },
+    {
+     "titulo": "Letras que confunden",
+     "puntos": [
+      "D aspartato, E glutamato, N asparagina, Q glutamina, K lisina, R arginina, W triptófano, Y tirosina, F fenilalanina.",
+      "La glicina no tiene carbono quiral; la prolina es un iminoácido."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué aminoácido amortigua mejor a pH fisiológico?",
+     "r": "La histidina."
+    },
+    {
+     "p": "¿Qué aminoácidos se fosforilan?",
+     "r": "Ser, Thr y Tyr."
+    },
+    {
+     "p": "¿Qué aminoácido tiene un grupo guanidino?",
+     "r": "La arginina."
+    },
+    {
+     "p": "¿A qué residuo se une un azúcar por enlace N?",
+     "r": "A la asparagina."
+    },
+    {
+     "p": "¿Es esencial la alanina?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué aminoácido es la letra K?",
+     "r": "La lisina."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-02",
+   "nombre": "Ionización, punto isoeléctrico y carga de péptidos",
+   "resumen": "Cálculo de la carga neta y del punto isoeléctrico.",
+   "hechos": [
+    {
+     "texto": "En el punto isoeléctrico la carga neta es cero.",
+     "preguntas": [
+      "2020-082",
+      "2023-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la solubilidad de una proteína sea máxima en su punto isoeléctrico: es mínima.",
+     "preguntas": [
+      "2022-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el pH es mayor que el pI, la proteína tiene carga negativa.",
+     "preguntas": [
+      "2018-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el pH es menor que el pI, la carga neta es positiva.",
+     "preguntas": [
+      "2014-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido glutámico tiene carga neta negativa a pH 7.",
+     "preguntas": [
+      "2014-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El pI del ácido aspártico es la media de sus dos pKa más bajos: (2,1 + 3,9)/2 = 3,0.",
+     "preguntas": [
+      "2023-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tripéptido Asp-Met-Asp tiene carga −3 a pH 13,99.",
+     "preguntas": [
+      "2025-013"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A pH neutro, los aminoácidos libres son sobre todo iones dipolares.",
+     "preguntas": [
+      "2015-134"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Cálculo",
+     "puntos": [
+      "Ácido: media de los dos pKa más bajos. Básico: media de los dos más altos. Neutro: media de α-COOH y α-NH₃⁺.",
+      "Carga: suma +1 por cada grupo básico protonado y −1 por cada ácido desprotonado."
+     ]
+    },
+    {
+     "titulo": "Aplicación",
+     "puntos": [
+      "En electroforesis, una proteína va al ánodo si pH > pI y al cátodo si pH < pI.",
+      "La precipitación isoeléctrica aprovecha la solubilidad mínima en el pI."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué carga tiene una proteína a pH mayor que su pI?",
+     "r": "Negativa."
+    },
+    {
+     "p": "¿Cuál es el pI del ácido aspártico?",
+     "r": "3,0."
+    },
+    {
+     "p": "¿Cómo es la solubilidad en el pI?",
+     "r": "Mínima."
+    },
+    {
+     "p": "¿Qué forma domina en un aminoácido a pH 7?",
+     "r": "El ion dipolar."
+    },
+    {
+     "p": "¿Hacia dónde migra una proteína si pH > pI?",
+     "r": "Hacia el ánodo."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-03",
+   "nombre": "Enlace peptídico y estructura secundaria",
+   "resumen": "Rigidez del enlace peptídico, hélice α y lámina β, con sus números.",
+   "hechos": [
+    {
+     "texto": "El enlace peptídico es plano y rígido, aunque sea un enlace C−N.",
+     "preguntas": [
+      "2018-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la cadena gire libremente por el enlace peptídico.",
+     "preguntas": [
+      "2014-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No une directamente los carbonos α de dos aminoácidos.",
+     "preguntas": [
+      "2015-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Su configuración más frecuente es la trans.",
+     "preguntas": [
+      "2018-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hélice α se estabiliza con puentes de hidrógeno intracatenarios, casi paralelos al eje.",
+     "preguntas": [
+      "2018-201",
+      "2017-200",
+      "2020-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hélice α tiene 3,6 residuos por vuelta y gira a la derecha.",
+     "preguntas": [
+      "2020-080",
+      "2019-034",
+      "2024-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lámina β une dos o más hebras con puentes de hidrógeno. Pueden ser paralelas o antiparalelas.",
+     "preguntas": [
+      "2015-183",
+      "2023-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El giro β es una estructura no repetitiva.",
+     "preguntas": [
+      "2016-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estructura secundaria describe la disposición local de la cadena principal.",
+     "preguntas": [
+      "2019-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El enlace fosfodiéster no une aminoácidos en las proteínas.",
+     "preguntas": [
+      "2015-117"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Números",
+     "puntos": [
+      "Hélice α: paso de 5,4 Å y 1,5 Å por residuo. Cada C=O se une al N−H situado 4 residuos después.",
+      "La prolina rompe la hélice α; la glicina la desestabiliza por su flexibilidad."
+     ]
+    },
+    {
+     "titulo": "Rigidez",
+     "puntos": [
+      "El enlace peptídico tiene carácter parcial de doble enlace por resonancia.",
+      "Giran los enlaces Cα−N (φ) y Cα−C (ψ); sus valores permitidos se ven en el diagrama de Ramachandran."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuántos residuos tiene una vuelta de hélice α?",
+     "r": "3,6."
+    },
+    {
+     "p": "¿Hacia dónde gira la hélice α?",
+     "r": "A la derecha."
+    },
+    {
+     "p": "¿Por qué es rígido el enlace peptídico?",
+     "r": "Por su carácter parcial de doble enlace."
+    },
+    {
+     "p": "¿Qué aminoácido rompe la hélice α?",
+     "r": "La prolina."
+    },
+    {
+     "p": "¿Qué configuración tiene el enlace peptídico?",
+     "r": "Casi siempre trans."
+    },
+    {
+     "p": "¿Qué enlaces estabilizan la estructura secundaria?",
+     "r": "Los puentes de hidrógeno."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-04",
+   "nombre": "Plegamiento y niveles de estructura de las proteínas",
+   "resumen": "De la secuencia a la forma: dominios, chaperonas y enlaces disulfuro.",
+   "hechos": [
+    {
+     "texto": "La estructura primaria es la secuencia. La fijan los genes y se mantiene con enlaces covalentes.",
+     "preguntas": [
+      "2026-182",
+      "2018-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La secuencia de aminoácidos determina la estructura tridimensional.",
+     "preguntas": [
+      "2016-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La estructura terciaria es la disposición tridimensional completa de la cadena.",
+     "preguntas": [
+      "2020-090",
+      "2014-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El plegamiento empieza por la formación de elementos de estructura secundaria.",
+     "preguntas": [
+      "2015-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las proteínas globulares, las cadenas hidrófobas quedan en el interior.",
+     "preguntas": [
+      "2016-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un dominio es una región compacta, con plegamiento o función propios, que aparece en distintas proteínas.",
+     "preguntas": [
+      "2014-144",
+      "2017-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las chaperonas ayudan al plegamiento. También mantienen desplegadas a proteínas que cruzan membranas.",
+     "preguntas": [
+      "2019-066",
+      "2026-189",
+      "2017-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas intracelulares casi no tienen disulfuros, porque el citosol es reductor.",
+     "preguntas": [
+      "2026-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El β-mercaptoetanol rompe los puentes disulfuro.",
+     "preguntas": [
+      "2015-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una proteína conjugada lleva un grupo prostético, que no es de aminoácidos.",
+     "preguntas": [
+      "2015-235",
+      "2019-068",
+      "2020-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La reacción de Edman usa fenilisotiocianato para secuenciar.",
+     "preguntas": [
+      "2018-217"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fuerzas",
+     "puntos": [
+      "El efecto hidrofóbico es la principal fuerza del plegamiento; ayudan puentes de hidrógeno, iónicos, Van der Waals y disulfuro.",
+      "El experimento de Anfinsen con la ribonucleasa probó que la secuencia basta para plegar."
+     ]
+    },
+    {
+     "titulo": "Desnaturalización",
+     "puntos": [
+      "Urea, guanidinio, calor y pH extremo desnaturalizan sin romper la estructura primaria.",
+      "Edman retira los residuos uno a uno desde el extremo N-terminal."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué determina la forma de una proteína?",
+     "r": "Su secuencia de aminoácidos."
+    },
+    {
+     "p": "¿Qué proteínas ayudan a plegar a otras?",
+     "r": "Las chaperonas."
+    },
+    {
+     "p": "¿Qué reactivo rompe disulfuros?",
+     "r": "El β-mercaptoetanol."
+    },
+    {
+     "p": "¿Qué reactivo usa el método de Edman?",
+     "r": "El fenilisotiocianato."
+    },
+    {
+     "p": "¿Dónde están los residuos hidrófobos?",
+     "r": "En el interior de las proteínas globulares."
+    },
+    {
+     "p": "¿Qué es un grupo prostético?",
+     "r": "La parte no aminoacídica de una proteína conjugada."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-05",
+   "nombre": "Colágeno, queratina y proteínas musculares",
+   "resumen": "Proteínas fibrosas y el papel de la vitamina C. El colágeno se ha preguntado diez veces.",
+   "hechos": [
+    {
+     "texto": "En el colágeno, la glicina se repite cada tres residuos.",
+     "preguntas": [
+      "2014-155",
+      "2016-214"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sus cadenas son hélices levógiras de tres residuos por vuelta. La superhélice es dextrógira.",
+     "preguntas": [
+      "2019-022",
+      "2024-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Contiene mucha hidroxiprolina e hidroxilisina.",
+     "preguntas": [
+      "2014-139",
+      "2019-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vitamina C es necesaria para hidroxilar la prolina y la lisina.",
+     "preguntas": [
+      "2015-218",
+      "2018-140",
+      "2023-190"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sin vitamina C no se forma hidroxiprolina y aparece el escorbuto.",
+     "preguntas": [
+      "2022-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La α-queratina tiene dos hélices α dextrógiras enrolladas en una superhélice levógira.",
+     "preguntas": [
+      "2014-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La miosina es la proteína principal de los filamentos gruesos.",
+     "preguntas": [
+      "2016-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La troponina C tiene cuatro sitios de unión de Ca²⁺.",
+     "preguntas": [
+      "2018-141"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Colágeno",
+     "puntos": [
+      "Secuencia típica: Gly-X-Y, con prolina en X e hidroxiprolina en Y.",
+      "La hidroxiprolina estabiliza la triple hélice; la lisil oxidasa, con cobre, forma los entrecruzamientos."
+     ]
+    },
+    {
+     "titulo": "Músculo",
+     "puntos": [
+      "Filamento fino: actina, tropomiosina y troponinas C (calcio), I (inhibe) y T (une tropomiosina).",
+      "El Ca²⁺ se une a la troponina C y mueve la tropomiosina: la miosina alcanza la actina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué aminoácido aparece cada tres en el colágeno?",
+     "r": "La glicina."
+    },
+    {
+     "p": "¿Qué vitamina necesita la hidroxilación de la prolina?",
+     "r": "La C."
+    },
+    {
+     "p": "¿Hacia dónde gira la superhélice de colágeno?",
+     "r": "A la derecha."
+    },
+    {
+     "p": "¿Qué enfermedad causa la falta de vitamina C?",
+     "r": "El escorbuto."
+    },
+    {
+     "p": "¿Qué proteína forma los filamentos gruesos?",
+     "r": "La miosina."
+    },
+    {
+     "p": "¿Qué une la troponina C?",
+     "r": "Calcio."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-06",
+   "nombre": "Hemoglobina y mioglobina",
+   "resumen": "Cooperatividad, efecto Bohr y 2,3-bisfosfoglicerato, vistos desde la estructura.",
+   "hechos": [
+    {
+     "texto": "La hemoglobina A tiene dos cadenas α y dos β.",
+     "preguntas": [
+      "2026-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cooperatividad: al unir un O₂ aumenta la afinidad de las demás subunidades.",
+     "preguntas": [
+      "2014-180",
+      "2016-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El modelo concertado la explica con el equilibrio entre los estados T y R.",
+     "preguntas": [
+      "2016-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2,3-bisfosfoglicerato reduce la afinidad. Se une lejos del sitio del O₂.",
+     "preguntas": [
+      "2020-091",
+      "2024-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que el efecto Bohr aumente la afinidad a pH ácido: la reduce.",
+     "preguntas": [
+      "2021-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "A presión baja de O₂, la mioglobina está más saturada que la hemoglobina.",
+     "preguntas": [
+      "2014-208"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hierro del hemo se une a la proteína por una histidina.",
+     "preguntas": [
+      "2016-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con oxígeno unido, los enlaces perpendiculares al hemo los ocupan el O₂ y un átomo de un aminoácido.",
+     "preguntas": [
+      "2017-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La histidina ayuda a evitar la oxidación del hierro y controla el acceso del O₂.",
+     "preguntas": [
+      "2026-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la hemoglobina S, la valina 6 de la cadena β causa la agregación en hipoxia.",
+     "preguntas": [
+      "2026-206"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hemo",
+     "puntos": [
+      "El Fe²⁺ tiene seis enlaces: cuatro con la porfirina, uno con la histidina proximal y uno con el O₂.",
+      "La histidina distal forma un puente de hidrógeno con el O₂ y dificulta la unión del CO.",
+      "Si el hierro pasa a Fe³⁺ se forma metahemoglobina, que no transporta O₂."
+     ]
+    },
+    {
+     "titulo": "Curvas",
+     "puntos": [
+      "Coeficiente de Hill: unos 2,8 en la hemoglobina y 1 en la mioglobina, que no es cooperativa.",
+      "La mioglobina tiene una sola cadena y almacena O₂ en el músculo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la cooperatividad?",
+     "r": "Que un O₂ unido facilita la unión del siguiente."
+    },
+    {
+     "p": "¿Qué residuo une el hierro del hemo?",
+     "r": "La histidina proximal."
+    },
+    {
+     "p": "¿Quién tiene más afinidad por el O₂, mioglobina o hemoglobina?",
+     "r": "La mioglobina."
+    },
+    {
+     "p": "¿Qué cadenas forman la hemoglobina A?",
+     "r": "Dos α y dos β."
+    },
+    {
+     "p": "¿Qué coeficiente de Hill tiene la hemoglobina?",
+     "r": "Unos 2,8."
+    },
+    {
+     "p": "¿Qué causa la agregación de la hemoglobina S?",
+     "r": "La valina 6 de la cadena β."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-07",
+   "nombre": "Enzimas: conceptos, clases y unidades",
+   "resumen": "Qué hace una enzima, cómo se clasifica y en qué unidades se mide.",
+   "hechos": [
+    {
+     "texto": "Las enzimas aumentan la velocidad, pero no cambian el equilibrio.",
+     "preguntas": [
+      "2023-175",
+      "2020-179",
+      "2019-056",
+      "2021-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Reducen la energía de activación.",
+     "preguntas": [
+      "2017-150",
+      "2022-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El centro activo une al sustrato y contiene los residuos que forman y rompen enlaces.",
+     "preguntas": [
+      "2015-175"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Holoenzima = apoenzima + cofactor.",
+     "preguntas": [
+      "2022-137",
+      "2015-216"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Usan proximidad y orientación, y catálisis general ácido-base con transferencia de protones.",
+     "preguntas": [
+      "2017-179",
+      "2018-149",
+      "2021-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las sintasas no usan ATP; las sintetasas sí.",
+     "preguntas": [
+      "2024-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Clases: la DNA polimerasa y la hexoquinasa son transferasas; la fumarasa es una liasa.",
+     "preguntas": [
+      "2025-042",
+      "2026-183",
+      "2017-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las liasas eliminan grupos y forman dobles enlaces. Las ligasas son una de las clases.",
+     "preguntas": [
+      "2019-082",
+      "2016-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una unidad internacional convierte 1 µmol de sustrato por minuto.",
+     "preguntas": [
+      "2022-146",
+      "2019-085"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un katal es 1 mol por segundo, no 1 µmol.",
+     "preguntas": [
+      "2025-016"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La quimotripsina hidroliza enlaces peptídicos: es una proteasa.",
+     "preguntas": [
+      "2015-162",
+      "2015-208",
+      "2020-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La catalasa actúa sobre el peróxido de hidrógeno. La anhidrasa carbónica convierte ácido carbónico en CO₂ y agua.",
+     "preguntas": [
+      "2015-172",
+      "2020-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las carboxipeptidasas A y B se sintetizan en el páncreas exocrino.",
+     "preguntas": [
+      "2014-153"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Las siete clases",
+     "puntos": [
+      "1 oxidorreductasas, 2 transferasas, 3 hidrolasas, 4 liasas, 5 isomerasas, 6 ligasas y 7 translocasas.",
+      "Las translocasas se añadieron en 2018; las preguntas antiguas hablan de seis clases."
+     ]
+    },
+    {
+     "titulo": "Mecanismo",
+     "puntos": [
+      "La tríada catalítica de las serina proteasas es Ser-His-Asp.",
+      "El centro activo es complementario al estado de transición, no al sustrato."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cambia una enzima la constante de equilibrio?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué clase de enzima es la hexoquinasa?",
+     "r": "Transferasa."
+    },
+    {
+     "p": "¿Qué es una UI?",
+     "r": "1 µmol de sustrato por minuto."
+    },
+    {
+     "p": "¿A cuánto equivale un katal?",
+     "r": "A 1 mol por segundo."
+    },
+    {
+     "p": "¿Qué diferencia a una sintetasa de una sintasa?",
+     "r": "Que gasta ATP."
+    },
+    {
+     "p": "¿Qué forma la holoenzima?",
+     "r": "La apoenzima y su cofactor."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-08",
+   "nombre": "Cinética enzimática e inhibición",
+   "resumen": "Significado de Km y efecto de cada inhibidor. Es la pregunta de Bioquímica más repetida.",
+   "hechos": [
+    {
+     "texto": "Km es la concentración de sustrato con la que la velocidad es la mitad de la máxima.",
+     "preguntas": [
+      "2023-170",
+      "2019-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con Vmax 100 µM/min, Km 15 µM y [S] 10 µM, la velocidad es 40 µM/min.",
+     "preguntas": [
+      "2021-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El inhibidor competitivo se une de forma reversible al centro activo.",
+     "preguntas": [
+      "2016-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El competitivo aumenta Km y no cambia Vmax.",
+     "preguntas": [
+      "2018-189",
+      "2015-173",
+      "2020-102",
+      "2017-166",
+      "2023-187",
+      "2014-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El no competitivo reduce Vmax. Decir que la reduce el competitivo es falso.",
+     "preguntas": [
+      "2016-128",
+      "2024-009"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El acompetitivo solo se une al complejo enzima-sustrato.",
+     "preguntas": [
+      "2018-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alopurinol es un inhibidor suicida de la xantina oxidasa.",
+     "preguntas": [
+      "2015-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El número de recambio es una constante catalítica referida a cada centro activo.",
+     "preguntas": [
+      "2019-011",
+      "2017-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El malonato es un inhibidor competitivo de la succinato deshidrogenasa.",
+     "preguntas": [
+      "2025-029"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas",
+     "puntos": [
+      "v = Vmax·[S]/(Km + [S]). k_cat = Vmax/[E]. Eficiencia = k_cat/Km.",
+      "Lineweaver-Burk: corte en y = 1/Vmax; corte en x = −1/Km; pendiente = Km/Vmax."
+     ]
+    },
+    {
+     "titulo": "Inhibidores",
+     "puntos": [
+      "Acompetitivo: bajan Km y Vmax en la misma proporción; rectas paralelas en Lineweaver-Burk.",
+      "No competitivo puro: Km no cambia; las rectas se cortan en el eje x. Competitivo: se cortan en el eje y.",
+      "El competitivo se supera con más sustrato; el no competitivo, no."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué cambia un inhibidor competitivo?",
+     "r": "Aumenta Km; Vmax no cambia."
+    },
+    {
+     "p": "¿Qué cambia uno no competitivo puro?",
+     "r": "Baja Vmax; Km no cambia."
+    },
+    {
+     "p": "¿A qué se une un acompetitivo?",
+     "r": "Al complejo enzima-sustrato."
+    },
+    {
+     "p": "¿Qué es Km?",
+     "r": "La concentración de sustrato que da la mitad de Vmax."
+    },
+    {
+     "p": "¿Qué es k_cat?",
+     "r": "El número de recambio por centro activo."
+    },
+    {
+     "p": "¿Qué inhibidor se supera con más sustrato?",
+     "r": "El competitivo."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-09",
+   "nombre": "Enzimas alostéricas",
+   "resumen": "Sitio regulador, curva sigmoidea y cambios de conformación.",
+   "hechos": [
+    {
+     "texto": "El efector alostérico se une en un sitio distinto del centro activo.",
+     "preguntas": [
+      "2019-044",
+      "2015-176",
+      "2025-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las enzimas alostéricas tienen cinética sigmoidea, señal de unión cooperativa.",
+     "preguntas": [
+      "2024-019",
+      "2021-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cambian de conformación al unir el efector.",
+     "preguntas": [
+      "2019-071"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un activador alostérico suele reducir la Km aparente.",
+     "preguntas": [
+      "2014-205"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Modelos",
+     "puntos": [
+      "Concertado (MWC): todas las subunidades cambian a la vez entre T y R. Secuencial (KNF): cambian una a una.",
+      "En lugar de Km se usa K₀,₅."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "Activador: desplaza la curva a la izquierda. Inhibidor: a la derecha.",
+      "Ejemplos: AMP activa y ATP inhibe la fosfofructoquinasa-1; CTP inhibe la aspartato transcarbamilasa.",
+      "Retroinhibición: el producto final frena la primera enzima propia de su ruta."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde se une un efector alostérico?",
+     "r": "En un sitio distinto del activo."
+    },
+    {
+     "p": "¿Qué forma tiene la curva de una enzima alostérica?",
+     "r": "Sigmoidea."
+    },
+    {
+     "p": "¿Qué hace un activador con la curva?",
+     "r": "La mueve a la izquierda."
+    },
+    {
+     "p": "¿Qué modelo supone un cambio simultáneo de subunidades?",
+     "r": "El concertado."
+    },
+    {
+     "p": "¿Qué inhibe a la aspartato transcarbamilasa?",
+     "r": "El CTP."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-10",
+   "nombre": "Metales en enzimas y defensa antioxidante",
+   "resumen": "Qué metal lleva cada enzima y qué especies reactivas forma el oxígeno.",
+   "hechos": [
+    {
+     "texto": "El cinc está en el centro activo de la carboxipeptidasa A y de muchas metaloproteasas.",
+     "preguntas": [
+      "2025-203",
+      "2014-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glutatión peroxidasa contiene selenio.",
+     "preguntas": [
+      "2021-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ascorbato oxidasa contiene cobre.",
+     "preguntas": [
+      "2020-180"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La superóxido dismutasa puede llevar manganeso (Mn³⁺).",
+     "preguntas": [
+      "2014-118",
+      "2020-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las manganeso-catalasas convierten 2 H₂O₂ en 2 H₂O y O₂.",
+     "preguntas": [
+      "2020-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La formilmetanofurano deshidrogenasa contiene wolframio.",
+     "preguntas": [
+      "2022-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El radical hidroxilo es la especie reactiva de oxígeno más dañina. Se forma sin enzimas.",
+     "preguntas": [
+      "2016-201",
+      "2015-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El superóxido se forma al pasar un solo electrón al oxígeno.",
+     "preguntas": [
+      "2018-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El estrés oxidativo aumenta las especies reactivas de oxígeno.",
+     "preguntas": [
+      "2015-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El glutatión es un tripéptido que protege los grupos sulfhidrilo. No es un dipéptido.",
+     "preguntas": [
+      "2014-229",
+      "2014-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vitamina E es antioxidante.",
+     "preguntas": [
+      "2015-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aluminio no tiene función conocida y puede ser tóxico.",
+     "preguntas": [
+      "2024-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los elementos más abundantes de la materia viva son C, O, H y N.",
+     "preguntas": [
+      "2017-185"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Superóxido dismutasa",
+     "puntos": [
+      "Citosol: Cu/Zn. Mitocondria: Mn. Reacción: 2 O₂⁻ + 2 H⁺ → H₂O₂ + O₂."
+     ]
+    },
+    {
+     "titulo": "Cadena de defensa",
+     "puntos": [
+      "El H₂O₂ se elimina con catalasa o con glutatión peroxidasa; el glutatión oxidado se recupera con NADPH.",
+      "Reacción de Fenton: Fe²⁺ + H₂O₂ → Fe³⁺ + OH⁻ + radical hidroxilo."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué elemento tiene la glutatión peroxidasa?",
+     "r": "Selenio."
+    },
+    {
+     "p": "¿Qué metal tiene la superóxido dismutasa mitocondrial?",
+     "r": "Manganeso."
+    },
+    {
+     "p": "¿Cuál es la especie reactiva más dañina?",
+     "r": "El radical hidroxilo."
+    },
+    {
+     "p": "¿Cuántos aminoácidos tiene el glutatión?",
+     "r": "Tres: Glu, Cys y Gly."
+    },
+    {
+     "p": "¿Qué metal tiene la carboxipeptidasa A?",
+     "r": "Cinc."
+    },
+    {
+     "p": "¿Qué metal causa la reacción de Fenton?",
+     "r": "El hierro."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-11",
+   "nombre": "Vitaminas y coenzimas",
+   "resumen": "Qué vitamina forma cada coenzima y qué reacción facilita.",
+   "hechos": [
+    {
+     "texto": "Son liposolubles A, D, E y K, de origen isoprenoide. No lo son B ni C.",
+     "preguntas": [
+      "2014-203",
+      "2024-012",
+      "2014-151",
+      "2015-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El piridoxal fosfato, derivado de la vitamina B₆, interviene en las transaminaciones.",
+     "preguntas": [
+      "2015-132",
+      "2015-170",
+      "2017-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La biotina transporta CO₂ en las carboxilaciones. Se une de forma covalente a la piruvato carboxilasa.",
+     "preguntas": [
+      "2015-209",
+      "2018-165",
+      "2017-144",
+      "2018-142",
+      "2019-060",
+      "2024-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tiamina es necesaria para oxidar el piruvato.",
+     "preguntas": [
+      "2017-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido fólico transporta unidades de un carbono en distintos estados de oxidación.",
+     "preguntas": [
+      "2020-086"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que pasar tetrahidrofolato a 10-formil-THF genere ATP: lo gasta.",
+     "preguntas": [
+      "2017-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acción de la vitamina B₁₂ está ligada a la del ácido fólico.",
+     "preguntas": [
+      "2023-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para formar metionina desde homocisteína hacen falta N⁵-metil-THF y metilcobalamina.",
+     "preguntas": [
+      "2015-158",
+      "2015-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cobalto(I) de las cobalaminas es muy nucleófilo y transfiere metilos.",
+     "preguntas": [
+      "2022-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La anemia perniciosa se relaciona con la falta de vitamina B₁₂, que contiene cobalto.",
+     "preguntas": [
+      "2021-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La vitamina K es necesaria para formar γ-carboxiglutamato en la protrombina.",
+     "preguntas": [
+      "2014-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hemo no es una coenzima, sino un grupo prostético.",
+     "preguntas": [
+      "2016-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El déficit de hierro no causa anemia megaloblástica.",
+     "preguntas": [
+      "2024-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetil-CoA transporta grupos acetilo.",
+     "preguntas": [
+      "2022-131"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "De vitamina a coenzima",
+     "puntos": [
+      "B₁ da TPP; B₂, FAD y FMN; B₃, NAD⁺ y NADP⁺; B₅, coenzima A; B₆, PLP; B₇, biotina; B₉, THF; B₁₂, metilcobalamina."
+     ]
+    },
+    {
+     "titulo": "Carencias",
+     "puntos": [
+      "B₁: beriberi. B₃: pelagra. C: escorbuto. D: raquitismo. K: hemorragias. B₉ y B₁₂: anemia megaloblástica.",
+      "La B₁₂ necesita el factor intrínseco del estómago para absorberse."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué coenzima usan las transaminasas?",
+     "r": "El piridoxal fosfato."
+    },
+    {
+     "p": "¿Qué vitamina usan las carboxilasas?",
+     "r": "La biotina."
+    },
+    {
+     "p": "¿Qué vitaminas son liposolubles?",
+     "r": "A, D, E y K."
+    },
+    {
+     "p": "¿Qué vitamina necesita la protrombina?",
+     "r": "La K."
+    },
+    {
+     "p": "¿Qué metal contiene la vitamina B₁₂?",
+     "r": "El cobalto."
+    },
+    {
+     "p": "¿Qué coenzima deriva de la vitamina B₁?",
+     "r": "El pirofosfato de tiamina."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-12",
+   "nombre": "Hidratos de carbono: estructura",
+   "resumen": "Enlaces, disacáridos reductores y polisacáridos.",
+   "hechos": [
+    {
+     "texto": "El enlace O-glucosídico une el carbono anomérico de un monosacárido con un −OH de otro.",
+     "preguntas": [
+      "2017-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La sacarosa y la trehalosa no son reductoras.",
+     "preguntas": [
+      "2024-005",
+      "2025-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La prueba de Benedict no detecta los glicósidos.",
+     "preguntas": [
+      "2026-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La maltosa es glucosa α(1→4) glucosa. La lactosa no contiene solo glucosa.",
+     "preguntas": [
+      "2018-226",
+      "2018-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La amilosa tiene enlaces α(1→4).",
+     "preguntas": [
+      "2019-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ribulosa no tiene seis carbonos, sino cinco.",
+     "preguntas": [
+      "2024-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucosa del glucógeno se libera por sus extremos no reductores.",
+     "preguntas": [
+      "2017-146"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Disacáridos",
+     "puntos": [
+      "Sacarosa: glucosa y fructosa, α1↔β2. Lactosa: galactosa β(1→4) glucosa. Trehalosa: glucosa α1↔α1.",
+      "Un azúcar es reductor si conserva un carbono anomérico libre."
+     ]
+    },
+    {
+     "titulo": "Polisacáridos",
+     "puntos": [
+      "Celulosa: glucosa β(1→4). Quitina: N-acetilglucosamina β(1→4). Glucógeno y amilopectina: α(1→4) con ramas α(1→6).",
+      "Epímeros: difieren en un solo carbono; glucosa y galactosa en C4, glucosa y manosa en C2."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por qué no es reductora la sacarosa?",
+     "r": "Porque sus dos carbonos anoméricos están unidos."
+    },
+    {
+     "p": "¿Qué azúcares forman la lactosa?",
+     "r": "Galactosa y glucosa."
+    },
+    {
+     "p": "¿Qué enlace tiene la amilosa?",
+     "r": "α(1→4)."
+    },
+    {
+     "p": "¿Qué enlace tiene la celulosa?",
+     "r": "β(1→4)."
+    },
+    {
+     "p": "¿En qué carbono difieren glucosa y galactosa?",
+     "r": "En el C4."
+    },
+    {
+     "p": "¿Por qué extremo se degrada el glucógeno?",
+     "r": "Por el no reductor."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-13",
+   "nombre": "Glucólisis y fermentación",
+   "resumen": "Pasos irreversibles, fosforilación a nivel de sustrato y destino del piruvato.",
+   "hechos": [
+    {
+     "texto": "La hexoquinasa forma glucosa-6-fosfato.",
+     "preguntas": [
+      "2026-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los pasos irreversibles y regulados son los de hexoquinasa, fosfofructoquinasa-1 y piruvato quinasa.",
+     "preguntas": [
+      "2019-039",
+      "2016-190",
+      "2025-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosfofructoquinasa-1 es la principal reguladora. Su paso gasta ATP.",
+     "preguntas": [
+      "2022-128",
+      "2017-153",
+      "2025-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La gliceraldehído-3-fosfato deshidrogenasa fosforila con fosfato inorgánico.",
+     "preguntas": [
+      "2015-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fosforilan a nivel de sustrato la fosfoglicerato quinasa y la piruvato quinasa, que consume 1 ADP.",
+     "preguntas": [
+      "2016-130",
+      "2018-178",
+      "2017-184"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fosfoenolpiruvato tiene el mayor potencial de transferencia de fosfato. Se forma desde 2-fosfoglicerato.",
+     "preguntas": [
+      "2019-025",
+      "2016-192",
+      "2019-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ni la piruvato carboxilasa ni la glucosa-6-fosfato deshidrogenasa son de la glucólisis.",
+     "preguntas": [
+      "2016-187",
+      "2017-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucoquinasa del hígado tiene una Km mayor que la hexoquinasa.",
+     "preguntas": [
+      "2024-013",
+      "2021-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fermentación regenera NAD⁺. La lactato deshidrogenasa consume NADH.",
+     "preguntas": [
+      "2017-214",
+      "2020-078"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucólisis anaerobia da 2 lactatos y 2 ATP por glucosa.",
+     "preguntas": [
+      "2016-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El músculo en contracción intensa forma más lactato.",
+     "preguntas": [
+      "2022-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los eritrocitos solo obtienen ATP de la glucólisis y acumulan lactato.",
+     "preguntas": [
+      "2014-169",
+      "2022-148",
+      "2018-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las células pasan a la fermentación si falta el aceptor final de electrones.",
+     "preguntas": [
+      "2019-018",
+      "2018-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Efecto Warburg: las células cancerosas consumen mucha glucosa por vía glucolítica.",
+     "preguntas": [
+      "2022-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las levaduras forman acetaldehído en la fermentación; el músculo sano, no.",
+     "preguntas": [
+      "2015-141",
+      "2018-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucólisis no depende de un gradiente de protones.",
+     "preguntas": [
+      "2015-205"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Balance",
+     "puntos": [
+      "Glucosa + 2 NAD⁺ + 2 ADP + 2 Pi → 2 piruvato + 2 NADH + 2 ATP. Gasta 2 ATP y forma 4."
+     ]
+    },
+    {
+     "titulo": "Isoenzimas",
+     "puntos": [
+      "Hexoquinasa: Km baja (0,1 mM), la inhibe la glucosa-6-fosfato. Glucoquinasa: Km alta (10 mM), no la inhibe.",
+      "El arseniato y el fluoruro (enolasa) alteran la vía."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué enzima regula sobre todo la glucólisis?",
+     "r": "La fosfofructoquinasa-1."
+    },
+    {
+     "p": "¿Cuántos ATP netos da la glucólisis?",
+     "r": "2."
+    },
+    {
+     "p": "¿Qué compuesto tiene más potencial de transferir fosfato?",
+     "r": "El fosfoenolpiruvato."
+    },
+    {
+     "p": "¿Para qué sirve la fermentación?",
+     "r": "Para regenerar NAD⁺."
+    },
+    {
+     "p": "¿Qué enzima tiene más afinidad por la glucosa, hexoquinasa o glucoquinasa?",
+     "r": "La hexoquinasa."
+    },
+    {
+     "p": "¿Qué enzimas fosforilan a nivel de sustrato?",
+     "r": "Fosfoglicerato quinasa y piruvato quinasa."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-14",
+   "nombre": "Gluconeogénesis y ciclo de Cori",
+   "resumen": "Sustratos, enzimas propias y lo que no puede convertirse en glucosa.",
+   "hechos": [
+    {
+     "texto": "El lactato es el precursor más importante en cantidad. También sirven la alanina y el glicerol.",
+     "preguntas": [
+      "2019-226",
+      "2017-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetil-CoA y los ácidos grasos de cadena par no dan glucosa en los mamíferos.",
+     "preguntas": [
+      "2018-173",
+      "2015-119",
+      "2017-218",
+      "2017-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Sus precursores no son hidratos de carbono.",
+     "preguntas": [
+      "2014-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El propionil-CoA, de ácidos grasos de cadena impar, sí puede dar glucosa.",
+     "preguntas": [
+      "2015-174",
+      "2014-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fructosa-1,6-bisfosfatasa controla su velocidad. Es irreversible.",
+     "preguntas": [
+      "2016-153",
+      "2024-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piruvato carboxilasa es mitocondrial. Las demás enzimas son citosólicas.",
+     "preguntas": [
+      "2017-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La piruvato carboxilasa cataliza una reacción gluconeogénica y la activa la acetil-CoA.",
+     "preguntas": [
+      "2019-051",
+      "2016-136",
+      "2014-146",
+      "2014-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De piruvato a fosfoenolpiruvato se libera CO₂ y no se necesita coenzima A.",
+     "preguntas": [
+      "2025-019",
+      "2015-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paso de oxalacetato a piruvato no forma parte de la vía.",
+     "preguntas": [
+      "2014-152",
+      "2018-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El malato lleva equivalentes de reducción de la mitocondria al citosol.",
+     "preguntas": [
+      "2017-132",
+      "2016-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucosa-6-fosfato es común a las vías desde lactato y desde glicerol.",
+     "preguntas": [
+      "2017-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosfoglucosa isomerasa participa en la glucólisis y en la gluconeogénesis.",
+     "preguntas": [
+      "2019-029"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Consume más energía de la que da la glucólisis.",
+     "preguntas": [
+      "2020-101"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se realiza en el hígado, el riñón y, en ayuno, el intestino. La plantilla de 2022 dice «corteza adrenal».",
+     "preguntas": [
+      "2022-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Ciclo de Cori: el lactato muscular se convierte en glucosa en el hígado.",
+     "preguntas": [
+      "2019-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El músculo no libera glucosa porque carece de glucosa-6-fosfatasa.",
+     "preguntas": [
+      "2020-088"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hexoquinasa y glucosa-6-fosfatasa forman un ciclo de sustrato.",
+     "preguntas": [
+      "2018-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclo del glioxilato permite a plantas y bacterias obtener glucosa desde ácidos grasos.",
+     "preguntas": [
+      "2024-003"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Los tres rodeos",
+     "puntos": [
+      "Piruvato carboxilasa y PEP carboxiquinasa; fructosa-1,6-bisfosfatasa; glucosa-6-fosfatasa.",
+      "Coste desde 2 piruvatos: 4 ATP, 2 GTP y 2 NADH."
+     ]
+    },
+    {
+     "titulo": "Detalles",
+     "puntos": [
+      "La glucosa-6-fosfatasa está en el retículo endoplásmico de hígado y riñón.",
+      "La alanina llega desde el músculo en el ciclo glucosa-alanina.",
+      "El glicerol entra como dihidroxiacetona fosfato.",
+      "El propionil-CoA entra como succinil-CoA.",
+      "Los rodeos evitan los tres pasos irreversibles de la glucólisis: piruvato quinasa, fosfofructoquinasa-1 y hexoquinasa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Pueden los mamíferos hacer glucosa desde acetil-CoA?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué enzima de la vía es mitocondrial?",
+     "r": "La piruvato carboxilasa."
+    },
+    {
+     "p": "¿Qué la activa?",
+     "r": "La acetil-CoA."
+    },
+    {
+     "p": "¿Por qué el músculo no exporta glucosa?",
+     "r": "Porque no tiene glucosa-6-fosfatasa."
+    },
+    {
+     "p": "¿Qué es el ciclo de Cori?",
+     "r": "El paso de lactato muscular a glucosa en el hígado."
+    },
+    {
+     "p": "¿Qué enzima controla la gluconeogénesis?",
+     "r": "La fructosa-1,6-bisfosfatasa."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-15",
+   "nombre": "Regulación hormonal y alostérica del metabolismo de la glucosa",
+   "resumen": "Insulina, glucagón, AMP, citrato y fructosa-2,6-bisfosfato. Es el tema con más preguntas de Metabolismo.",
+   "hechos": [
+    {
+     "texto": "La fructosa-2,6-bisfosfato activa la glucólisis e inhibe la gluconeogénesis. Las regula de forma recíproca.",
+     "preguntas": [
+      "2015-151",
+      "2020-099",
+      "2016-176",
+      "2019-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El AMP activa la fosfofructoquinasa-1 e inhibe la gluconeogénesis.",
+     "preguntas": [
+      "2018-204",
+      "2018-198",
+      "2025-006"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El citrato reduce la glucólisis.",
+     "preguntas": [
+      "2020-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetil-CoA activa la gluconeogénesis.",
+     "preguntas": [
+      "2018-162",
+      "2016-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fructosa-1,6-bisfosfato activa la piruvato quinasa.",
+     "preguntas": [
+      "2019-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La AMPK se activa cuando la carga energética es baja.",
+     "preguntas": [
+      "2020-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina favorece la captación de glucosa, la glucólisis y la lipogénesis.",
+     "preguntas": [
+      "2023-172",
+      "2024-025",
+      "2019-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la insulina active la gluconeogénesis.",
+     "preguntas": [
+      "2022-145",
+      "2015-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El glucagón activa la gluconeogénesis hepática y la proteína quinasa A. No activa la síntesis de glucógeno.",
+     "preguntas": [
+      "2014-209",
+      "2014-172",
+      "2015-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un ATP alto estimula la secreción de insulina.",
+     "preguntas": [
+      "2014-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "GLUT4, en músculo y grasa, depende de la insulina.",
+     "preguntas": [
+      "2019-054",
+      "2022-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "GLUT2 es el transportador del hepatocito.",
+     "preguntas": [
+      "2024-038",
+      "2017-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El transportador de glucosa del cerebro tiene afinidad alta y Km baja.",
+     "preguntas": [
+      "2022-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hígado convierte el etanol en acetaldehído. El etanol se absorbe por difusión pasiva.",
+     "preguntas": [
+      "2014-116",
+      "2025-018",
+      "2016-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El alcohol puede causar hipoglucemia: el exceso de NADH desvía el piruvato a lactato.",
+     "preguntas": [
+      "2024-210"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fructosa-2,6-bisfosfato",
+     "puntos": [
+      "La forma la fosfofructoquinasa-2. En el hígado, el glucagón la fosforila y baja la fructosa-2,6-bisfosfato."
+     ]
+    },
+    {
+     "titulo": "Transportadores",
+     "puntos": [
+      "GLUT1: hematíe y barrera hematoencefálica. GLUT2: hígado, páncreas e intestino. GLUT3: neurona. GLUT4: músculo y grasa. GLUT5: fructosa."
+     ]
+    },
+    {
+     "titulo": "Regla general",
+     "puntos": [
+      "Insulina: predominan las enzimas desfosforiladas. Glucagón y adrenalina: predominan las fosforiladas.",
+      "El ATP cierra los canales de K⁺ de la célula β, entra Ca²⁺ y sale la insulina.",
+      "El citrato sube cuando sobra energía e inhibe la fosfofructoquinasa-1."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué hace la fructosa-2,6-bisfosfato?",
+     "r": "Activa la glucólisis e inhibe la gluconeogénesis."
+    },
+    {
+     "p": "¿Qué activa la fosfofructoquinasa-1?",
+     "r": "El AMP y la fructosa-2,6-bisfosfato."
+    },
+    {
+     "p": "¿Qué transportador depende de insulina?",
+     "r": "GLUT4."
+    },
+    {
+     "p": "¿Qué transportador tiene el hígado?",
+     "r": "GLUT2."
+    },
+    {
+     "p": "¿Cuándo se activa la AMPK?",
+     "r": "Con poca energía celular."
+    },
+    {
+     "p": "¿Por qué el alcohol causa hipoglucemia?",
+     "r": "Porque sube el NADH y el piruvato pasa a lactato."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-16",
+   "nombre": "Metabolismo del glucógeno",
+   "resumen": "Fosforilasa, sintasa y su control por fosforilación.",
+   "hechos": [
+    {
+     "texto": "La glucógeno fosforilasa libera glucosa-1-fosfato por fosforolisis.",
+     "preguntas": [
+      "2018-170",
+      "2017-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucógeno sintasa se inhibe al fosforilarse.",
+     "preguntas": [
+      "2021-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adrenalina estimula la degradación del glucógeno.",
+     "preguntas": [
+      "2018-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adrenalina en el músculo y el glucagón en el hígado activan la adenilato ciclasa.",
+     "preguntas": [
+      "2016-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina activa la síntesis: desactiva la glucógeno sintasa quinasa.",
+     "preguntas": [
+      "2017-199",
+      "2019-080"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La glucogenina es el cebador de las nuevas cadenas.",
+     "preguntas": [
+      "2015-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosforilasa no participa en la síntesis. La glucosa-6-fosfato deshidrogenasa no participa en esta vía.",
+     "preguntas": [
+      "2024-033",
+      "2014-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosforilasa muscular se regula por efectores alostéricos y por fosforilación.",
+     "preguntas": [
+      "2016-197"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Enzimas",
+     "puntos": [
+      "Síntesis: UDP-glucosa, glucógeno sintasa (α1→4) y enzima ramificante (α1→6).",
+      "Degradación: fosforilasa, enzima desramificante y fosfoglucomutasa."
+     ]
+    },
+    {
+     "titulo": "Control",
+     "puntos": [
+      "Cascada: AMP cíclico, proteína quinasa A, fosforilasa quinasa y fosforilasa a (activa).",
+      "El AMP activa la fosforilasa muscular; la glucosa-6-fosfato y el ATP la inhiben. En el hígado la inhibe la glucosa."
+     ]
+    },
+    {
+     "titulo": "Glucogenosis",
+     "puntos": [
+      "Von Gierke (tipo I): falta glucosa-6-fosfatasa. McArdle (tipo V): falta la fosforilasa muscular."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué producto da la fosforilasa?",
+     "r": "Glucosa-1-fosfato."
+    },
+    {
+     "p": "¿Qué le hace la fosforilación a la glucógeno sintasa?",
+     "r": "La inactiva."
+    },
+    {
+     "p": "¿Qué proteína inicia el glucógeno?",
+     "r": "La glucogenina."
+    },
+    {
+     "p": "¿Qué enzima desactiva la insulina para activar la síntesis?",
+     "r": "La glucógeno sintasa quinasa."
+    },
+    {
+     "p": "¿Qué falta en la enfermedad de McArdle?",
+     "r": "La fosforilasa muscular."
+    },
+    {
+     "p": "¿Qué donador usa la síntesis de glucógeno?",
+     "r": "UDP-glucosa."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-17",
+   "nombre": "Vía de las pentosas fosfato",
+   "resumen": "Para qué sirve, cómo se regula y qué productos da.",
+   "hechos": [
+    {
+     "texto": "Sus dos funciones son producir NADPH y ribosa-5-fosfato.",
+     "preguntas": [
+      "2026-175",
+      "2017-141",
+      "2016-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es la vía principal de formación de NADPH. Este se forma en la fase oxidativa.",
+     "preguntas": [
+      "2016-188",
+      "2025-002",
+      "2014-202",
+      "2015-182"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La mayor parte del NADPH para sintetizar ácidos grasos procede de esta vía.",
+     "preguntas": [
+      "2018-158",
+      "2021-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La enzima clave es la glucosa-6-fosfato deshidrogenasa.",
+     "preguntas": [
+      "2015-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El NADP⁺ es su principal regulador, positivo.",
+     "preguntas": [
+      "2017-201",
+      "2014-196"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De glucosa-6-fosfato a ribulosa-5-fosfato se forman 2 NADPH.",
+     "preguntas": [
+      "2018-235"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ribosa-5-fosfato se obtiene al isomerizar la ribulosa-5-fosfato.",
+     "preguntas": [
+      "2016-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La transcetolasa da sedoheptulosa-7-fosfato y gliceraldehído-3-fosfato.",
+     "preguntas": [
+      "2015-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si la célula solo necesita NADPH, los carbonos de la glucosa salen como CO₂.",
+     "preguntas": [
+      "2017-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No es una ruta cerrada: se adapta a lo que la célula necesita.",
+     "preguntas": [
+      "2022-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosfoglucosa isomerasa no se considera enzima de esta vía.",
+     "preguntas": [
+      "2021-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ribosas de la dieta proceden de los ácidos nucleicos.",
+     "preguntas": [
+      "2017-227"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases",
+     "puntos": [
+      "Oxidativa: irreversible, da 2 NADPH y CO₂. No oxidativa: reversible, con transcetolasa (TPP, mueve 2 C) y transaldolasa (mueve 3 C)."
+     ]
+    },
+    {
+     "titulo": "Importancia clínica",
+     "puntos": [
+      "El déficit de glucosa-6-fosfato deshidrogenasa causa hemólisis con fármacos oxidantes y habas.",
+      "En el hematíe, el NADPH mantiene reducido el glutatión.",
+      "La ribosa-5-fosfato se usa para sintetizar nucleótidos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dos productos da la vía?",
+     "r": "NADPH y ribosa-5-fosfato."
+    },
+    {
+     "p": "¿Qué regula la vía?",
+     "r": "El cociente NADP⁺/NADPH."
+    },
+    {
+     "p": "¿Cuántos NADPH da la fase oxidativa?",
+     "r": "2 por glucosa-6-fosfato."
+    },
+    {
+     "p": "¿Qué coenzima usa la transcetolasa?",
+     "r": "TPP."
+    },
+    {
+     "p": "¿Qué enfermedad causa el déficit de su enzima clave?",
+     "r": "Una anemia hemolítica."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-18",
+   "nombre": "Piruvato deshidrogenasa y destino del piruvato",
+   "resumen": "El complejo que une la glucólisis con el ciclo de Krebs.",
+   "hechos": [
+    {
+     "texto": "El complejo transforma piruvato en acetil-CoA, CO₂ y NADH.",
+     "preguntas": [
+      "2019-083"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Usa pirofosfato de tiamina y FAD como coenzimas.",
+     "preguntas": [
+      "2017-134",
+      "2018-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que su reacción sea reversible en la célula.",
+     "preguntas": [
+      "2026-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetil-CoA es el punto donde confluyen los catabolismos de azúcares, lípidos y proteínas.",
+     "preguntas": [
+      "2019-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetil-CoA es precursora del colesterol.",
+     "preguntas": [
+      "2019-032"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Componentes",
+     "puntos": [
+      "E1: piruvato deshidrogenasa (TPP). E2: dihidrolipoil transacetilasa (lipoato y CoA). E3: dihidrolipoil deshidrogenasa (FAD y NAD⁺)."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "La inhiben acetil-CoA, NADH, ATP y la fosforilación por su quinasa.",
+      "La activan ADP, Ca²⁺ y la insulina, a través de la fosfatasa."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "El déficit de tiamina y el arsénico bloquean el complejo y sube el lactato.",
+      "El complejo α-cetoglutarato deshidrogenasa tiene la misma organización y las mismas coenzimas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué productos da la piruvato deshidrogenasa?",
+     "r": "Acetil-CoA, CO₂ y NADH."
+    },
+    {
+     "p": "¿Cuántas coenzimas usa?",
+     "r": "Cinco: TPP, lipoato, CoA, FAD y NAD⁺."
+    },
+    {
+     "p": "¿Es reversible?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué la inhibe?",
+     "r": "Acetil-CoA, NADH y ATP."
+    },
+    {
+     "p": "¿Cómo queda al fosforilarse?",
+     "r": "Inactiva."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-19",
+   "nombre": "Ciclo de Krebs",
+   "resumen": "Reacciones, enzimas y balance del ciclo. Caen dos o tres preguntas cada año.",
+   "hechos": [
+    {
+     "texto": "La acetil-CoA y el oxalacetato forman citrato. En ese paso, el de la citrato sintasa, entra agua.",
+     "preguntas": [
+      "2017-191",
+      "2026-178",
+      "2016-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La isomerización a isocitrato convierte un alcohol terciario en uno secundario, más fácil de oxidar.",
+     "preguntas": [
+      "2019-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se libera CO₂ de isocitrato a α-cetoglutarato y de α-cetoglutarato a succinil-CoA.",
+     "preguntas": [
+      "2018-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosforilación a nivel de sustrato es la de succinil-CoA a succinato, con la succinil-CoA sintetasa.",
+     "preguntas": [
+      "2018-174",
+      "2014-179",
+      "2016-226"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tres oxidaciones usan NAD⁺ y una usa FAD.",
+     "preguntas": [
+      "2014-123",
+      "2016-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Por cada acetil-CoA se forma un solo GTP. Ni 2 GTP ni 2 ATP son correctos.",
+     "preguntas": [
+      "2023-184",
+      "2022-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La succinato deshidrogenasa está en la membrana mitocondrial interna. Usa FAD y da fumarato.",
+     "preguntas": [
+      "2019-023",
+      "2016-123",
+      "2017-136",
+      "2019-012",
+      "2024-014",
+      "2014-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La α-cetoglutarato deshidrogenasa necesita TPP y no usa NADP⁺.",
+     "preguntas": [
+      "2016-206",
+      "2014-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De malato a oxalacetato hay una deshidrogenación.",
+     "preguntas": [
+      "2016-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Favorecen el ciclo un ADP y un NAD⁺ altos.",
+     "preguntas": [
+      "2021-015",
+      "2023-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las reacciones anapleróticas reponen sus intermediarios.",
+     "preguntas": [
+      "2019-063",
+      "2017-127",
+      "2021-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclo ocurre en la mitocondria, no en el citosol. La plantilla de 2026 resume su función como producir energía en forma de ATP.",
+     "preguntas": [
+      "2025-003",
+      "2026-167"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Balance por acetil-CoA",
+     "puntos": [
+      "3 NADH, 1 FADH₂, 1 GTP y 2 CO₂: unos 10 ATP."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "Enzimas clave: citrato sintasa, isocitrato deshidrogenasa y α-cetoglutarato deshidrogenasa.",
+      "Las inhiben NADH y ATP; las activan ADP y Ca²⁺."
+     ]
+    },
+    {
+     "titulo": "Trampas",
+     "puntos": [
+      "La principal reacción anaplerótica es la de la piruvato carboxilasa.",
+      "El fluoroacetato bloquea la aconitasa."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué enzima del ciclo está en la membrana?",
+     "r": "La succinato deshidrogenasa."
+    },
+    {
+     "p": "¿Cuántos NADH da cada vuelta?",
+     "r": "3."
+    },
+    {
+     "p": "¿En qué paso se forma GTP?",
+     "r": "De succinil-CoA a succinato."
+    },
+    {
+     "p": "¿Qué coenzima reduce la succinato deshidrogenasa?",
+     "r": "FAD."
+    },
+    {
+     "p": "¿Qué es una reacción anaplerótica?",
+     "r": "La que repone intermediarios del ciclo."
+    },
+    {
+     "p": "¿Cuántos CO₂ salen por vuelta?",
+     "r": "2."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-20",
+   "nombre": "Cadena de transporte de electrones",
+   "resumen": "Complejos, ubiquinona y punto de acción de los inhibidores.",
+   "hechos": [
+    {
+     "texto": "La ubiquinona es una quinona hidrofóbica que transporta electrones. Su forma reducida es el ubiquinol.",
+     "preguntas": [
+      "2022-143",
+      "2017-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El complejo II, succinato-coenzima Q reductasa, no bombea protones.",
+     "preguntas": [
+      "2014-216",
+      "2018-166",
+      "2015-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El complejo II no tiene subunidades codificadas por el DNA mitocondrial.",
+     "preguntas": [
+      "2024-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El complejo III es la coenzima Q-citocromo c oxidorreductasa.",
+     "preguntas": [
+      "2017-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El complejo IV, citocromo oxidasa, pasa los electrones del citocromo c al oxígeno y forma agua.",
+     "preguntas": [
+      "2021-019",
+      "2016-135",
+      "2019-059",
+      "2014-217",
+      "2015-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cianuro se une al hierro del citocromo a₃ y bloquea el transporte.",
+     "preguntas": [
+      "2016-152",
+      "2017-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ATP sintasa no es un transportador de electrones.",
+     "preguntas": [
+      "2018-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La velocidad del transporte la marca la necesidad de ATP, es decir, la relación ATP/ADP.",
+     "preguntas": [
+      "2017-133",
+      "2015-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El flujo cíclico de la fotosíntesis genera ATP sin reducir NADP⁺.",
+     "preguntas": [
+      "2014-183"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La clorofila es verde porque absorbe la luz roja y la azul.",
+     "preguntas": [
+      "2015-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los transportadores de electrones incluyen NADH, flavinas, ubiquinona y citocromos.",
+     "preguntas": [
+      "2014-140"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Protones bombeados por cada 2 electrones",
+     "puntos": [
+      "Complejo I: 4. Complejo II: 0. Complejo III: 4. Complejo IV: 2."
+     ]
+    },
+    {
+     "titulo": "Inhibidores",
+     "puntos": [
+      "I: rotenona y amital. III: antimicina A. IV: cianuro, CO y azida."
+     ]
+    },
+    {
+     "titulo": "Orden",
+     "puntos": [
+      "NADH → I → Q → III → citocromo c → IV → O₂. El succinato entra por II a Q.",
+      "El citocromo c es soluble y está en el espacio intermembrana."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué complejo no bombea protones?",
+     "r": "El II."
+    },
+    {
+     "p": "¿Qué complejo reduce el oxígeno?",
+     "r": "El IV."
+    },
+    {
+     "p": "¿Qué complejo bloquea el cianuro?",
+     "r": "El IV."
+    },
+    {
+     "p": "¿Qué inhibe la rotenona?",
+     "r": "El complejo I."
+    },
+    {
+     "p": "¿Cómo se llama la forma reducida de la coenzima Q?",
+     "r": "Ubiquinol."
+    },
+    {
+     "p": "¿Cuál es el aceptor final?",
+     "r": "El oxígeno."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-21",
+   "nombre": "ATP sintasa, acoplamiento y lanzaderas",
+   "resumen": "Teoría quimiosmótica, desacoplantes y transporte a través de la membrana interna.",
+   "hechos": [
+    {
+     "texto": "La energía del transporte de electrones se conserva como un gradiente de protones.",
+     "preguntas": [
+      "2022-127",
+      "2020-097",
+      "2016-210",
+      "2017-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosforilación oxidativa ocurre en la membrana mitocondrial interna.",
+     "preguntas": [
+      "2017-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fuerza protón-motriz cambia la conformación de la ATP sintasa.",
+     "preguntas": [
+      "2015-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "F₀ es una proteína integral de membrana y el canal de los protones.",
+     "preguntas": [
+      "2026-184",
+      "2019-057",
+      "2021-027",
+      "2024-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "F₁ contiene la actividad catalítica. Aislada, hidroliza ATP. La enzima se llama también F₀F₁-ATPasa.",
+     "preguntas": [
+      "2016-149",
+      "2016-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Transporte y fosforilación son procesos distintos, pero acoplados.",
+     "preguntas": [
+      "2015-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al desacoplar, se detiene la fosforilación, pero sigue el transporte y el consumo de O₂.",
+     "preguntas": [
+      "2019-035",
+      "2016-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El 2,4-dinitrofenol devuelve H⁺ a la matriz y reduce la formación de ATP.",
+     "preguntas": [
+      "2017-156",
+      "2016-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Está regulada por la carga energética de la célula.",
+     "preguntas": [
+      "2014-193"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ADP entra en la matriz solo si sale ATP. Hay transportadores para ADP y para fosfato.",
+     "preguntas": [
+      "2018-200",
+      "2017-171",
+      "2016-151"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La respiración da unos 30 ATP por glucosa.",
+     "preguntas": [
+      "2018-211"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosforilación oxidativa produce más ATP directo que las demás opciones ofrecidas.",
+     "preguntas": [
+      "2025-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lanzadera malato-aspartato lleva los electrones del NADH citosólico a la mitocondria.",
+     "preguntas": [
+      "2023-169"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lanzadera del glicerol-3-fosfato no necesita transportador en la membrana interna.",
+     "preguntas": [
+      "2025-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La hidrólisis del ATP libera energía, entre otras causas, por la estabilización por resonancia de sus productos.",
+     "preguntas": [
+      "2015-157"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rendimiento",
+     "puntos": [
+      "NADH: 2,5 ATP. FADH₂: 1,5 ATP. Cada ATP cuesta unos 4 H⁺.",
+      "Glucosa: 30 ATP con la lanzadera del glicerol-3-fosfato y 32 con la de malato-aspartato."
+     ]
+    },
+    {
+     "titulo": "Inhibidores",
+     "puntos": [
+      "Oligomicina: bloquea F₀ y para también el transporte. Atractilósido: bloquea el intercambio ADP/ATP.",
+      "La termogenina (UCP1) de la grasa parda desacopla y produce calor."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué hace un desacoplante con el consumo de O₂?",
+     "r": "Lo mantiene o lo aumenta."
+    },
+    {
+     "p": "¿Qué parte de la ATP sintasa es el canal?",
+     "r": "F₀."
+    },
+    {
+     "p": "¿Qué parte cataliza la síntesis?",
+     "r": "F₁."
+    },
+    {
+     "p": "¿Cuántos ATP rinde un NADH?",
+     "r": "2,5."
+    },
+    {
+     "p": "¿Qué bloquea la oligomicina?",
+     "r": "El canal F₀."
+    },
+    {
+     "p": "¿Qué lanzadera rinde más ATP?",
+     "r": "La de malato-aspartato."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-22",
+   "nombre": "Lípidos: estructura y clasificación",
+   "resumen": "Ácidos grasos, glicerofosfolípidos y esfingolípidos. El QIR pregunta de qué se compone cada uno.",
+   "hechos": [
+    {
+     "texto": "Los ácidos grasos insaturados naturales suelen ser cis. Los trans proceden sobre todo de la hidrogenación industrial.",
+     "preguntas": [
+      "2026-166",
+      "2021-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que hidrogenar un aceite reduzca su temperatura de fusión: la sube.",
+     "preguntas": [
+      "2022-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido araquidónico tiene 20 carbonos. El linolénico (18:3) es poliinsaturado.",
+     "preguntas": [
+      "2019-016",
+      "2014-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ceramida es esfingosina unida por enlace amida a un ácido graso.",
+     "preguntas": [
+      "2018-216",
+      "2019-010"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La esfingomielina es una ceramida con fosforilcolina.",
+     "preguntas": [
+      "2024-028"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los gangliósidos son glicoesfingolípidos con ácido siálico.",
+     "preguntas": [
+      "2023-160",
+      "2017-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los gangliósidos se acumulan en la enfermedad de Tay-Sachs.",
+     "preguntas": [
+      "2019-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cerebrósidos y gangliósidos son esfingolípidos.",
+     "preguntas": [
+      "2015-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cardiolipina contiene fosfato y al hidrolizarse da ácido fosfatídico.",
+     "preguntas": [
+      "2017-204",
+      "2025-015"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ácido fosfatídico, la fosfatidilcolina y el fosfatidilinositol son glicerofosfolípidos.",
+     "preguntas": [
+      "2018-148",
+      "2017-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las ceras son ésteres de un ácido graso y un alcohol de cadena larga.",
+     "preguntas": [
+      "2018-188"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tromboxanos inducen la agregación de las plaquetas.",
+     "preguntas": [
+      "2015-206"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Eicosanoides",
+     "puntos": [
+      "El araquidonato da prostaglandinas y tromboxanos por la ciclooxigenasa, y leucotrienos por la lipooxigenasa."
+     ]
+    },
+    {
+     "titulo": "Punto de fusión",
+     "puntos": [
+      "Sube con la longitud y baja con los dobles enlaces cis."
+     ]
+    },
+    {
+     "titulo": "Esfingolípidos",
+     "puntos": [
+      "Cerebrósido: ceramida con un azúcar. Globósido: con varios. Gangliósido: con azúcares y ácido siálico.",
+      "La cardiolipina es típica de la membrana mitocondrial interna.",
+      "El ácido fosfatídico es glicerol con dos ácidos grasos y un fosfato."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué forma la ceramida?",
+     "r": "Esfingosina y un ácido graso por enlace amida."
+    },
+    {
+     "p": "¿Qué distingue a un gangliósido?",
+     "r": "El ácido siálico."
+    },
+    {
+     "p": "¿Qué enfermedad acumula gangliósidos?",
+     "r": "La de Tay-Sachs."
+    },
+    {
+     "p": "¿Cuántos carbonos tiene el ácido araquidónico?",
+     "r": "20."
+    },
+    {
+     "p": "¿Qué es una cera?",
+     "r": "Un éster de ácido graso y alcohol de cadena larga."
+    },
+    {
+     "p": "¿Dónde abunda la cardiolipina?",
+     "r": "En la membrana mitocondrial interna."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-23",
+   "nombre": "Membranas biológicas",
+   "resumen": "Fluidez, asimetría y proteínas de membrana.",
+   "hechos": [
+    {
+     "texto": "Más ácidos grasos insaturados dan más fluidez.",
+     "preguntas": [
+      "2015-168",
+      "2016-148",
+      "2018-212",
+      "2014-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El colesterol modifica la fluidez de la membrana.",
+     "preguntas": [
+      "2019-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los tres lípidos principales de las membranas son fosfolípidos, esfingolípidos y colesterol.",
+     "preguntas": [
+      "2017-231",
+      "2016-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las dos capas suelen tener distinta composición.",
+     "preguntas": [
+      "2017-170"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los componentes no se unen de forma covalente entre sí.",
+     "preguntas": [
+      "2015-197"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las balsas lipídicas son zonas dinámicas de colesterol y esfingolípidos, más gruesas y menos fluidas.",
+     "preguntas": [
+      "2021-030",
+      "2016-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El isopentenil pirofosfato no es un lípido de membrana.",
+     "preguntas": [
+      "2014-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas ancladas por glucosilfosfatidilinositol están siempre en la cara extracelular.",
+     "preguntas": [
+      "2016-166",
+      "2017-219"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los azúcares de los glicolípidos los añaden glicosiltransferasas.",
+     "preguntas": [
+      "2015-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas transmembrana cruzan la bicapa y tienen segmentos hidrófobos.",
+     "preguntas": [
+      "2019-043"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fluidez",
+     "puntos": [
+      "La aumentan: insaturaciones cis, cadenas cortas y temperatura. El colesterol actúa de tampón: frena a T alta y evita la rigidez a T baja."
+     ]
+    },
+    {
+     "titulo": "Asimetría",
+     "puntos": [
+      "Cara externa: fosfatidilcolina, esfingomielina y glicolípidos. Cara interna: fosfatidilserina, fosfatidiletanolamina y fosfatidilinositol.",
+      "La fosfatidilserina en la cara externa señala apoptosis."
+     ]
+    },
+    {
+     "titulo": "Movimiento",
+     "puntos": [
+      "La difusión lateral es rápida; el paso de una capa a otra (flip-flop) es muy lento sin flipasas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué aumenta la fluidez de una membrana?",
+     "r": "Los ácidos grasos insaturados."
+    },
+    {
+     "p": "¿En qué cara están las proteínas con ancla GPI?",
+     "r": "En la extracelular."
+    },
+    {
+     "p": "¿Qué contiene una balsa lipídica?",
+     "r": "Colesterol y esfingolípidos."
+    },
+    {
+     "p": "¿Son simétricas las dos capas?",
+     "r": "No."
+    },
+    {
+     "p": "¿Qué fosfolípido señala apoptosis en la cara externa?",
+     "r": "La fosfatidilserina."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-24",
+   "nombre": "Oxidación de los ácidos grasos",
+   "resumen": "Activación, lanzadera de carnitina y pasos de la β-oxidación.",
+   "hechos": [
+    {
+     "texto": "Los ácidos grasos se activan al unirse al grupo tiol de la coenzima A.",
+     "preguntas": [
+      "2018-199",
+      "2023-161"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los de cadena larga entran en la mitocondria unidos a carnitina.",
+     "preguntas": [
+      "2025-027",
+      "2018-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acil-CoA deshidrogenasa no participa en ese transporte.",
+     "preguntas": [
+      "2016-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El malonil-CoA inhibe la carnitina aciltransferasa I. Así no se oxidan mientras se sintetizan.",
+     "preguntas": [
+      "2020-100"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Pasos: deshidrogenación, hidratación, deshidrogenación y tiólisis.",
+     "preguntas": [
+      "2018-223"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La primera oxidación convierte acil-CoA en enoil-CoA.",
+     "preguntas": [
+      "2019-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cada vuelta libera una acetil-CoA.",
+     "preguntas": [
+      "2023-168",
+      "2024-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La peroxidasa no es una enzima de la vía.",
+     "preguntas": [
+      "2018-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cadena impar deja propionil-CoA, que pasa a succinil-CoA y entra en el ciclo de Krebs.",
+     "preguntas": [
+      "2016-203",
+      "2015-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La degradación del ácido fitánico también da propionil-CoA.",
+     "preguntas": [
+      "2016-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adrenalina y el glucagón movilizan la grasa de los adipocitos.",
+     "preguntas": [
+      "2019-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lipoproteína lipasa hidroliza los triacilgliceroles de las lipoproteínas.",
+     "preguntas": [
+      "2016-223"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Balance del palmitato (C16)",
+     "puntos": [
+      "7 vueltas: 8 acetil-CoA, 7 FADH₂ y 7 NADH. Neto: 106 ATP, tras restar 2 por la activación."
+     ]
+    },
+    {
+     "titulo": "Propionil-CoA",
+     "puntos": [
+      "Su paso a succinil-CoA necesita biotina y vitamina B₁₂."
+     ]
+    },
+    {
+     "titulo": "Comparación",
+     "puntos": [
+      "La β-oxidación peroxisómica acorta las cadenas muy largas y produce H₂O₂.",
+      "La lipasa sensible a hormonas hidroliza los triacilgliceroles; se activa al fosforilarla la proteína quinasa A.",
+      "La acil-CoA sintetasa activa el ácido graso con gasto de ATP."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué molécula lleva los ácidos grasos a la matriz?",
+     "r": "La carnitina."
+    },
+    {
+     "p": "¿Qué inhibe la carnitina aciltransferasa I?",
+     "r": "El malonil-CoA."
+    },
+    {
+     "p": "¿Cuáles son los cuatro pasos?",
+     "r": "Deshidrogenación, hidratación, deshidrogenación y tiólisis."
+    },
+    {
+     "p": "¿Qué da un ácido graso de cadena impar?",
+     "r": "Propionil-CoA al final."
+    },
+    {
+     "p": "¿Cuántas acetil-CoA da el palmitato?",
+     "r": "8."
+    },
+    {
+     "p": "¿Qué hormonas movilizan la grasa?",
+     "r": "Adrenalina y glucagón."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-25",
+   "nombre": "Cuerpos cetónicos y adaptación al ayuno",
+   "resumen": "Dónde se forman, quién los usa y qué ocurre en el ayuno prolongado.",
+   "hechos": [
+    {
+     "texto": "Son acetoacetato, β-hidroxibutirato y acetona.",
+     "preguntas": [
+      "2026-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se forman en la mitocondria del hígado desde la acetil-CoA de la β-oxidación.",
+     "preguntas": [
+      "2018-132",
+      "2017-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El HMG-CoA es el precursor inmediato del acetoacetato.",
+     "preguntas": [
+      "2014-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ayuno prolongado aumentan y son el combustible principal del cerebro.",
+     "preguntas": [
+      "2019-005",
+      "2019-088",
+      "2017-148",
+      "2020-081",
+      "2016-141"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El organismo en ayuno largo usa sobre todo ácidos grasos y cuerpos cetónicos. El hígado sigue formándolos.",
+     "preguntas": [
+      "2014-223",
+      "2016-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los eritrocitos no pueden usarlos, porque no tienen mitocondrias.",
+     "preguntas": [
+      "2017-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las rutas anabólicas son divergentes: forman muchos productos complejos.",
+     "preguntas": [
+      "2022-147"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síntesis",
+     "puntos": [
+      "2 acetil-CoA → acetoacetil-CoA → HMG-CoA → acetoacetato y acetil-CoA. El acetoacetato da β-hidroxibutirato o acetona."
+     ]
+    },
+    {
+     "titulo": "Uso",
+     "puntos": [
+      "El hígado no los consume: le falta la β-cetoacil-CoA transferasa."
+     ]
+    },
+    {
+     "titulo": "Ayuno",
+     "puntos": [
+      "Primeras 24 h: glucógeno hepático. Días siguientes: gluconeogénesis. Más de 3 días: cetogénesis y ahorro de proteínas.",
+      "En la diabetes tipo 1 sin tratar, su exceso causa cetoacidosis."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Dónde se forman los cuerpos cetónicos?",
+     "r": "En la mitocondria del hígado."
+    },
+    {
+     "p": "¿Qué intermediario precede al acetoacetato?",
+     "r": "El HMG-CoA."
+    },
+    {
+     "p": "¿Qué células no los usan nunca?",
+     "r": "Los eritrocitos."
+    },
+    {
+     "p": "¿Por qué no los consume el hígado?",
+     "r": "Porque le falta la transferasa que los activa."
+    },
+    {
+     "p": "¿Qué usa el cerebro en ayuno largo?",
+     "r": "Cuerpos cetónicos, además de glucosa."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-26",
+   "nombre": "Síntesis de ácidos grasos y de otros lípidos",
+   "resumen": "Acetil-CoA carboxilasa, ácido graso sintasa y formación de triacilgliceroles y fosfolípidos.",
+   "hechos": [
+    {
+     "texto": "La lipogénesis ocurre sobre todo en el citosol.",
+     "preguntas": [
+      "2015-215"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La acetil-CoA carboxilasa forma malonil-CoA. Es el paso limitante.",
+     "preguntas": [
+      "2017-142",
+      "2018-161",
+      "2024-029",
+      "2022-136",
+      "2017-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El citrato la activa.",
+     "preguntas": [
+      "2018-190",
+      "2014-171",
+      "2018-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La insulina la activa al desfosforilarla.",
+     "preguntas": [
+      "2015-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reductor de la síntesis es el NADPH.",
+     "preguntas": [
+      "2018-159",
+      "2015-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cada ciclo sigue el orden condensación, reducción, deshidratación y reducción.",
+     "preguntas": [
+      "2019-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El producto final de la sintasa humana es el ácido palmítico.",
+     "preguntas": [
+      "2015-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El grupo prostético de la proteína transportadora de acilos es la 4'-fosfopanteteína.",
+     "preguntas": [
+      "2016-174"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con acetil-CoA marcada con deuterio en C2 y exceso de malonil-CoA, el palmitato incorpora 3 deuterios.",
+     "preguntas": [
+      "2018-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La desaturación usa un sistema con citocromo.",
+     "preguntas": [
+      "2016-143"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para formar triacilgliceroles, los ácidos grasos se activan antes con ATP.",
+     "preguntas": [
+      "2019-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El fosfatidato es intermediario común de triacilgliceroles y fosfolípidos.",
+     "preguntas": [
+      "2015-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CDP-diacilglicerol es la forma activada para sintetizar fosfolípidos aniónicos.",
+     "preguntas": [
+      "2018-194",
+      "2018-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El glicerol-3-fosfato del adipocito procede de la glucólisis.",
+     "preguntas": [
+      "2019-001"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla de 2019 afirma que el malonil-CoA inhibe la acetil-CoA carboxilasa.",
+     "preguntas": [
+      "2019-037"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Síntesis y oxidación",
+     "puntos": [
+      "Síntesis: citosol, NADPH, ACP, malonil-CoA. Oxidación: matriz, NAD⁺ y FAD, CoA, acetil-CoA.",
+      "El citrato saca los grupos acetilo de la mitocondria; la ATP-citrato liasa los libera en el citosol."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "El inhibidor alostérico clásico de la carboxilasa es el palmitoil-CoA; el malonil-CoA inhibe la entrada en la mitocondria.",
+      "Los humanos no introducen dobles enlaces más allá de C9: linoleico y linolénico son esenciales.",
+      "La ácido graso sintasa alarga la cadena con malonil-CoA."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el paso limitante de la síntesis de ácidos grasos?",
+     "r": "El de la acetil-CoA carboxilasa."
+    },
+    {
+     "p": "¿Qué activa a la acetil-CoA carboxilasa?",
+     "r": "El citrato y la insulina."
+    },
+    {
+     "p": "¿Qué reductor se usa?",
+     "r": "NADPH."
+    },
+    {
+     "p": "¿Qué ácido graso forma la sintasa?",
+     "r": "El palmítico."
+    },
+    {
+     "p": "¿Cómo salen los acetilos de la mitocondria?",
+     "r": "Como citrato."
+    },
+    {
+     "p": "¿Qué precursor comparten triacilgliceroles y fosfolípidos?",
+     "r": "El fosfatidato."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-27",
+   "nombre": "Colesterol: síntesis y regulación",
+   "resumen": "La HMG-CoA reductasa y los intermediarios isoprenoides.",
+   "hechos": [
+    {
+     "texto": "La enzima limitante es la HMG-CoA reductasa, que da mevalonato.",
+     "preguntas": [
+      "2015-154",
+      "2021-014",
+      "2016-150",
+      "2017-221",
+      "2020-077"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Dos isoprenos activados dan geranil pirofosfato y tres dan farnesil pirofosfato.",
+     "preguntas": [
+      "2019-084",
+      "2017-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El escualeno es precursor del colesterol.",
+     "preguntas": [
+      "2023-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "De lanosterol a colesterol se eliminan 3 grupos metilo.",
+     "preguntas": [
+      "2019-075"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El colesterol reduce la transcripción del gen del receptor de LDL.",
+     "preguntas": [
+      "2019-019"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ruta",
+     "puntos": [
+      "Acetil-CoA → HMG-CoA → mevalonato → isopentenil pirofosfato (5 C) → geranil (10) → farnesil (15) → escualeno (30) → lanosterol → colesterol (27).",
+      "Gasta NADPH y ocurre en el citosol y el retículo endoplásmico."
+     ]
+    },
+    {
+     "titulo": "Regulación",
+     "puntos": [
+      "Con poco colesterol, el factor SREBP activa la reductasa y el receptor de LDL.",
+      "Las estatinas son inhibidores competitivos de la reductasa.",
+      "La insulina la activa y el glucagón la inhibe; la AMPK la fosforila y la inactiva."
+     ]
+    },
+    {
+     "titulo": "Destinos",
+     "puntos": [
+      "Del colesterol salen ácidos biliares, hormonas esteroideas y vitamina D."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué enzima limita la síntesis de colesterol?",
+     "r": "La HMG-CoA reductasa."
+    },
+    {
+     "p": "¿Qué fármacos la inhiben?",
+     "r": "Las estatinas."
+    },
+    {
+     "p": "¿Cuántos carbonos tiene el escualeno?",
+     "r": "30."
+    },
+    {
+     "p": "¿Qué factor de transcripción responde al colesterol bajo?",
+     "r": "SREBP."
+    },
+    {
+     "p": "¿Qué se forma con tres isoprenos?",
+     "r": "Farnesil pirofosfato."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-28",
+   "nombre": "Lipoproteínas plasmáticas",
+   "resumen": "Densidad, función y apolipoproteína de cada una.",
+   "hechos": [
+    {
+     "texto": "Densidad creciente: quilomicrones < VLDL < IDL < LDL < HDL.",
+     "preguntas": [
+      "2025-020",
+      "2022-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los quilomicrones se forman en el intestino y transportan los lípidos de la dieta.",
+     "preguntas": [
+      "2021-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las VLDL transportan los triacilgliceroles formados en el hígado.",
+     "preguntas": [
+      "2017-177"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las LDL llevan colesterol a los tejidos. Son su principal fuente extracelular.",
+     "preguntas": [
+      "2015-202",
+      "2022-210"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El receptor de LDL reconoce la apoproteína B-100.",
+     "preguntas": [
+      "2026-187",
+      "2018-218"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las HDL recogen el colesterol de los tejidos y lo llevan al hígado: transporte inverso.",
+     "preguntas": [
+      "2020-074",
+      "2024-006",
+      "2014-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las HDL tienen el mayor porcentaje de proteína y contienen apoproteína A1.",
+     "preguntas": [
+      "2017-192",
+      "2024-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La LCAT esterifica el colesterol de las HDL con un ácido graso de la lecitina.",
+     "preguntas": [
+      "2019-041",
+      "2025-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las apolipoproteínas son las proteínas que transportan lípidos en la sangre.",
+     "preguntas": [
+      "2025-026"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Apolipoproteínas",
+     "puntos": [
+      "B-48: quilomicrones. B-100: VLDL y LDL. C-II: activa la lipoproteína lipasa. E: captación hepática. A1: activa la LCAT."
+     ]
+    },
+    {
+     "titulo": "Clínica",
+     "puntos": [
+      "Hipercolesterolemia familiar: falla el receptor de LDL. Enfermedad de Tangier: HDL muy baja.",
+      "La VLDL pierde triacilgliceroles, pasa a IDL y después a LDL."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué lipoproteína hace el transporte inverso?",
+     "r": "La HDL."
+    },
+    {
+     "p": "¿Qué apoproteína reconoce el receptor de LDL?",
+     "r": "La B-100."
+    },
+    {
+     "p": "¿Cuál es la lipoproteína menos densa?",
+     "r": "El quilomicrón."
+    },
+    {
+     "p": "¿Qué lipoproteína fabrica el hígado para exportar triacilgliceroles?",
+     "r": "La VLDL."
+    },
+    {
+     "p": "¿Qué enzima esterifica el colesterol de las HDL?",
+     "r": "La LCAT."
+    },
+    {
+     "p": "¿Qué apoproteína activa la lipoproteína lipasa?",
+     "r": "La C-II."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-29",
+   "nombre": "Transaminación y ciclo de la urea",
+   "resumen": "Eliminación del nitrógeno de los aminoácidos, enzimas y regulación.",
+   "hechos": [
+    {
+     "texto": "El primer paso suele ser pasar el grupo amino al α-cetoglutarato por transaminación.",
+     "preguntas": [
+      "2023-162",
+      "2026-168"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las aminotransferasas participan en la síntesis y la degradación de aminoácidos.",
+     "preguntas": [
+      "2014-173"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El amoníaco se libera con transaminasas y glutamato deshidrogenasa.",
+     "preguntas": [
+      "2016-169",
+      "2019-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La urea se forma en el hígado, entre la mitocondria y el citosol.",
+     "preguntas": [
+      "2017-149",
+      "2024-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ciclo empieza con el carbamoil fosfato, cuya síntesis gasta ATP.",
+     "preguntas": [
+      "2015-192",
+      "2014-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La carbamoil fosfato sintetasa I es la enzima reguladora. La activa el N-acetilglutamato.",
+     "preguntas": [
+      "2024-011",
+      "2017-135",
+      "2018-145"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La carbamoil fosfato sintetasa II no es del ciclo de la urea, sino de la síntesis de pirimidinas.",
+     "preguntas": [
+      "2022-123"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ornitina transcarbamilasa trabaja en la matriz y forma citrulina, que sale al citosol.",
+     "preguntas": [
+      "2025-008",
+      "2018-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los dos nitrógenos de la urea proceden del amoníaco y del aspartato.",
+     "preguntas": [
+      "2016-224",
+      "2014-141",
+      "2019-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La arginosuccinasa libera fumarato.",
+     "preguntas": [
+      "2015-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cada molécula de urea cuesta 4 enlaces fosfato de alta energía.",
+     "preguntas": [
+      "2018-154"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Si el ciclo falla, se acumula ácido orótico. Los defectos se pueden tratar con benzoato.",
+     "preguntas": [
+      "2025-030",
+      "2014-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una dieta muy rica en proteínas y pobre en hidratos eleva la urea en orina.",
+     "preguntas": [
+      "2015-191"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El aspartato conecta el ciclo de la urea con el de Krebs. Se forma desde oxalacetato con piridoxal fosfato.",
+     "preguntas": [
+      "2018-215",
+      "2015-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La alanina aminotransferasa forma alanina a partir de piruvato.",
+     "preguntas": [
+      "2018-207"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Orden de las enzimas",
+     "puntos": [
+      "Carbamoil fosfato sintetasa I, ornitina transcarbamilasa, arginosuccinato sintetasa, arginosuccinasa y arginasa.",
+      "Las dos primeras son mitocondriales; las tres últimas, citosólicas."
+     ]
+    },
+    {
+     "titulo": "Transporte del amoníaco",
+     "puntos": [
+      "La glutamina lo lleva desde los tejidos y la alanina desde el músculo.",
+      "El benzoato se une a glicina y elimina nitrógeno como hipurato.",
+      "La carbamoil fosfato sintetasa I une amoníaco y bicarbonato.",
+      "El fumarato que se libera entra en el ciclo de Krebs."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué enzima regula el ciclo de la urea?",
+     "r": "La carbamoil fosfato sintetasa I."
+    },
+    {
+     "p": "¿Qué la activa?",
+     "r": "El N-acetilglutamato."
+    },
+    {
+     "p": "¿De dónde vienen los dos N de la urea?",
+     "r": "Del amoníaco y del aspartato."
+    },
+    {
+     "p": "¿Qué compuesto sale de la mitocondria?",
+     "r": "La citrulina."
+    },
+    {
+     "p": "¿Cuántos enlaces de alta energía cuesta una urea?",
+     "r": "4."
+    },
+    {
+     "p": "¿Qué aminoácido transporta amoníaco desde el músculo?",
+     "r": "La alanina."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-30",
+   "nombre": "Metabolismo de los aminoácidos y sus enfermedades",
+   "resumen": "Destino del esqueleto carbonado y errores congénitos más preguntados.",
+   "hechos": [
+    {
+     "texto": "Solo son exclusivamente cetogénicos la leucina y la lisina.",
+     "preguntas": [
+      "2017-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El esqueleto de la prolina entra en el ciclo de Krebs como α-cetoglutarato.",
+     "preguntas": [
+      "2016-122",
+      "2014-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El de la cisteína se convierte en piruvato.",
+     "preguntas": [
+      "2016-220"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fenilcetonuria: falla la fenilalanina hidroxilasa.",
+     "preguntas": [
+      "2020-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Alcaptonuria: falla la homogentísico 1,2-dioxigenasa.",
+     "preguntas": [
+      "2014-149",
+      "2018-195"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orina con olor a jarabe de arce: falla la deshidrogenasa de α-cetoácidos ramificados.",
+     "preguntas": [
+      "2024-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La histidina se sintetiza a partir de la ribosa-5-fosfato.",
+     "preguntas": [
+      "2024-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La azaserina es un antagonista de la glutamina.",
+     "preguntas": [
+      "2016-183"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Entrada en el ciclo",
+     "puntos": [
+      "A piruvato: Ala, Ser, Gly, Cys, Trp, Thr. A α-cetoglutarato: Glu, Gln, Pro, Arg, His. A succinil-CoA: Met, Ile, Val, Thr.",
+      "A fumarato: Phe y Tyr. A oxalacetato: Asp y Asn.",
+      "Son mixtos (glucogénicos y cetogénicos) Ile, Phe, Tyr, Trp y Thr."
+     ]
+    },
+    {
+     "titulo": "Enfermedades",
+     "puntos": [
+      "Fenilcetonuria: dieta pobre en fenilalanina, y la tirosina pasa a ser esencial. La hidroxilasa usa tetrahidrobiopterina.",
+      "Alcaptonuria: la orina se oscurece al aire por el ácido homogentísico.",
+      "Los aminoácidos ramificados son leucina, isoleucina y valina."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué aminoácidos son solo cetogénicos?",
+     "r": "Leucina y lisina."
+    },
+    {
+     "p": "¿Qué enzima falla en la fenilcetonuria?",
+     "r": "La fenilalanina hidroxilasa."
+    },
+    {
+     "p": "¿Qué se acumula en la alcaptonuria?",
+     "r": "Ácido homogentísico."
+    },
+    {
+     "p": "¿Qué aminoácidos se acumulan en la orina de jarabe de arce?",
+     "r": "Los ramificados: leucina, isoleucina y valina."
+    },
+    {
+     "p": "¿A qué intermediario da la prolina?",
+     "r": "Al α-cetoglutarato."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-31",
+   "nombre": "Derivados de aminoácidos: hemo, óxido nítrico y catecolaminas",
+   "resumen": "Qué aminoácido da cada molécula. Preguntas de memoria muy repetidas.",
+   "hechos": [
+    {
+     "texto": "El hemo se sintetiza desde glicina y succinil-CoA.",
+     "preguntas": [
+      "2017-168",
+      "2014-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las porfirias son defectos de la síntesis del hemo.",
+     "preguntas": [
+      "2025-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La bilirrubina procede de la degradación del hemo. Viaja al hígado unida a albúmina.",
+     "preguntas": [
+      "2015-138",
+      "2022-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El óxido nítrico se forma desde el grupo guanidino de la arginina, con NADPH.",
+     "preguntas": [
+      "2016-171",
+      "2014-175",
+      "2017-206",
+      "2014-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La guanilato ciclasa que responde al óxido nítrico contiene un grupo hemo.",
+     "preguntas": [
+      "2017-224"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tirosina es precursora de dopamina, noradrenalina, adrenalina y melaninas.",
+     "preguntas": [
+      "2024-030",
+      "2015-180",
+      "2016-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tirosina no es precursora de la fenilalanina.",
+     "preguntas": [
+      "2018-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tiroxina no es una glucoproteína.",
+     "preguntas": [
+      "2018-227"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rodopsina es el fotorreceptor de los bastones.",
+     "preguntas": [
+      "2016-193"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Hemo",
+     "puntos": [
+      "La enzima reguladora es la ALA sintasa, mitocondrial y con piridoxal fosfato.",
+      "El plomo inhibe la ALA deshidratasa y la ferroquelatasa.",
+      "Hemo → biliverdina (hemo oxigenasa) → bilirrubina → conjugada con glucurónico en el hígado."
+     ]
+    },
+    {
+     "titulo": "Otros derivados",
+     "puntos": [
+      "Triptófano: serotonina, melatonina y niacina. Histidina: histamina. Glutamato: GABA. Arginina: óxido nítrico y creatina.",
+      "Tirosina → DOPA → dopamina → noradrenalina → adrenalina. La tirosina hidroxilasa es el paso limitante."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué precursores tiene el hemo?",
+     "r": "Glicina y succinil-CoA."
+    },
+    {
+     "p": "¿De qué aminoácido sale el óxido nítrico?",
+     "r": "De la arginina."
+    },
+    {
+     "p": "¿De qué aminoácido salen las catecolaminas?",
+     "r": "De la tirosina."
+    },
+    {
+     "p": "¿Qué producto da el catabolismo del hemo?",
+     "r": "La bilirrubina."
+    },
+    {
+     "p": "¿Qué enzima regula la síntesis del hemo?",
+     "r": "La ALA sintasa."
+    },
+    {
+     "p": "¿De qué aminoácido sale la serotonina?",
+     "r": "Del triptófano."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-32",
+   "nombre": "Metabolismo de los nucleótidos",
+   "resumen": "Síntesis, paso a desoxirribonucleótidos y degradación a ácido úrico.",
+   "hechos": [
+    {
+     "texto": "El ácido úrico es el producto final de las purinas en el ser humano.",
+     "preguntas": [
+      "2019-046",
+      "2016-207",
+      "2017-161",
+      "2026-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La xantina oxidasa forma el ácido úrico, que se excreta por la orina.",
+     "preguntas": [
+      "2019-090"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ribonucleótido reductasa convierte ribonucleótidos difosfato en desoxirribonucleótidos.",
+     "preguntas": [
+      "2016-131",
+      "2014-117",
+      "2014-170",
+      "2023-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tiorredoxina le dona los hidrógenos.",
+     "preguntas": [
+      "2019-232"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paso regulador de las purinas es la formación de 5-fosforribosilamina desde PRPP.",
+     "preguntas": [
+      "2017-223",
+      "2025-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La aspartato transcarbamilasa regula las pirimidinas. La inhibe el CTP.",
+     "preguntas": [
+      "2019-009",
+      "2016-199"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El UMP es el precursor de los nucleótidos pirimidínicos.",
+     "preguntas": [
+      "2015-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El anillo de pirimidina procede de bicarbonato, aspartato y amoníaco. El aspartato aporta N a purinas y pirimidinas.",
+     "preguntas": [
+      "2019-227",
+      "2014-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dihidroorotasa no interviene en el catabolismo de las purinas.",
+     "preguntas": [
+      "2025-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La adenina es una base púrica.",
+     "preguntas": [
+      "2025-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un nucleósido no lleva fosfato. El ATP es un ribonucleótido.",
+     "preguntas": [
+      "2015-220",
+      "2024-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el síndrome de Lesch-Nyhan falta la HGPRT y se acumula ácido úrico.",
+     "preguntas": [
+      "2020-087"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con un 22 % de adenina hay un 28 % de guanina.",
+     "preguntas": [
+      "2020-092"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Átomos de la purina",
+     "puntos": [
+      "Glicina, glutamina (2 N), aspartato, CO₂ y formil-THF. El primer nucleótido formado es el IMP."
+     ]
+    },
+    {
+     "titulo": "Fármacos",
+     "puntos": [
+      "Metotrexato: inhibe la dihidrofolato reductasa. 5-Fluorouracilo: timidilato sintasa. Alopurinol: xantina oxidasa. Hidroxiurea: ribonucleótido reductasa."
+     ]
+    },
+    {
+     "titulo": "Diferencias",
+     "puntos": [
+      "En bacterias regula la aspartato transcarbamilasa; en animales, sobre todo la carbamoil fosfato sintetasa II.",
+      "Las pirimidinas se cierran antes de unirse a la ribosa; las purinas se construyen sobre ella.",
+      "La timidilato sintasa metila el dUMP y da dTMP."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿En qué acaban las purinas en humanos?",
+     "r": "En ácido úrico."
+    },
+    {
+     "p": "¿Qué enzima forma desoxirribonucleótidos?",
+     "r": "La ribonucleótido reductasa."
+    },
+    {
+     "p": "¿Qué enzima falta en Lesch-Nyhan?",
+     "r": "La HGPRT."
+    },
+    {
+     "p": "¿Qué inhibe a la aspartato transcarbamilasa?",
+     "r": "El CTP."
+    },
+    {
+     "p": "¿Qué fármaco inhibe la xantina oxidasa?",
+     "r": "El alopurinol."
+    },
+    {
+     "p": "¿Qué primer nucleótido da la síntesis de purinas?",
+     "r": "El IMP."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-33",
+   "nombre": "Señalización celular y segundos mensajeros",
+   "resumen": "Proteínas G, AMP cíclico, IP₃ y calcio.",
+   "hechos": [
+    {
+     "texto": "Las proteínas G intervienen en la señal de receptores hormonales.",
+     "preguntas": [
+      "2018-221"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La subunidad α de Gs cambia GDP por GTP, se separa de βγ y activa la adenilato ciclasa.",
+     "preguntas": [
+      "2016-222"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El AMP cíclico tiene un enlace 3',5'-fosfodiéster.",
+     "preguntas": [
+      "2019-081"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La proteína quinasa A tiene 2 subunidades reguladoras y 2 catalíticas.",
+     "preguntas": [
+      "2018-187"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosfolipasa C rompe PIP₂ en IP₃ y diacilglicerol.",
+     "preguntas": [
+      "2015-201"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El IP₃ libera Ca²⁺ dentro de la célula.",
+     "preguntas": [
+      "2015-145",
+      "2022-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La calmodulina es un sensor de calcio.",
+     "preguntas": [
+      "2019-007"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los fosfatidilinositoles actúan como señales intracelulares.",
+     "preguntas": [
+      "2015-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosforilación de proteínas necesita ATP y una proteína quinasa.",
+     "preguntas": [
+      "2018-192"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Vías",
+     "puntos": [
+      "Gs: más AMP cíclico. Gi: menos AMP cíclico. Gq: fosfolipasa C, IP₃ y diacilglicerol.",
+      "El diacilglicerol, con Ca²⁺, activa la proteína quinasa C."
+     ]
+    },
+    {
+     "titulo": "Toxinas",
+     "puntos": [
+      "La del cólera deja activa a Gs; la de la tos ferina bloquea a Gi."
+     ]
+    },
+    {
+     "titulo": "Otros receptores",
+     "puntos": [
+      "Insulina: receptor con actividad tirosina quinasa. Esteroides: receptor nuclear.",
+      "El AMP cíclico libera las subunidades catalíticas de la proteína quinasa A al unirse a las reguladoras."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué dos mensajeros da la fosfolipasa C?",
+     "r": "IP₃ y diacilglicerol."
+    },
+    {
+     "p": "¿Qué libera el IP₃?",
+     "r": "Calcio del retículo."
+    },
+    {
+     "p": "¿Qué enzima activa Gs?",
+     "r": "La adenilato ciclasa."
+    },
+    {
+     "p": "¿Cuántas subunidades tiene la proteína quinasa A?",
+     "r": "Dos reguladoras y dos catalíticas."
+    },
+    {
+     "p": "¿Qué proteína detecta el calcio?",
+     "r": "La calmodulina."
+    },
+    {
+     "p": "¿Qué tipo de receptor tiene la insulina?",
+     "r": "Uno con actividad tirosina quinasa."
+    }
+   ]
+  },
+  {
+   "id": "bioquimica-34",
+   "nombre": "Degradación de proteínas y tráfico celular",
+   "resumen": "Ubiquitina, proteasoma y vía secretora vistos en Bioquímica.",
+   "hechos": [
+    {
+     "texto": "El proteasoma degrada las proteínas marcadas con ubiquitina en el citosol.",
+     "preguntas": [
+      "2015-189",
+      "2019-230"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El proceso depende de ATP y no ocurre en los lisosomas.",
+     "preguntas": [
+      "2016-165",
+      "2018-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las proteínas de secreción y las de la matriz extracelular se sintetizan en el retículo rugoso.",
+     "preguntas": [
+      "2015-167",
+      "2015-186"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cada enlace peptídico cuesta 4 enlaces de alta energía.",
+     "preguntas": [
+      "2018-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fidelidad de la traducción depende de la corrección de la aminoacil-tRNA sintetasa.",
+     "preguntas": [
+      "2023-194"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La temperatura de fusión del DNA depende de su composición de bases.",
+     "preguntas": [
+      "2020-093"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Ubiquitina",
+     "puntos": [
+      "E1 la activa con ATP, E2 la transporta y E3 la une a una lisina de la proteína diana. E3 da la especificidad.",
+      "Hacen falta al menos cuatro ubiquitinas en cadena para llegar al proteasoma."
+     ]
+    },
+    {
+     "titulo": "Lisosoma",
+     "puntos": [
+      "Degrada proteínas de membrana y extracelulares, y orgánulos por autofagia, con hidrolasas ácidas.",
+      "La manosa-6-fosfato dirige las enzimas al lisosoma; si falla, aparece la enfermedad de células I.",
+      "Las proteínas extracelulares y de membrana entran por endocitosis.",
+      "Un péptido señal dirige al retículo rugoso las proteínas de secreción."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué marca las proteínas para el proteasoma?",
+     "r": "Una cadena de ubiquitina."
+    },
+    {
+     "p": "¿Qué enzima da la especificidad?",
+     "r": "La ubiquitina ligasa E3."
+    },
+    {
+     "p": "¿Necesita ATP la vía de la ubiquitina?",
+     "r": "Sí."
+    },
+    {
+     "p": "¿Qué señal dirige las enzimas al lisosoma?",
+     "r": "La manosa-6-fosfato."
+    },
+    {
+     "p": "¿Cuántos enlaces de alta energía cuesta un enlace peptídico?",
+     "r": "4."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2016-191": "bioquimica-01",
+  "2025-028": "bioquimica-01",
+  "2024-002": "bioquimica-01",
+  "2017-174": "bioquimica-01",
+  "2018-225": "bioquimica-01",
+  "2016-163": "bioquimica-01",
+  "2021-021": "bioquimica-01",
+  "2018-164": "bioquimica-01",
+  "2023-185": "bioquimica-01",
+  "2016-132": "bioquimica-01",
+  "2022-158": "bioquimica-01",
+  "2014-185": "bioquimica-01",
+  "2019-033": "bioquimica-01",
+  "2017-217": "bioquimica-01",
+  "2014-134": "bioquimica-01",
+  "2019-027": "bioquimica-01",
+  "2014-122": "bioquimica-01",
+  "2017-194": "bioquimica-01",
+  "2014-148": "bioquimica-01",
+  "2024-021": "bioquimica-01",
+  "2026-176": "bioquimica-01",
+  "2022-134": "bioquimica-01",
+  "2023-180": "bioquimica-01",
+  "2015-203": "bioquimica-01",
+  "2020-082": "bioquimica-02",
+  "2023-192": "bioquimica-02",
+  "2022-150": "bioquimica-02",
+  "2018-172": "bioquimica-02",
+  "2014-158": "bioquimica-02",
+  "2014-127": "bioquimica-02",
+  "2023-165": "bioquimica-02",
+  "2025-013": "bioquimica-02",
+  "2015-134": "bioquimica-02",
+  "2018-203": "bioquimica-03",
+  "2014-154": "bioquimica-03",
+  "2015-130": "bioquimica-03",
+  "2018-191": "bioquimica-03",
+  "2018-201": "bioquimica-03",
+  "2017-200": "bioquimica-03",
+  "2020-178": "bioquimica-03",
+  "2020-080": "bioquimica-03",
+  "2019-034": "bioquimica-03",
+  "2024-010": "bioquimica-03",
+  "2015-183": "bioquimica-03",
+  "2023-186": "bioquimica-03",
+  "2016-196": "bioquimica-03",
+  "2019-065": "bioquimica-03",
+  "2015-117": "bioquimica-03",
+  "2026-182": "bioquimica-04",
+  "2018-220": "bioquimica-04",
+  "2016-234": "bioquimica-04",
+  "2020-090": "bioquimica-04",
+  "2014-235": "bioquimica-04",
+  "2015-120": "bioquimica-04",
+  "2016-160": "bioquimica-04",
+  "2014-144": "bioquimica-04",
+  "2017-203": "bioquimica-04",
+  "2019-066": "bioquimica-04",
+  "2026-189": "bioquimica-04",
+  "2017-160": "bioquimica-04",
+  "2026-191": "bioquimica-04",
+  "2015-171": "bioquimica-04",
+  "2015-235": "bioquimica-04",
+  "2019-068": "bioquimica-04",
+  "2020-076": "bioquimica-04",
+  "2018-217": "bioquimica-04",
+  "2014-155": "bioquimica-05",
+  "2016-214": "bioquimica-05",
+  "2019-022": "bioquimica-05",
+  "2024-001": "bioquimica-05",
+  "2014-139": "bioquimica-05",
+  "2019-006": "bioquimica-05",
+  "2015-218": "bioquimica-05",
+  "2018-140": "bioquimica-05",
+  "2023-190": "bioquimica-05",
+  "2022-153": "bioquimica-05",
+  "2014-184": "bioquimica-05",
+  "2016-208": "bioquimica-05",
+  "2018-141": "bioquimica-05",
+  "2026-177": "bioquimica-06",
+  "2014-180": "bioquimica-06",
+  "2016-200": "bioquimica-06",
+  "2016-198": "bioquimica-06",
+  "2020-091": "bioquimica-06",
+  "2024-035": "bioquimica-06",
+  "2021-011": "bioquimica-06",
+  "2014-208": "bioquimica-06",
+  "2016-146": "bioquimica-06",
+  "2017-151": "bioquimica-06",
+  "2026-192": "bioquimica-06",
+  "2026-206": "bioquimica-06",
+  "2023-175": "bioquimica-07",
+  "2020-179": "bioquimica-07",
+  "2019-056": "bioquimica-07",
+  "2021-185": "bioquimica-07",
+  "2017-150": "bioquimica-07",
+  "2022-152": "bioquimica-07",
+  "2015-175": "bioquimica-07",
+  "2022-137": "bioquimica-07",
+  "2015-216": "bioquimica-07",
+  "2017-179": "bioquimica-07",
+  "2018-149": "bioquimica-07",
+  "2021-077": "bioquimica-07",
+  "2024-024": "bioquimica-07",
+  "2025-042": "bioquimica-07",
+  "2026-183": "bioquimica-07",
+  "2017-137": "bioquimica-07",
+  "2019-082": "bioquimica-07",
+  "2016-219": "bioquimica-07",
+  "2022-146": "bioquimica-07",
+  "2019-085": "bioquimica-07",
+  "2025-016": "bioquimica-07",
+  "2015-162": "bioquimica-07",
+  "2015-208": "bioquimica-07",
+  "2020-105": "bioquimica-07",
+  "2015-172": "bioquimica-07",
+  "2020-103": "bioquimica-07",
+  "2014-153": "bioquimica-07",
+  "2023-170": "bioquimica-08",
+  "2019-042": "bioquimica-08",
+  "2021-007": "bioquimica-08",
+  "2016-182": "bioquimica-08",
+  "2018-189": "bioquimica-08",
+  "2015-173": "bioquimica-08",
+  "2020-102": "bioquimica-08",
+  "2017-166": "bioquimica-08",
+  "2023-187": "bioquimica-08",
+  "2014-119": "bioquimica-08",
+  "2016-128": "bioquimica-08",
+  "2024-009": "bioquimica-08",
+  "2018-205": "bioquimica-08",
+  "2015-146": "bioquimica-08",
+  "2019-011": "bioquimica-08",
+  "2017-187": "bioquimica-08",
+  "2025-029": "bioquimica-08",
+  "2019-044": "bioquimica-09",
+  "2015-176": "bioquimica-09",
+  "2025-004": "bioquimica-09",
+  "2024-019": "bioquimica-09",
+  "2021-029": "bioquimica-09",
+  "2019-071": "bioquimica-09",
+  "2014-205": "bioquimica-09",
+  "2025-203": "bioquimica-10",
+  "2014-189": "bioquimica-10",
+  "2021-180": "bioquimica-10",
+  "2020-180": "bioquimica-10",
+  "2014-118": "bioquimica-10",
+  "2020-181": "bioquimica-10",
+  "2020-182": "bioquimica-10",
+  "2022-201": "bioquimica-10",
+  "2016-201": "bioquimica-10",
+  "2015-225": "bioquimica-10",
+  "2018-153": "bioquimica-10",
+  "2015-179": "bioquimica-10",
+  "2014-229": "bioquimica-10",
+  "2014-121": "bioquimica-10",
+  "2015-142": "bioquimica-10",
+  "2024-036": "bioquimica-10",
+  "2017-185": "bioquimica-10",
+  "2014-203": "bioquimica-11",
+  "2024-012": "bioquimica-11",
+  "2014-151": "bioquimica-11",
+  "2015-224": "bioquimica-11",
+  "2015-132": "bioquimica-11",
+  "2015-170": "bioquimica-11",
+  "2017-211": "bioquimica-11",
+  "2015-209": "bioquimica-11",
+  "2018-165": "bioquimica-11",
+  "2017-144": "bioquimica-11",
+  "2018-142": "bioquimica-11",
+  "2019-060": "bioquimica-11",
+  "2024-017": "bioquimica-11",
+  "2017-131": "bioquimica-11",
+  "2020-086": "bioquimica-11",
+  "2017-129": "bioquimica-11",
+  "2023-179": "bioquimica-11",
+  "2015-158": "bioquimica-11",
+  "2015-200": "bioquimica-11",
+  "2022-028": "bioquimica-11",
+  "2021-177": "bioquimica-11",
+  "2014-145": "bioquimica-11",
+  "2016-181": "bioquimica-11",
+  "2024-032": "bioquimica-11",
+  "2022-131": "bioquimica-11",
+  "2017-225": "bioquimica-12",
+  "2024-005": "bioquimica-12",
+  "2025-012": "bioquimica-12",
+  "2026-063": "bioquimica-12",
+  "2018-226": "bioquimica-12",
+  "2018-185": "bioquimica-12",
+  "2019-078": "bioquimica-12",
+  "2024-018": "bioquimica-12",
+  "2017-146": "bioquimica-12",
+  "2026-174": "bioquimica-13",
+  "2019-039": "bioquimica-13",
+  "2016-190": "bioquimica-13",
+  "2025-007": "bioquimica-13",
+  "2022-128": "bioquimica-13",
+  "2017-153": "bioquimica-13",
+  "2025-024": "bioquimica-13",
+  "2015-122": "bioquimica-13",
+  "2016-130": "bioquimica-13",
+  "2018-178": "bioquimica-13",
+  "2017-184": "bioquimica-13",
+  "2019-025": "bioquimica-13",
+  "2016-192": "bioquimica-13",
+  "2019-031": "bioquimica-13",
+  "2016-187": "bioquimica-13",
+  "2017-235": "bioquimica-13",
+  "2024-013": "bioquimica-13",
+  "2021-031": "bioquimica-13",
+  "2017-214": "bioquimica-13",
+  "2020-078": "bioquimica-13",
+  "2016-156": "bioquimica-13",
+  "2022-133": "bioquimica-13",
+  "2014-169": "bioquimica-13",
+  "2022-148": "bioquimica-13",
+  "2018-168": "bioquimica-13",
+  "2019-018": "bioquimica-13",
+  "2018-181": "bioquimica-13",
+  "2022-151": "bioquimica-13",
+  "2015-141": "bioquimica-13",
+  "2018-143": "bioquimica-13",
+  "2015-205": "bioquimica-13",
+  "2019-226": "bioquimica-14",
+  "2017-140": "bioquimica-14",
+  "2018-173": "bioquimica-14",
+  "2015-119": "bioquimica-14",
+  "2017-218": "bioquimica-14",
+  "2017-138": "bioquimica-14",
+  "2014-210": "bioquimica-14",
+  "2015-174": "bioquimica-14",
+  "2014-191": "bioquimica-14",
+  "2016-153": "bioquimica-14",
+  "2024-034": "bioquimica-14",
+  "2017-154": "bioquimica-14",
+  "2019-051": "bioquimica-14",
+  "2016-136": "bioquimica-14",
+  "2014-146": "bioquimica-14",
+  "2014-195": "bioquimica-14",
+  "2025-019": "bioquimica-14",
+  "2015-221": "bioquimica-14",
+  "2014-152": "bioquimica-14",
+  "2018-176": "bioquimica-14",
+  "2017-132": "bioquimica-14",
+  "2016-215": "bioquimica-14",
+  "2017-157": "bioquimica-14",
+  "2019-029": "bioquimica-14",
+  "2020-101": "bioquimica-14",
+  "2022-157": "bioquimica-14",
+  "2019-089": "bioquimica-14",
+  "2020-088": "bioquimica-14",
+  "2018-150": "bioquimica-14",
+  "2024-003": "bioquimica-14",
+  "2015-151": "bioquimica-15",
+  "2020-099": "bioquimica-15",
+  "2016-176": "bioquimica-15",
+  "2019-036": "bioquimica-15",
+  "2018-204": "bioquimica-15",
+  "2018-198": "bioquimica-15",
+  "2025-006": "bioquimica-15",
+  "2020-083": "bioquimica-15",
+  "2018-162": "bioquimica-15",
+  "2016-126": "bioquimica-15",
+  "2019-067": "bioquimica-15",
+  "2020-072": "bioquimica-15",
+  "2023-172": "bioquimica-15",
+  "2024-025": "bioquimica-15",
+  "2019-008": "bioquimica-15",
+  "2022-145": "bioquimica-15",
+  "2015-223": "bioquimica-15",
+  "2014-209": "bioquimica-15",
+  "2014-172": "bioquimica-15",
+  "2015-123": "bioquimica-15",
+  "2014-206": "bioquimica-15",
+  "2019-054": "bioquimica-15",
+  "2022-154": "bioquimica-15",
+  "2024-038": "bioquimica-15",
+  "2017-145": "bioquimica-15",
+  "2022-130": "bioquimica-15",
+  "2014-116": "bioquimica-15",
+  "2025-018": "bioquimica-15",
+  "2016-202": "bioquimica-15",
+  "2024-210": "bioquimica-15",
+  "2018-170": "bioquimica-16",
+  "2017-155": "bioquimica-16",
+  "2021-034": "bioquimica-16",
+  "2018-151": "bioquimica-16",
+  "2016-124": "bioquimica-16",
+  "2017-199": "bioquimica-16",
+  "2019-080": "bioquimica-16",
+  "2015-127": "bioquimica-16",
+  "2024-033": "bioquimica-16",
+  "2014-176": "bioquimica-16",
+  "2016-197": "bioquimica-16",
+  "2026-175": "bioquimica-17",
+  "2017-141": "bioquimica-17",
+  "2016-194": "bioquimica-17",
+  "2016-188": "bioquimica-17",
+  "2025-002": "bioquimica-17",
+  "2014-202": "bioquimica-17",
+  "2015-182": "bioquimica-17",
+  "2018-158": "bioquimica-17",
+  "2021-003": "bioquimica-17",
+  "2015-152": "bioquimica-17",
+  "2017-201": "bioquimica-17",
+  "2014-196": "bioquimica-17",
+  "2018-235": "bioquimica-17",
+  "2016-129": "bioquimica-17",
+  "2015-178": "bioquimica-17",
+  "2017-215": "bioquimica-17",
+  "2022-159": "bioquimica-17",
+  "2021-005": "bioquimica-17",
+  "2017-227": "bioquimica-17",
+  "2019-083": "bioquimica-18",
+  "2017-134": "bioquimica-18",
+  "2018-206": "bioquimica-18",
+  "2026-185": "bioquimica-18",
+  "2019-077": "bioquimica-18",
+  "2019-032": "bioquimica-18",
+  "2017-191": "bioquimica-19",
+  "2026-178": "bioquimica-19",
+  "2016-155": "bioquimica-19",
+  "2019-015": "bioquimica-19",
+  "2018-136": "bioquimica-19",
+  "2018-174": "bioquimica-19",
+  "2014-179": "bioquimica-19",
+  "2016-226": "bioquimica-19",
+  "2014-123": "bioquimica-19",
+  "2016-144": "bioquimica-19",
+  "2023-184": "bioquimica-19",
+  "2022-132": "bioquimica-19",
+  "2019-023": "bioquimica-19",
+  "2016-123": "bioquimica-19",
+  "2017-136": "bioquimica-19",
+  "2019-012": "bioquimica-19",
+  "2024-014": "bioquimica-19",
+  "2014-174": "bioquimica-19",
+  "2016-206": "bioquimica-19",
+  "2014-142": "bioquimica-19",
+  "2016-147": "bioquimica-19",
+  "2021-015": "bioquimica-19",
+  "2023-189": "bioquimica-19",
+  "2019-063": "bioquimica-19",
+  "2017-127": "bioquimica-19",
+  "2021-008": "bioquimica-19",
+  "2025-003": "bioquimica-19",
+  "2026-167": "bioquimica-19",
+  "2022-143": "bioquimica-20",
+  "2017-198": "bioquimica-20",
+  "2014-216": "bioquimica-20",
+  "2018-166": "bioquimica-20",
+  "2015-148": "bioquimica-20",
+  "2024-020": "bioquimica-20",
+  "2017-139": "bioquimica-20",
+  "2021-019": "bioquimica-20",
+  "2016-135": "bioquimica-20",
+  "2019-059": "bioquimica-20",
+  "2014-217": "bioquimica-20",
+  "2015-126": "bioquimica-20",
+  "2016-152": "bioquimica-20",
+  "2017-202": "bioquimica-20",
+  "2018-210": "bioquimica-20",
+  "2017-133": "bioquimica-20",
+  "2015-193": "bioquimica-20",
+  "2014-183": "bioquimica-20",
+  "2015-177": "bioquimica-20",
+  "2014-140": "bioquimica-20",
+  "2022-127": "bioquimica-21",
+  "2020-097": "bioquimica-21",
+  "2016-210": "bioquimica-21",
+  "2017-128": "bioquimica-21",
+  "2017-186": "bioquimica-21",
+  "2015-136": "bioquimica-21",
+  "2026-184": "bioquimica-21",
+  "2019-057": "bioquimica-21",
+  "2021-027": "bioquimica-21",
+  "2024-004": "bioquimica-21",
+  "2016-149": "bioquimica-21",
+  "2016-134": "bioquimica-21",
+  "2015-160": "bioquimica-21",
+  "2019-035": "bioquimica-21",
+  "2016-186": "bioquimica-21",
+  "2017-156": "bioquimica-21",
+  "2016-179": "bioquimica-21",
+  "2014-193": "bioquimica-21",
+  "2018-200": "bioquimica-21",
+  "2017-171": "bioquimica-21",
+  "2016-151": "bioquimica-21",
+  "2018-211": "bioquimica-21",
+  "2025-021": "bioquimica-21",
+  "2023-169": "bioquimica-21",
+  "2025-010": "bioquimica-21",
+  "2015-157": "bioquimica-21",
+  "2026-166": "bioquimica-22",
+  "2021-010": "bioquimica-22",
+  "2022-121": "bioquimica-22",
+  "2019-016": "bioquimica-22",
+  "2014-187": "bioquimica-22",
+  "2018-216": "bioquimica-22",
+  "2019-010": "bioquimica-22",
+  "2024-028": "bioquimica-22",
+  "2023-160": "bioquimica-22",
+  "2017-178": "bioquimica-22",
+  "2019-050": "bioquimica-22",
+  "2015-139": "bioquimica-22",
+  "2017-204": "bioquimica-22",
+  "2025-015": "bioquimica-22",
+  "2018-148": "bioquimica-22",
+  "2017-147": "bioquimica-22",
+  "2018-188": "bioquimica-22",
+  "2015-206": "bioquimica-22",
+  "2015-168": "bioquimica-23",
+  "2016-148": "bioquimica-23",
+  "2018-212": "bioquimica-23",
+  "2014-160": "bioquimica-23",
+  "2019-004": "bioquimica-23",
+  "2017-231": "bioquimica-23",
+  "2016-142": "bioquimica-23",
+  "2017-170": "bioquimica-23",
+  "2015-197": "bioquimica-23",
+  "2021-030": "bioquimica-23",
+  "2016-205": "bioquimica-23",
+  "2014-177": "bioquimica-23",
+  "2016-166": "bioquimica-23",
+  "2017-219": "bioquimica-23",
+  "2015-161": "bioquimica-23",
+  "2019-043": "bioquimica-23",
+  "2018-199": "bioquimica-24",
+  "2023-161": "bioquimica-24",
+  "2025-027": "bioquimica-24",
+  "2018-129": "bioquimica-24",
+  "2016-189": "bioquimica-24",
+  "2020-100": "bioquimica-24",
+  "2018-223": "bioquimica-24",
+  "2019-052": "bioquimica-24",
+  "2023-168": "bioquimica-24",
+  "2024-022": "bioquimica-24",
+  "2018-209": "bioquimica-24",
+  "2016-203": "bioquimica-24",
+  "2015-140": "bioquimica-24",
+  "2016-172": "bioquimica-24",
+  "2019-021": "bioquimica-24",
+  "2016-223": "bioquimica-24",
+  "2026-186": "bioquimica-25",
+  "2018-132": "bioquimica-25",
+  "2017-130": "bioquimica-25",
+  "2014-201": "bioquimica-25",
+  "2019-005": "bioquimica-25",
+  "2019-088": "bioquimica-25",
+  "2017-148": "bioquimica-25",
+  "2020-081": "bioquimica-25",
+  "2016-141": "bioquimica-25",
+  "2014-223": "bioquimica-25",
+  "2016-195": "bioquimica-25",
+  "2017-126": "bioquimica-25",
+  "2022-147": "bioquimica-25",
+  "2015-215": "bioquimica-26",
+  "2017-142": "bioquimica-26",
+  "2018-161": "bioquimica-26",
+  "2024-029": "bioquimica-26",
+  "2022-136": "bioquimica-26",
+  "2017-152": "bioquimica-26",
+  "2018-190": "bioquimica-26",
+  "2014-171": "bioquimica-26",
+  "2018-157": "bioquimica-26",
+  "2015-125": "bioquimica-26",
+  "2018-159": "bioquimica-26",
+  "2015-181": "bioquimica-26",
+  "2019-055": "bioquimica-26",
+  "2015-222": "bioquimica-26",
+  "2016-174": "bioquimica-26",
+  "2018-135": "bioquimica-26",
+  "2016-143": "bioquimica-26",
+  "2019-049": "bioquimica-26",
+  "2015-133": "bioquimica-26",
+  "2018-194": "bioquimica-26",
+  "2018-128": "bioquimica-26",
+  "2019-001": "bioquimica-26",
+  "2019-037": "bioquimica-26",
+  "2015-154": "bioquimica-27",
+  "2021-014": "bioquimica-27",
+  "2016-150": "bioquimica-27",
+  "2017-221": "bioquimica-27",
+  "2020-077": "bioquimica-27",
+  "2019-084": "bioquimica-27",
+  "2017-205": "bioquimica-27",
+  "2023-167": "bioquimica-27",
+  "2019-075": "bioquimica-27",
+  "2019-019": "bioquimica-27",
+  "2025-020": "bioquimica-28",
+  "2022-202": "bioquimica-28",
+  "2021-032": "bioquimica-28",
+  "2017-177": "bioquimica-28",
+  "2015-202": "bioquimica-28",
+  "2022-210": "bioquimica-28",
+  "2026-187": "bioquimica-28",
+  "2018-218": "bioquimica-28",
+  "2020-074": "bioquimica-28",
+  "2024-006": "bioquimica-28",
+  "2014-128": "bioquimica-28",
+  "2017-192": "bioquimica-28",
+  "2024-027": "bioquimica-28",
+  "2019-041": "bioquimica-28",
+  "2025-017": "bioquimica-28",
+  "2025-026": "bioquimica-28",
+  "2023-162": "bioquimica-29",
+  "2026-168": "bioquimica-29",
+  "2014-173": "bioquimica-29",
+  "2016-169": "bioquimica-29",
+  "2019-064": "bioquimica-29",
+  "2017-149": "bioquimica-29",
+  "2024-023": "bioquimica-29",
+  "2015-192": "bioquimica-29",
+  "2014-232": "bioquimica-29",
+  "2024-011": "bioquimica-29",
+  "2017-135": "bioquimica-29",
+  "2018-145": "bioquimica-29",
+  "2022-123": "bioquimica-29",
+  "2025-008": "bioquimica-29",
+  "2018-152": "bioquimica-29",
+  "2016-224": "bioquimica-29",
+  "2014-141": "bioquimica-29",
+  "2019-026": "bioquimica-29",
+  "2015-185": "bioquimica-29",
+  "2018-154": "bioquimica-29",
+  "2025-030": "bioquimica-29",
+  "2014-199": "bioquimica-29",
+  "2015-191": "bioquimica-29",
+  "2018-215": "bioquimica-29",
+  "2015-195": "bioquimica-29",
+  "2018-207": "bioquimica-29",
+  "2017-172": "bioquimica-30",
+  "2016-122": "bioquimica-30",
+  "2014-194": "bioquimica-30",
+  "2016-220": "bioquimica-30",
+  "2020-073": "bioquimica-30",
+  "2014-149": "bioquimica-30",
+  "2018-195": "bioquimica-30",
+  "2024-040": "bioquimica-30",
+  "2024-026": "bioquimica-30",
+  "2016-183": "bioquimica-30",
+  "2017-168": "bioquimica-31",
+  "2014-138": "bioquimica-31",
+  "2025-005": "bioquimica-31",
+  "2015-138": "bioquimica-31",
+  "2022-138": "bioquimica-31",
+  "2016-171": "bioquimica-31",
+  "2014-175": "bioquimica-31",
+  "2017-206": "bioquimica-31",
+  "2014-212": "bioquimica-31",
+  "2017-224": "bioquimica-31",
+  "2024-030": "bioquimica-31",
+  "2015-180": "bioquimica-31",
+  "2016-204": "bioquimica-31",
+  "2018-160": "bioquimica-31",
+  "2018-227": "bioquimica-31",
+  "2016-193": "bioquimica-31",
+  "2019-046": "bioquimica-32",
+  "2016-207": "bioquimica-32",
+  "2017-161": "bioquimica-32",
+  "2026-179": "bioquimica-32",
+  "2019-090": "bioquimica-32",
+  "2016-131": "bioquimica-32",
+  "2014-117": "bioquimica-32",
+  "2014-170": "bioquimica-32",
+  "2023-163": "bioquimica-32",
+  "2019-232": "bioquimica-32",
+  "2017-223": "bioquimica-32",
+  "2025-031": "bioquimica-32",
+  "2019-009": "bioquimica-32",
+  "2016-199": "bioquimica-32",
+  "2015-129": "bioquimica-32",
+  "2019-227": "bioquimica-32",
+  "2014-126": "bioquimica-32",
+  "2025-038": "bioquimica-32",
+  "2025-033": "bioquimica-32",
+  "2015-220": "bioquimica-32",
+  "2024-031": "bioquimica-32",
+  "2020-087": "bioquimica-32",
+  "2020-092": "bioquimica-32",
+  "2018-221": "bioquimica-33",
+  "2016-222": "bioquimica-33",
+  "2019-081": "bioquimica-33",
+  "2018-187": "bioquimica-33",
+  "2015-201": "bioquimica-33",
+  "2015-145": "bioquimica-33",
+  "2022-140": "bioquimica-33",
+  "2019-007": "bioquimica-33",
+  "2015-135": "bioquimica-33",
+  "2018-192": "bioquimica-33",
+  "2015-189": "bioquimica-34",
+  "2019-230": "bioquimica-34",
+  "2016-165": "bioquimica-34",
+  "2018-144": "bioquimica-34",
+  "2015-167": "bioquimica-34",
+  "2015-186": "bioquimica-34",
+  "2018-130": "bioquimica-34",
+  "2023-194": "bioquimica-34",
+  "2020-093": "bioquimica-34"
+ }
+}
