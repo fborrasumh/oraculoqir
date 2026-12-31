@@ -1,0 +1,3313 @@
+{
+ "asig": "tecnicas",
+ "temas": [
+  {
+   "id": "tecnicas-01",
+   "nombre": "Cromatografía de exclusión por tamaño",
+   "resumen": "Separación por tamaño molecular, sin interacción con el relleno. La misma pregunta ha caído en casi todos los exámenes.",
+   "hechos": [
+    {
+     "texto": "En exclusión, las moléculas grandes salen antes y las pequeñas después.",
+     "preguntas": [
+      "2022-099",
+      "2023-015",
+      "2026-088",
+      "2021-114",
+      "2019-209",
+      "2017-061"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las que caben en los poros del relleno salen al final.",
+     "preguntas": [
+      "2024-158"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El volumen de exclusión total es el volumen entre partículas. Ninguna molécula sale antes.",
+     "preguntas": [
+      "2016-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "No necesita interacciones específicas entre el soluto y la fase estacionaria.",
+     "preguntas": [
+      "2025-210"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Volúmenes",
+     "puntos": [
+      "Volumen total = V₀ (entre partículas) + Vᵢ (dentro de los poros) + volumen del sólido.",
+      "V_e = V₀ + K·Vᵢ, con K entre 0 (excluida) y 1 (entra en todos los poros).",
+      "Si K es mayor que 1, hay adsorción no deseada."
+     ]
+    },
+    {
+     "titulo": "Variantes y usos",
+     "puntos": [
+      "Filtración en gel: fase móvil acuosa, para proteínas. Permeación en gel: disolvente orgánico, para polímeros.",
+      "Se calibra con patrones de masa conocida: log M frente a V_e es una recta en el intervalo útil.",
+      "También sirve para desalar proteínas."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué sale primero en exclusión, lo grande o lo pequeño?",
+     "r": "Lo grande."
+    },
+    {
+     "p": "¿Qué valor de K tiene una molécula excluida?",
+     "r": "0."
+    },
+    {
+     "p": "¿Qué se representa para calibrar?",
+     "r": "log M frente al volumen de elución."
+    },
+    {
+     "p": "¿Qué diferencia a la filtración en gel de la permeación en gel?",
+     "r": "La fase móvil: acuosa u orgánica."
+    },
+    {
+     "p": "¿Qué indica K mayor que 1?",
+     "r": "Que hay adsorción."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-02",
+   "nombre": "Cromatografía líquida: fase normal, fase inversa y fuerza eluyente",
+   "resumen": "Polaridad de cada fase y orden de elución. Es el tema de Técnicas con más preguntas.",
+   "hechos": [
+    {
+     "texto": "Fase inversa: fase estacionaria no polar y fase móvil polar.",
+     "preguntas": [
+      "2019-181",
+      "2021-109"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Fase normal: fase estacionaria polar y fase móvil poco polar.",
+     "preguntas": [
+      "2023-013",
+      "2018-037",
+      "2016-039",
+      "2015-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En fase inversa se retienen más los solutos hidrófobos. Los polares salen antes.",
+     "preguntas": [
+      "2026-112",
+      "2022-104"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En fase inversa, una fase móvil más polar aumenta la retención. Para acelerar, se reduce su polaridad.",
+     "preguntas": [
+      "2022-096",
+      "2017-036",
+      "2022-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En sílice (adsorción), el metanol tiene la mayor fuerza eluyente. También en placa fina lo polar eluye más.",
+     "preguntas": [
+      "2020-014",
+      "2024-126",
+      "2026-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla define la fuerza eluyente como 0 para el pentano.",
+     "preguntas": [
+      "2024-134"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un disolvente tiene más fuerza eluyente si reduce el factor de retención del soluto.",
+     "preguntas": [
+      "2016-059"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En fase inversa domina el reparto; en fase normal también influye la adsorción.",
+     "preguntas": [
+      "2014-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la adsorción, el soluto se fija a la superficie de la fase estacionaria.",
+     "preguntas": [
+      "2025-122"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fases",
+     "puntos": [
+      "Fase inversa: C18, C8 o fenilo; con agua y metanol o acetonitrilo.",
+      "Fase normal: sílice, alúmina, ciano o amino; con hexano y algo de alcohol o acetato de etilo."
+     ]
+    },
+    {
+     "titulo": "Trucos",
+     "puntos": [
+      "En fase inversa, un ácido débil se retiene más a pH menor que su pKa, porque está neutro.",
+      "El factor de retención ideal está entre 1 y 10."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cómo es la fase estacionaria en fase inversa?",
+     "r": "No polar, por ejemplo C18."
+    },
+    {
+     "p": "¿Qué soluto sale antes en fase inversa?",
+     "r": "El más polar."
+    },
+    {
+     "p": "¿Qué disolvente eluye más en sílice?",
+     "r": "El más polar, como el metanol."
+    },
+    {
+     "p": "¿Qué pasa en fase inversa si se añade agua?",
+     "r": "Aumenta la retención."
+    },
+    {
+     "p": "¿Entre qué valores conviene k?",
+     "r": "Entre 1 y 10."
+    },
+    {
+     "p": "¿Con qué fase móvil se trabaja en fase normal?",
+     "r": "Con una poco polar, como el hexano."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-03",
+   "nombre": "HPLC: elución, columnas e inyección",
+   "resumen": "Isocrática y gradiente, tamaño de partícula, precolumnas y válvula de inyección.",
+   "hechos": [
+    {
+     "texto": "Elución isocrática: la composición de la fase móvil no cambia.",
+     "preguntas": [
+      "2022-082",
+      "2019-182",
+      "2025-126",
+      "2014-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Elución en gradiente: la composición y la fuerza eluyente cambian durante el análisis.",
+     "preguntas": [
+      "2025-117",
+      "2023-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una partícula más pequeña da más eficacia y resolución, pero exige más presión.",
+     "preguntas": [
+      "2023-020",
+      "2016-065",
+      "2021-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La eficacia sube con más platos y con menor altura de plato.",
+     "preguntas": [
+      "2020-005"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La precolumna lleva un relleno similar al de la columna, pero de mayor tamaño de partícula.",
+     "preguntas": [
+      "2024-136",
+      "2025-132"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con la columna ya fijada, la resolución mejora al cambiar de eluyente, añadir un tampón o variar la temperatura.",
+     "preguntas": [
+      "2024-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de asimetría de un pico se mide al 10 % de su altura.",
+     "preguntas": [
+      "2015-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las columnas monolíticas son un medio continuo con poros grandes que mejora el transporte de masa.",
+     "preguntas": [
+      "2014-068"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la válvula de 6 vías, en posición de carga, el bucle está abierto a la atmósfera y se llena con la jeringa.",
+     "preguntas": [
+      "2014-065"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El reciclador electrónico de eluato no sirve en gradiente.",
+     "preguntas": [
+      "2020-017"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "HPLC es la técnica adecuada para medir vitaminas A y E en suero.",
+     "preguntas": [
+      "2026-121"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Detectores de HPLC",
+     "puntos": [
+      "UV-visible y red de diodos (los más usados), fluorescencia, índice de refracción, electroquímico y masas.",
+      "El de índice de refracción es universal, poco sensible e incompatible con gradientes."
+     ]
+    },
+    {
+     "titulo": "UHPLC",
+     "puntos": [
+      "Usa partículas menores de 2 µm y presiones muy altas.",
+      "El gradiente en líquidos equivale al programa de temperatura en gases."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es la elución isocrática?",
+     "r": "La de composición constante de la fase móvil."
+    },
+    {
+     "p": "¿Qué se gana y qué se pierde con partículas pequeñas?",
+     "r": "Más eficacia, pero más presión."
+    },
+    {
+     "p": "¿Cómo es la partícula de la precolumna?",
+     "r": "Mayor que la de la columna analítica."
+    },
+    {
+     "p": "¿A qué equivale el gradiente en cromatografía de gases?",
+     "r": "Al programa de temperatura."
+    },
+    {
+     "p": "¿Qué detector no admite gradiente?",
+     "r": "El de índice de refracción."
+    },
+    {
+     "p": "¿Dónde se mide la asimetría de un pico?",
+     "r": "Al 10 % de su altura."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-04",
+   "nombre": "Cromatografía iónica, de afinidad, quiral y de fluidos supercríticos",
+   "resumen": "Fase estacionaria y mecanismo de cada modalidad especial.",
+   "hechos": [
+    {
+     "texto": "El intercambio iónico se basa en el equilibrio entre los iones de la disolución y los del sólido.",
+     "preguntas": [
+      "2023-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cationes se separan con un polímero con grupos sulfónicos.",
+     "preguntas": [
+      "2018-036",
+      "2019-189"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los aniones se separan con un polímero con aminas cuaternarias.",
+     "preguntas": [
+      "2017-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Cuanto más interacciona el eluyente con el soluto, más rápida es la elución.",
+     "preguntas": [
+      "2026-122"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La columna supresora va después de la separación y elimina los iones del eluyente.",
+     "preguntas": [
+      "2018-017",
+      "2014-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector de la cromatografía iónica con supresión es de conductividad.",
+     "preguntas": [
+      "2023-014",
+      "2020-013",
+      "2017-076"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En intercambio catiónico, la arginina eluye la última de los aminoácidos.",
+     "preguntas": [
+      "2024-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cromatografía de afinidad usa ligandos que reconocen de forma específica a la proteína.",
+     "preguntas": [
+      "2021-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para separar enantiómeros se usa una fase estacionaria con un agente quiral. La destilación no sirve.",
+     "preguntas": [
+      "2022-102",
+      "2023-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fase móvil supercrítica habitual es el CO₂.",
+     "preguntas": [
+      "2023-010",
+      "2016-228"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La presión influye mucho en la retención con fluidos supercríticos. No son buenos para compuestos muy polares.",
+     "preguntas": [
+      "2023-008",
+      "2025-135"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Intercambio",
+     "puntos": [
+      "Cambiador fuerte: sulfónico o amonio cuaternario, cargado a cualquier pH. Débil: carboxilo o DEAE, depende del pH.",
+      "Se eluye al aumentar la fuerza iónica o al cambiar el pH."
+     ]
+    },
+    {
+     "titulo": "Afinidad y CO₂",
+     "puntos": [
+      "Ejemplos: níquel con cola de histidinas, proteína A con IgG, glutatión con GST.",
+      "El CO₂ es supercrítico por encima de 31 °C y 73 atm; se mejora su polaridad con metanol."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué grupo lleva un cambiador de cationes?",
+     "r": "El sulfónico."
+    },
+    {
+     "p": "¿Qué grupo lleva un cambiador de aniones?",
+     "r": "El amonio cuaternario."
+    },
+    {
+     "p": "¿Dónde se coloca la columna supresora?",
+     "r": "Después de la columna de separación."
+    },
+    {
+     "p": "¿Qué detector usa la cromatografía iónica?",
+     "r": "El de conductividad."
+    },
+    {
+     "p": "¿Qué fluido supercrítico es el más usado?",
+     "r": "El CO₂."
+    },
+    {
+     "p": "¿Con qué se retiene una proteína con cola de histidinas?",
+     "r": "Con níquel."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-05",
+   "nombre": "Teoría de la cromatografía: retención, eficacia y resolución",
+   "resumen": "Tiempo muerto, factor de selectividad, platos teóricos y ecuación de van Deemter.",
+   "hechos": [
+    {
+     "texto": "El tiempo muerto es el que tarda en salir una especie no retenida.",
+     "preguntas": [
+      "2014-064",
+      "2017-054",
+      "2019-193",
+      "2023-021",
+      "2021-140"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El tiempo de retención ajustado es el que el analito pasa en la fase estacionaria.",
+     "preguntas": [
+      "2020-022"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El factor de selectividad α mide la retención relativa de dos solutos. Vale 1 si salen a la vez.",
+     "preguntas": [
+      "2026-093",
+      "2019-197",
+      "2017-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "α es el cociente de las constantes de distribución del más y del menos retenido.",
+     "preguntas": [
+      "2016-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resolución mide la capacidad de la columna para separar dos analitos.",
+     "preguntas": [
+      "2022-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ensanchamiento se debe a la difusión de Eddy, la difusión longitudinal y la transferencia de masa en ambas fases.",
+     "preguntas": [
+      "2022-088",
+      "2015-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Van Deemter: H = A + B/u + C·u, donde u es la velocidad lineal de la fase móvil.",
+     "preguntas": [
+      "2014-060",
+      "2025-127"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El término B/u es la difusión longitudinal.",
+     "preguntas": [
+      "2021-116"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Altura de plato: H = σ²/L.",
+     "preguntas": [
+      "2019-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que el número de platos sea inversamente proporcional al tiempo de retención.",
+     "preguntas": [
+      "2023-027"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un cromatograma representa la concentración del soluto frente al tiempo o al volumen de elución.",
+     "preguntas": [
+      "2024-120"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Fórmulas",
+     "puntos": [
+      "k = (t_R − t_M)/t_M. α = k_B/k_A.",
+      "N = 16·(t_R/W)². Rs = 2·(t_B − t_A)/(W_A + W_B).",
+      "Rs = (√N/4)·((α − 1)/α)·(k/(1 + k))."
+     ]
+    },
+    {
+     "titulo": "Interpretación",
+     "puntos": [
+      "Para duplicar la resolución solo con la columna hay que cuadruplicar su longitud.",
+      "En columnas capilares abiertas no hay difusión de Eddy: A = 0.",
+      "Hay una velocidad óptima: u = √(B/C)."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es el tiempo muerto?",
+     "r": "El tiempo de elución de una especie no retenida."
+    },
+    {
+     "p": "¿Cuánto vale α si dos picos coinciden?",
+     "r": "1."
+    },
+    {
+     "p": "¿Qué término de van Deemter baja al aumentar u?",
+     "r": "El B/u, de difusión longitudinal."
+    },
+    {
+     "p": "¿Qué término falta en una columna capilar?",
+     "r": "El A, de Eddy."
+    },
+    {
+     "p": "¿Cómo depende Rs de N?",
+     "r": "De su raíz cuadrada."
+    },
+    {
+     "p": "¿Qué es t_R − t_M?",
+     "r": "El tiempo en la fase estacionaria."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-06",
+   "nombre": "Cromatografía de gases: columnas, temperatura e inyección",
+   "resumen": "Para compuestos volátiles y estables. Se preguntan el horno, la derivatización y el índice de Kovats.",
+   "hechos": [
+    {
+     "texto": "Es el método de elección para sustancias volátiles y térmicamente estables. La fase móvil es un gas.",
+     "preguntas": [
+      "2017-051",
+      "2017-234"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El orden de elución lo fija sobre todo el punto de ebullición.",
+     "preguntas": [
+      "2025-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al subir la temperatura del horno disminuye el tiempo de retención.",
+     "preguntas": [
+      "2022-117",
+      "2018-024",
+      "2017-072"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El gradiente en gases es un programa de temperatura.",
+     "preguntas": [
+      "2021-118"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La derivatización permite analizar compuestos no volátiles. No sirve para fragmentar el analito.",
+     "preguntas": [
+      "2025-148",
+      "2024-157",
+      "2015-037"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las columnas capilares dan más resolución que las empaquetadas. Las WCOT tienen la pared interna revestida.",
+     "preguntas": [
+      "2018-026",
+      "2016-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una columna más larga mejora la resolución.",
+     "preguntas": [
+      "2022-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dimetilpolisiloxano al 100 % es una fase totalmente no polar.",
+     "preguntas": [
+      "2016-046"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El índice de Kovats de un alcano lineal es 100 veces su número de carbonos.",
+     "preguntas": [
+      "2019-212"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Con decano a 15,0 min, undecano a 17,0 y tiempo muerto de 2,0, un índice de 1075 sale a 16,5 min.",
+     "preguntas": [
+      "2025-120"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la inyección split, el gas con la muestra se divide y solo una parte entra en la columna.",
+     "preguntas": [
+      "2024-152",
+      "2015-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el espacio de cabeza estático se inyecta el gas en equilibrio con la muestra en un vial cerrado.",
+     "preguntas": [
+      "2015-074"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El patrón interno reduce la incertidumbre de la inyección.",
+     "preguntas": [
+      "2017-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El metanol en líquidos biológicos se mide por gases con detector de llama.",
+     "preguntas": [
+      "2021-134"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Inyección",
+     "puntos": [
+      "Split: muestras concentradas. Splitless: trazas. On-column: compuestos sensibles al calor."
+     ]
+    },
+    {
+     "titulo": "Kovats y derivatización",
+     "puntos": [
+      "I = 100·[n + (log t'x − log t'n)/(log t'n₊₁ − log t'n)], con tiempos ajustados.",
+      "Derivados habituales: silil éteres, ésteres metílicos y acilados.",
+      "Gases portadores: He, N₂ e H₂."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué se hace para acortar un cromatograma de gases?",
+     "r": "Subir la temperatura del horno."
+    },
+    {
+     "p": "¿Para qué se derivatiza?",
+     "r": "Para hacer volátil o estable al analito."
+    },
+    {
+     "p": "¿Qué índice de Kovats tiene el decano?",
+     "r": "1000."
+    },
+    {
+     "p": "¿Qué inyección conviene para trazas?",
+     "r": "Splitless."
+    },
+    {
+     "p": "¿Qué es una columna WCOT?",
+     "r": "Una capilar con la pared revestida de fase líquida."
+    },
+    {
+     "p": "¿Qué columna resuelve mejor, capilar o empaquetada?",
+     "r": "La capilar."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-07",
+   "nombre": "Detectores en cromatografía de gases",
+   "resumen": "Qué detecta cada uno y si es universal, selectivo o destructivo. Pregunta fija en casi todos los exámenes.",
+   "hechos": [
+    {
+     "texto": "El detector de conductividad térmica es universal: responde a cualquier compuesto.",
+     "preguntas": [
+      "2022-113",
+      "2019-196",
+      "2021-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Responde a la concentración. Mide cómo cambia la temperatura de un filamento según el gas que lo rodea.",
+     "preguntas": [
+      "2015-064",
+      "2014-053"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El de ionización de llama (FID) se usa en gases, con una llama de hidrógeno y aire.",
+     "preguntas": [
+      "2020-024",
+      "2021-138"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El FID destruye la muestra y responde al flujo másico.",
+     "preguntas": [
+      "2017-078",
+      "2016-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El de captura electrónica (ECD) es selectivo para compuestos halogenados.",
+     "preguntas": [
+      "2019-204",
+      "2017-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ECD es el más adecuado para bifenilos policlorados en muestras ambientales.",
+     "preguntas": [
+      "2014-045",
+      "2024-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ECD es más selectivo que el FID y usa una fuente radiactiva.",
+     "preguntas": [
+      "2018-014",
+      "2020-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector de fluorescencia no se usa en gases.",
+     "preguntas": [
+      "2026-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La plantilla de 2025 indica que un volumen mínimo de celda no es rasgo propio del detector ideal en gases.",
+     "preguntas": [
+      "2025-114"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Otros detectores",
+     "puntos": [
+      "Termoiónico (NPD): nitrógeno y fósforo. Fotométrico de llama (FPD): azufre y fósforo.",
+      "El espectrómetro de masas identifica además de cuantificar."
+     ]
+    },
+    {
+     "titulo": "Rasgos",
+     "puntos": [
+      "El FID no responde a agua, CO₂, N₂ ni gases nobles, porque no forman iones de carbono en la llama.",
+      "El ECD usa ⁶³Ni, que emite partículas beta; el analito captura electrones y baja la corriente.",
+      "Destructivos: FID, NPD y FPD. No destructivos: conductividad térmica y ECD."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué detector de gases es universal?",
+     "r": "El de conductividad térmica."
+    },
+    {
+     "p": "¿Qué detector conviene para PCB?",
+     "r": "El de captura electrónica."
+    },
+    {
+     "p": "¿Con qué se alimenta la llama del FID?",
+     "r": "Con hidrógeno y aire."
+    },
+    {
+     "p": "¿Qué detector usa ⁶³Ni?",
+     "r": "El de captura electrónica."
+    },
+    {
+     "p": "¿Destruye la muestra el FID?",
+     "r": "Sí."
+    },
+    {
+     "p": "¿Qué detector es selectivo para N y P?",
+     "r": "El termoiónico."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-08",
+   "nombre": "Electroforesis capilar",
+   "resumen": "Flujo electroosmótico, orden de salida e inyección.",
+   "hechos": [
+    {
+     "texto": "El flujo electroosmótico aumenta con el pH del tampón.",
+     "preguntas": [
+      "2017-229",
+      "2019-194",
+      "2021-136"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es un fenómeno propio de la electroforesis capilar.",
+     "preguntas": [
+      "2023-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Orden de salida: cationes rápidos, cationes lentos, neutros, aniones lentos y aniones rápidos.",
+     "preguntas": [
+      "2024-131",
+      "2017-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El perfil de flujo es plano en electroforesis capilar y parabólico en HPLC.",
+     "preguntas": [
+      "2014-042",
+      "2016-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Inyección hidrodinámica: diferencia de presión. Inyección electrocinética: diferencia de potencial.",
+     "preguntas": [
+      "2019-179",
+      "2017-039",
+      "2020-008"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En electroforesis capilar de zona el medio es uniforme a lo largo del capilar.",
+     "preguntas": [
+      "2018-038",
+      "2014-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La cromatografía electrocinética micelar usa un tampón con micelas de surfactante. Separa neutros.",
+     "preguntas": [
+      "2022-112"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El isoelectroenfoque capilar usa un gradiente de pH continuo y estable.",
+     "preguntas": [
+      "2023-205"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La isotacoforesis separa cationes o aniones, pero no ambos a la vez.",
+     "preguntas": [
+      "2015-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La convección térmica apenas influye en la electroforesis capilar.",
+     "preguntas": [
+      "2025-142"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una partícula pequeña y muy cargada tiene gran movilidad.",
+     "preguntas": [
+      "2014-066"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la detección amperométrica se mide la corriente de oxidación o reducción en un electrodo.",
+     "preguntas": [
+      "2016-053"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Origen del flujo electroosmótico",
+     "puntos": [
+      "Los silanoles del capilar se ionizan por encima de pH 3; los cationes de la doble capa arrastran el líquido hacia el cátodo.",
+      "A pH ácido o con pared recubierta, el flujo casi desaparece."
+     ]
+    },
+    {
+     "titulo": "Ventajas",
+     "puntos": [
+      "El capilar fino disipa bien el calor y permite voltajes de 20-30 kV.",
+      "Los neutros viajan todos con el flujo: en zona no se separan entre sí."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué sale primero en electroforesis capilar normal?",
+     "r": "Los cationes."
+    },
+    {
+     "p": "¿Cómo influye el pH en el flujo electroosmótico?",
+     "r": "Lo aumenta."
+    },
+    {
+     "p": "¿Qué modo separa especies neutras?",
+     "r": "El micelar."
+    },
+    {
+     "p": "¿Cómo es el perfil de flujo?",
+     "r": "Plano."
+    },
+    {
+     "p": "¿En qué consiste la inyección electrocinética?",
+     "r": "En aplicar un voltaje breve."
+    },
+    {
+     "p": "¿Qué grupos de la pared crean el flujo?",
+     "r": "Los silanoles ionizados."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-09",
+   "nombre": "Electroforesis de proteínas: SDS-PAGE e isoelectroenfoque",
+   "resumen": "Qué propiedad separa cada técnica.",
+   "hechos": [
+    {
+     "texto": "En SDS-PAGE las proteínas se separan por su masa molecular.",
+     "preguntas": [
+      "2022-092",
+      "2020-177",
+      "2018-163"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El SDS da a todas las proteínas una carga negativa constante por unidad de masa.",
+     "preguntas": [
+      "2016-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El isoelectroenfoque separa por el punto isoeléctrico, en un gradiente de pH.",
+     "preguntas": [
+      "2017-055",
+      "2016-061",
+      "2025-152"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La movilidad electroforética describe el movimiento de un soluto en el campo eléctrico.",
+     "preguntas": [
+      "2021-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El avance de las proteínas hacia el ánodo disminuye al aumentar la fuerza iónica del tampón.",
+     "preguntas": [
+      "2023-173"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Geles",
+     "puntos": [
+      "Más poliacrilamida, poro más pequeño: mejor para proteínas pequeñas.",
+      "El β-mercaptoetanol o el DTT rompen los puentes disulfuro."
+     ]
+    },
+    {
+     "titulo": "Combinaciones",
+     "puntos": [
+      "Electroforesis 2D: primero punto isoeléctrico y después masa.",
+      "Tinciones: azul de Coomassie y plata, que es más sensible.",
+      "El Western blot transfiere las proteínas a una membrana y las detecta con anticuerpos."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por qué propiedad separa SDS-PAGE?",
+     "r": "Por la masa."
+    },
+    {
+     "p": "¿Por qué propiedad separa el isoelectroenfoque?",
+     "r": "Por el punto isoeléctrico."
+    },
+    {
+     "p": "¿Qué hace el SDS?",
+     "r": "Desnaturaliza y da carga negativa proporcional a la masa."
+    },
+    {
+     "p": "¿Qué reactivo rompe los disulfuros?",
+     "r": "El β-mercaptoetanol o el DTT."
+    },
+    {
+     "p": "¿Qué dos separaciones combina la 2D?",
+     "r": "Punto isoeléctrico y masa."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-10",
+   "nombre": "Preparación de la muestra",
+   "resumen": "Extracción en fase sólida, microondas, fluidos y microextracción.",
+   "hechos": [
+    {
+     "texto": "Etapas de la extracción en fase sólida: acondicionar, cargar la muestra, lavar y eluir.",
+     "preguntas": [
+      "2017-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La muestra líquida pasa por un sólido adsorbente contenido en un cartucho.",
+     "preguntas": [
+      "2017-052"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La microextracción en fase sólida preconcentra el analito sin disolventes.",
+     "preguntas": [
+      "2026-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La microextracción líquido-líquido dispersiva usa un extractante y un dispersante, como clorobenceno y metanol.",
+     "preguntas": [
+      "2017-040"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La digestión asistida por microondas es la indicada para metales en una muestra sólida.",
+     "preguntas": [
+      "2026-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las microondas son más rápidas y eficaces que el Soxhlet. Conviene un disolvente de constante dieléctrica alta.",
+     "preguntas": [
+      "2020-002",
+      "2024-144"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La extracción acelerada con disolventes usa temperatura y presión altas.",
+     "preguntas": [
+      "2021-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La diálisis separa por tamaño molecular.",
+     "preguntas": [
+      "2024-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "1 nanolitro son 10⁻⁹ L.",
+     "preguntas": [
+      "2014-044"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Elección del cartucho",
+     "puntos": [
+      "C18 para analitos poco polares en agua; intercambio iónico para iones; mixtos para bases en plasma.",
+      "El acondicionamiento activa el relleno; si se seca antes de cargar, se pierde recuperación."
+     ]
+    },
+    {
+     "titulo": "Otras",
+     "puntos": [
+      "QuEChERS: extracción con acetonitrilo y sales y limpieza dispersiva, para plaguicidas en alimentos.",
+      "La precipitación de proteínas con acetonitrilo o ácido prepara el plasma para HPLC."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Cuál es el orden de la extracción en fase sólida?",
+     "r": "Acondicionar, cargar, lavar y eluir."
+    },
+    {
+     "p": "¿Qué ventaja tiene la microextracción en fase sólida?",
+     "r": "No usa disolventes."
+    },
+    {
+     "p": "¿Qué técnica conviene para metales en un sólido?",
+     "r": "La digestión con microondas."
+    },
+    {
+     "p": "¿Por qué propiedad separa la diálisis?",
+     "r": "Por el tamaño."
+    },
+    {
+     "p": "¿Qué disolvente conviene con microondas?",
+     "r": "Uno de constante dieléctrica alta."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-11",
+   "nombre": "Espectrofotometría ultravioleta-visible",
+   "resumen": "Ley de Beer, fuentes, cubetas y monocromadores.",
+   "hechos": [
+    {
+     "texto": "La absorbancia es el logaritmo del inverso de la transmitancia. Un 1 % de transmitancia es una absorbancia de 2.",
+     "preguntas": [
+      "2025-115",
+      "2025-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La absorbancia es directamente proporcional a la concentración, no inversa.",
+     "preguntas": [
+      "2021-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ley de Beer exige radiación monocromática. Se desvía por radiación policromática o parásita.",
+     "preguntas": [
+      "2025-124",
+      "2018-025"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El espesor de la cubeta no es un límite de la ley de Beer.",
+     "preguntas": [
+      "2020-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La incertidumbre de la concentración varía de forma no lineal con la transmitancia.",
+     "preguntas": [
+      "2019-185"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La lámpara de deuterio emite un espectro continuo en el ultravioleta.",
+     "preguntas": [
+      "2025-128",
+      "2021-120",
+      "2019-216",
+      "2017-042",
+      "2023-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el ultravioleta se usa cubeta de cuarzo. El plástico solo vale para el visible.",
+     "preguntas": [
+      "2021-129",
+      "2018-022",
+      "2026-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El monocromador dispersa la luz y selecciona una banda estrecha. Lleva una red de difracción.",
+     "preguntas": [
+      "2015-056",
+      "2022-108"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La resolución de una red crece con el número de surcos iluminados.",
+     "preguntas": [
+      "2025-155"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dispersión lineal recíproca de una red no depende de la longitud de onda.",
+     "preguntas": [
+      "2020-003"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los cromóforos absorben en ultravioleta-visible. Un auxocromo desplaza la banda a longitudes de onda mayores.",
+     "preguntas": [
+      "2016-043",
+      "2025-204"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el punto isosbéstico dos especies en equilibrio tienen el mismo coeficiente de absorción.",
+     "preguntas": [
+      "2015-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una disolución roja absorbe con fuerza cerca de 450 nm.",
+     "preguntas": [
+      "2023-171"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La espectroscopía de 200 a 800 nm estudia transiciones electrónicas. Son más energéticas que las vibracionales.",
+     "preguntas": [
+      "2016-117",
+      "2017-012"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Para medir un cromógeno se comparan las intensidades de la muestra y del blanco.",
+     "preguntas": [
+      "2021-017"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Transiciones",
+     "puntos": [
+      "π → π*: ε alto (más de 10⁴). n → π*: ε bajo y desplazamiento al azul en disolventes polares.",
+      "Batocrómico: hacia el rojo. Hipsocrómico: hacia el azul. Hipercrómico: más intensidad."
+     ]
+    },
+    {
+     "titulo": "Instrumento",
+     "puntos": [
+      "Fuentes: deuterio (160-375 nm) y wolframio (350-2500 nm).",
+      "El intervalo de absorbancia con menor error está entre 0,2 y 0,8."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué absorbancia corresponde a T",
+     "r": "1 %? = 2."
+    },
+    {
+     "p": "¿Qué lámpara se usa en el ultravioleta?",
+     "r": "La de deuterio."
+    },
+    {
+     "p": "¿Qué cubeta se usa a 250 nm?",
+     "r": "La de cuarzo."
+    },
+    {
+     "p": "¿Qué es un punto isosbéstico?",
+     "r": "La longitud de onda en la que dos especies tienen el mismo ε."
+    },
+    {
+     "p": "¿Qué hace un auxocromo?",
+     "r": "Desplaza la banda del cromóforo a longitudes mayores."
+    },
+    {
+     "p": "¿Qué transición tiene un ε mayor, π → π* o n → π*?",
+     "r": "π → π*."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-12",
+   "nombre": "Fluorescencia y quimioluminiscencia",
+   "resumen": "Qué moléculas emiten, qué apaga la emisión y qué diferencia a la quimioluminiscencia.",
+   "hechos": [
+    {
+     "texto": "La luz fluorescente tiene mayor longitud de onda que la de excitación.",
+     "preguntas": [
+      "2017-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La rigidez estructural favorece la fluorescencia.",
+     "preguntas": [
+      "2022-094",
+      "2023-207",
+      "2021-128"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las moléculas cíclicas insaturadas son a menudo fluorescentes.",
+     "preguntas": [
+      "2014-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oxígeno disuelto reduce la señal: es paramagnético y favorece el cruce al estado triplete.",
+     "preguntas": [
+      "2018-010",
+      "2019-178"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Triptófano, tirosina y fenilalanina son los fluoróforos propios de las proteínas.",
+     "preguntas": [
+      "2014-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La recta de calibrado se curva por autoabsorción, efecto interno y formación de dímeros o excímeros.",
+     "preguntas": [
+      "2014-039"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la quimioluminiscencia, una reacción química excita a la especie que emite luz.",
+     "preguntas": [
+      "2019-161",
+      "2015-058",
+      "2025-130"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fosforescencia sigue a un cruce de singulete a triplete. Es más lenta que la fluorescencia.",
+     "preguntas": [
+      "2026-136",
+      "2026-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la fluorescencia atómica resonante, las longitudes de onda de excitación y emisión son iguales.",
+     "preguntas": [
+      "2015-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La luminiscencia es una técnica espectroscópica de emisión.",
+     "preguntas": [
+      "2026-203"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Factores",
+     "puntos": [
+      "Aumentan la fluorescencia: rigidez, dadores de electrones, baja temperatura y viscosidad alta.",
+      "La reducen: átomos pesados (Br, I), oxígeno, calor y grupos nitro."
+     ]
+    },
+    {
+     "titulo": "Medida",
+     "puntos": [
+      "F = K·I₀·c a concentraciones bajas: es proporcional a la potencia de la lámpara.",
+      "El detector se coloca a 90° del haz de excitación.",
+      "Es entre 10 y 1000 veces más sensible que la absorción."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué relación tienen λ de emisión y de excitación?",
+     "r": "La de emisión es mayor."
+    },
+    {
+     "p": "¿Qué gas apaga la fluorescencia?",
+     "r": "El oxígeno disuelto."
+    },
+    {
+     "p": "¿Qué aminoácidos hacen fluorescentes a las proteínas?",
+     "r": "Trp, Tyr y Phe."
+    },
+    {
+     "p": "¿Necesita lámpara la quimioluminiscencia?",
+     "r": "No, la energía sale de una reacción."
+    },
+    {
+     "p": "¿Qué favorece la fluorescencia, rigidez o flexibilidad?",
+     "r": "La rigidez."
+    },
+    {
+     "p": "¿A qué ángulo se mide?",
+     "r": "A 90°."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-13",
+   "nombre": "Espectroscopía infrarroja y Raman",
+   "resumen": "Condición de actividad, regiones del espectro y detectores.",
+   "hechos": [
+    {
+     "texto": "Una vibración absorbe en infrarrojo si cambia el momento dipolar.",
+     "preguntas": [
+      "2019-183",
+      "2021-163",
+      "2025-179"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La tensión simétrica del CO₂ es inactiva en infrarrojo y activa en Raman.",
+     "preguntas": [
+      "2023-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Las vibraciones moleculares corresponden al infrarrojo.",
+     "preguntas": [
+      "2025-192"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La región de la huella dactilar queda por debajo de 1500 cm⁻¹.",
+     "preguntas": [
+      "2017-112",
+      "2019-184",
+      "2016-067"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El triple enlace de los alquinos terminales aparece entre 2100 y 2260 cm⁻¹.",
+     "preguntas": [
+      "2017-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una banda de C=O a 1650 cm⁻¹ indica una amida.",
+     "preguntas": [
+      "2016-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los equipos de transformada de Fourier no tienen elemento dispersante y miden todas las longitudes de onda a la vez.",
+     "preguntas": [
+      "2023-011"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Detectores: piroeléctricos, como el de sulfato de triglicina deuterado.",
+     "preguntas": [
+      "2023-035",
+      "2014-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La fuente globar es una fuente continua de infrarrojo.",
+     "preguntas": [
+      "2025-125"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El infrarrojo cercano va de 800 a 2500 nm.",
+     "preguntas": [
+      "2014-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La radiación habitual para excitar en Raman es visible.",
+     "preguntas": [
+      "2024-135"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que las reglas de selección rotacionales sean iguales en Raman y en absorción.",
+     "preguntas": [
+      "2025-175"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Bandas clave (cm⁻¹)",
+     "puntos": [
+      "O−H 3200-3600 ancha; N−H 3300-3500; C−H 2850-3100; C≡N 2200-2260; C=O 1650-1820; C=C 1600-1680.",
+      "C=O: cloruro de ácido 1800; éster 1735; aldehído 1725; cetona 1715; ácido 1710; amida 1650."
+     ]
+    },
+    {
+     "titulo": "Raman",
+     "puntos": [
+      "Actividad Raman: cambia la polarizabilidad. En moléculas con centro de inversión, una vibración no es activa en ambas técnicas.",
+      "Rotación pura: ΔJ = ±1 en microondas y ΔJ = ±2 en Raman.",
+      "El agua apenas interfiere en Raman; en infrarrojo sí."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué debe cambiar para absorber en infrarrojo?",
+     "r": "El momento dipolar."
+    },
+    {
+     "p": "¿Qué debe cambiar para Raman?",
+     "r": "La polarizabilidad."
+    },
+    {
+     "p": "¿Qué grupo absorbe a 1650 cm⁻¹?",
+     "r": "El C=O de una amida."
+    },
+    {
+     "p": "¿Dónde está la huella dactilar?",
+     "r": "Por debajo de 1500 cm⁻¹."
+    },
+    {
+     "p": "¿Lleva monocromador un FTIR?",
+     "r": "No, lleva un interferómetro."
+    },
+    {
+     "p": "¿Con qué luz se excita en Raman?",
+     "r": "Con un láser, normalmente visible."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-14",
+   "nombre": "Resonancia magnética nuclear",
+   "resumen": "Núcleos activos, desplazamiento químico y acoplamiento.",
+   "hechos": [
+    {
+     "texto": "Son activos los núcleos con número impar de protones o de neutrones: ¹H, ¹³C, ¹⁹F y ³¹P.",
+     "preguntas": [
+      "2026-118",
+      "2022-093"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un núcleo con protones y neutrones pares no da señal.",
+     "preguntas": [
+      "2024-111"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El desplazamiento químico depende del entorno molecular del núcleo.",
+     "preguntas": [
+      "2023-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La técnica distingue núcleos no equivalentes de una molécula.",
+     "preguntas": [
+      "2021-167"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay acoplamiento fuerte cuando la diferencia de desplazamientos es parecida a la constante de acoplamiento.",
+     "preguntas": [
+      "2024-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CH₂ del éter dietílico da un cuarteto.",
+     "preguntas": [
+      "2017-094"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El CH₃ del acetilo del acetato de etilo aparece cerca de 2 ppm como singlete.",
+     "preguntas": [
+      "2017-102"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "C₄H₈O con C=O a 209 ppm y triplete, singlete y cuarteto en ¹H es la 2-butanona.",
+     "preguntas": [
+      "2018-105"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cis-1,2-dimetilciclopentano da cuatro señales en ¹³C.",
+     "preguntas": [
+      "2015-077"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Conceptos",
+     "puntos": [
+      "ν = γB₀/2π. Más campo da más sensibilidad y más separación de señales.",
+      "El tetrametilsilano es la referencia, a 0 ppm.",
+      "La constante J se mide en Hz y no depende del campo."
+     ]
+    },
+    {
+     "titulo": "¹³C",
+     "puntos": [
+      "C alifático 0-50 ppm; C−O 50-90; C=C y aromático 100-150; C=O de éster y ácido 160-185; de cetona y aldehído 190-220.",
+      "El ¹³C es poco sensible: su abundancia es del 1,1 %."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por qué ¹²C no da señal?",
+     "r": "Porque tiene protones y neutrones pares: espín cero."
+    },
+    {
+     "p": "¿Qué referencia se usa?",
+     "r": "El tetrametilsilano."
+    },
+    {
+     "p": "¿En qué unidad se mide J?",
+     "r": "En Hz."
+    },
+    {
+     "p": "¿Qué señal da el CH₂ de un etilo?",
+     "r": "Un cuarteto."
+    },
+    {
+     "p": "¿Dónde sale el C=O de una cetona en ¹³C?",
+     "r": "Entre 190 y 220 ppm."
+    },
+    {
+     "p": "¿Qué abundancia tiene el ¹³C?",
+     "r": "Un 1,1 %."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-15",
+   "nombre": "Espectrometría de absorción atómica",
+   "resumen": "Fuentes, atomizadores, interferencias y corrección de fondo.",
+   "hechos": [
+    {
+     "texto": "La fuente es una lámpara de cátodo hueco del mismo elemento que se analiza.",
+     "preguntas": [
+      "2018-028",
+      "2025-129"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El atomizador electrotérmico da más sensibilidad que la llama. Es la cámara de grafito.",
+     "preguntas": [
+      "2014-070",
+      "2024-153"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La llama de acetileno y oxígeno es la más caliente entre las opciones ofrecidas.",
+     "preguntas": [
+      "2017-069"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El vapor frío se usa para el mercurio, con SnCl₂ o NaBH₄ como reductor.",
+     "preguntas": [
+      "2024-124",
+      "2014-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La interferencia por ionización se reduce al añadir un elemento fácil de ionizar, como el cesio.",
+     "preguntas": [
+      "2019-159"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El solapamiento de líneas atómicas es una interferencia espectral, no química.",
+     "preguntas": [
+      "2021-115"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los productos de combustión de la llama causan interferencias espectrales.",
+     "preguntas": [
+      "2026-126"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corrección de Zeeman desdobla las líneas atómicas con un campo magnético. No afecta a la absorción molecular del fondo.",
+     "preguntas": [
+      "2018-007",
+      "2016-064",
+      "2014-043"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un modificador de matriz hace más volátil la matriz o menos volátil el analito. Evita perder arsénico en la carbonización.",
+     "preguntas": [
+      "2019-215",
+      "2015-046"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Etapas del horno de grafito",
+     "puntos": [
+      "Secado, calcinación o carbonización, atomización y limpieza."
+     ]
+    },
+    {
+     "titulo": "Interferencias",
+     "puntos": [
+      "Químicas: compuestos estables, como fosfato con calcio. Se corrigen con lantano o con EDTA.",
+      "Otras correcciones de fondo: lámpara de deuterio y Smith-Hieftje.",
+      "Generación de hidruros: As, Sb, Se, Bi, Sn y Te con NaBH₄."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué lámpara usa la absorción atómica?",
+     "r": "La de cátodo hueco del elemento."
+    },
+    {
+     "p": "¿Qué elemento se mide por vapor frío?",
+     "r": "El mercurio."
+    },
+    {
+     "p": "¿Con qué se corrige la interferencia por ionización?",
+     "r": "Con cesio u otro metal alcalino."
+    },
+    {
+     "p": "¿En qué se basa el corrector Zeeman?",
+     "r": "En desdoblar las líneas atómicas con un campo magnético."
+    },
+    {
+     "p": "¿Qué hace un modificador de matriz?",
+     "r": "Estabiliza el analito o volatiliza la matriz."
+    },
+    {
+     "p": "¿Qué es más sensible, llama o grafito?",
+     "r": "El grafito."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-16",
+   "nombre": "Plasma ICP: emisión atómica e ICP-MS",
+   "resumen": "Por qué se usa argón, etapas de la muestra e interferencias isobáricas y poliatómicas.",
+   "hechos": [
+    {
+     "texto": "El gas del plasma es argón: inerte, monoatómico, con energía de ionización alta y espectro simple.",
+     "preguntas": [
+      "2018-001",
+      "2019-195",
+      "2014-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un plasma es un gas parcialmente ionizado, muy caliente y conductor.",
+     "preguntas": [
+      "2016-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Etapas de la muestra: nebulización, desolvatación, volatilización e ionización.",
+     "preguntas": [
+      "2024-133"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ICP genera sobre todo iones monoatómicos.",
+     "preguntas": [
+      "2015-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Hay interferencia isobárica cuando dos elementos tienen isótopos de la misma masa.",
+     "preguntas": [
+      "2016-071",
+      "2021-132",
+      "2022-103"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ion ArO⁺ interfiere en la medida de ⁵⁶Fe⁺.",
+     "preguntas": [
+      "2024-148",
+      "2026-113"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El germanio es un buen patrón interno para cobre en suero.",
+     "preguntas": [
+      "2022-098"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cloro no se mide bien por ICP-MS.",
+     "preguntas": [
+      "2023-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El plasma permite análisis multielemental rápido.",
+     "preguntas": [
+      "2015-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los sólidos se pueden introducir en el plasma con chispa o láser.",
+     "preguntas": [
+      "2023-032"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la emisión de llama, una concentración muy alta reduce la sensibilidad.",
+     "preguntas": [
+      "2025-149"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las técnicas de emisión la temperatura es crítica: la población excitada depende de ella de forma exponencial.",
+     "preguntas": [
+      "2015-062"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Interferencias",
+     "puntos": [
+      "Isobárica: ⁴⁰Ar⁺ con ⁴⁰Ca⁺. Poliatómica: ⁴⁰Ar¹⁶O⁺ con ⁵⁶Fe⁺, ⁴⁰Ar³⁵Cl⁺ con ⁷⁵As⁺.",
+      "Se corrigen con celda de colisión, alta resolución o ecuaciones."
+     ]
+    },
+    {
+     "titulo": "Rasgos",
+     "puntos": [
+      "La temperatura del plasma llega a 6000-10000 K; hay pocas interferencias químicas.",
+      "Límites de detección: ICP-MS < cámara de grafito < ICP óptico < llama, en general.",
+      "El cloro tiene energía de ionización alta (13 eV) y se ioniza poco en el argón."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué gas forma el plasma?",
+     "r": "Argón."
+    },
+    {
+     "p": "¿Con qué masa interfiere ArO⁺?",
+     "r": "Con 56, la del hierro."
+    },
+    {
+     "p": "¿Qué es una interferencia isobárica?",
+     "r": "Dos elementos con isótopos de igual masa."
+    },
+    {
+     "p": "¿Qué etapas sigue la muestra en el plasma?",
+     "r": "Nebulización, desolvatación, volatilización e ionización."
+    },
+    {
+     "p": "¿Qué técnica alcanza límites de detección más bajos?",
+     "r": "ICP-MS."
+    },
+    {
+     "p": "¿Por qué el cloro va mal en ICP-MS?",
+     "r": "Porque se ioniza poco."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-17",
+   "nombre": "Espectrometría de masas: fuentes de ionización",
+   "resumen": "Impacto electrónico, ionización química, electrospray y MALDI.",
+   "hechos": [
+    {
+     "texto": "Con menos energía de los electrones hay menos fragmentación y más ion molecular.",
+     "preguntas": [
+      "2018-027",
+      "2021-106"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ion molecular da la masa del compuesto. El pico base es el más abundante.",
+     "preguntas": [
+      "2019-121",
+      "2020-176"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La ionización química usa iones de un gas reactivo.",
+     "preguntas": [
+      "2024-127",
+      "2019-214",
+      "2025-137"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrospray trabaja a presión atmosférica. Es falso que necesite vacío.",
+     "preguntas": [
+      "2020-007",
+      "2025-121"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrospray conviene a moléculas polares que forman iones en disolución. Los aditivos deben tener baja fuerza iónica.",
+     "preguntas": [
+      "2026-114",
+      "2023-018"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "MALDI analiza biomoléculas grandes sin fragmentarlas. MALDI-TOF identifica proteínas en muestras clínicas.",
+     "preguntas": [
+      "2026-096",
+      "2016-033"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En los compuestos carbonílicos, la ruptura en α da un catión acilio y un radical alquilo.",
+     "preguntas": [
+      "2015-110"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nebulización por sí sola no es una fuente de ionización de masas moleculares.",
+     "preguntas": [
+      "2020-021"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La masa de alta resolución da la fórmula molecular y ayuda a secuenciar péptidos.",
+     "preguntas": [
+      "2018-012",
+      "2019-213"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La espectrometría de masas no se basa en la absorción de radiación.",
+     "preguntas": [
+      "2022-166"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Duras y blandas",
+     "puntos": [
+      "Dura: impacto electrónico a 70 eV, con muchos fragmentos y bibliotecas de espectros. Blandas: química, ESI, APCI y MALDI.",
+      "ESI da iones con carga múltiple; MALDI, sobre todo [M + H]⁺."
+     ]
+    },
+    {
+     "titulo": "Interpretación",
+     "puntos": [
+      "Regla del nitrógeno: masa molecular impar implica un número impar de N.",
+      "Isótopos: un Cl da M y M+2 en 3:1; un Br, en 1:1.",
+      "Transposición de McLafferty: carbonilos con H en γ."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué es el pico base?",
+     "r": "El más abundante."
+    },
+    {
+     "p": "¿Qué fuente trabaja a presión atmosférica?",
+     "r": "El electrospray."
+    },
+    {
+     "p": "¿Qué fuente conviene para proteínas grandes?",
+     "r": "MALDI."
+    },
+    {
+     "p": "¿Qué relación M/M+2 da un bromo?",
+     "r": "1:1."
+    },
+    {
+     "p": "¿Qué pasa al bajar la energía del impacto electrónico?",
+     "r": "Menos fragmentos y más ion molecular."
+    },
+    {
+     "p": "¿Qué indica una masa molecular impar?",
+     "r": "Un número impar de nitrógenos."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-18",
+   "nombre": "Espectrometría de masas: analizadores y acoplamientos",
+   "resumen": "Cuadrupolo, trampa de iones y tiempo de vuelo; y su unión con la cromatografía.",
+   "hechos": [
+    {
+     "texto": "Los iones se separan por su relación masa/carga, que es el eje de abscisas del espectro.",
+     "preguntas": [
+      "2019-186",
+      "2017-080",
+      "2017-079"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuadrupolo es un analizador de masas con cuatro cilindros paralelos.",
+     "preguntas": [
+      "2022-116",
+      "2015-229",
+      "2019-191",
+      "2019-225"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El cuadrupolo y el tiempo de vuelo son analizadores.",
+     "preguntas": [
+      "2026-097"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La trampa de iones almacena los iones y los expulsa por valores crecientes de m/z.",
+     "preguntas": [
+      "2024-149",
+      "2016-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Es falso que la trampa de iones sea menos sensible que el cuadrupolo.",
+     "preguntas": [
+      "2020-023"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Componentes: entrada de muestra, fuente, analizador, detector y procesador.",
+     "preguntas": [
+      "2016-035"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El detector típico es el multiplicador de electrones. El fotomultiplicador no es adecuado en masas atómicas.",
+     "preguntas": [
+      "2021-133",
+      "2014-056"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La dificultad de acoplar cromatografía y masas es pasar de presión atmosférica a alto vacío.",
+     "preguntas": [
+      "2014-046",
+      "2016-055"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El mejor patrón interno en LC-MS/MS es el propio analito deuterado. Reduce la variabilidad de preparación e inyección.",
+     "preguntas": [
+      "2023-017",
+      "2021-117"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Analizadores",
+     "puntos": [
+      "Tiempo de vuelo: los iones ligeros llegan antes; intervalo de masas casi ilimitado; ideal con MALDI.",
+      "Orbitrap y FT-ICR: la mayor resolución. Sector magnético: alta resolución clásica."
+     ]
+    },
+    {
+     "titulo": "Masas en tándem",
+     "puntos": [
+      "Triple cuadrupolo: Q1 selecciona, Q2 fragmenta y Q3 analiza.",
+      "El modo MRM sigue una transición precursor → producto: muy selectivo y sensible para cuantificar."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Por qué se separan los iones en un analizador?",
+     "r": "Por su relación m/z."
+    },
+    {
+     "p": "¿Qué analizador se combina con MALDI?",
+     "r": "El de tiempo de vuelo."
+    },
+    {
+     "p": "¿Qué hace Q2 en un triple cuadrupolo?",
+     "r": "Fragmenta los iones."
+    },
+    {
+     "p": "¿Cuál es el mejor patrón interno en LC-MS?",
+     "r": "El analito deuterado."
+    },
+    {
+     "p": "¿Qué dificulta el acoplamiento con cromatografía?",
+     "r": "La diferencia de presión."
+    },
+    {
+     "p": "¿Qué ion llega antes en TOF?",
+     "r": "El más ligero."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-19",
+   "nombre": "Electrodos selectivos y potenciometría instrumental",
+   "resumen": "Electrodos de vidrio, fluoruro, calcio y potasio, y electrodos de referencia.",
+   "hechos": [
+    {
+     "texto": "El pH se mide con un electrodo de vidrio. Su referencia interna es Ag/AgCl.",
+     "preguntas": [
+      "2026-087",
+      "2023-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrodo de fluoruro trabaja entre pH 5 y 8. Lleva dentro NaF y NaCl 0,1 M.",
+     "preguntas": [
+      "2021-131",
+      "2018-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrodo con valinomicina mide potasio.",
+     "preguntas": [
+      "2024-150"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrodo de calcio lleva una disolución interna de CaCl₂ saturada en AgCl.",
+     "preguntas": [
+      "2014-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial de un electrodo selectivo sigue la ecuación de Nernst.",
+     "preguntas": [
+      "2016-157"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los electrodos de membrana no son metálicos. Con una membrana permeable miden también moléculas.",
+     "preguntas": [
+      "2024-123",
+      "2016-060"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un electrodo de plata mide Cl⁻ porque actúa como electrodo de segunda clase.",
+     "preguntas": [
+      "2019-200"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Calomelanos (Hg y Hg₂Cl₂) y Ag/AgCl son electrodos de referencia.",
+     "preguntas": [
+      "2019-199",
+      "2025-146"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La potenciometría trabaja sin corriente. El electrodo indicador puede medir un potencial mixto.",
+     "preguntas": [
+      "2025-145",
+      "2014-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Se puede valorar a corriente nula con dos indicadores distintos, o a corriente constante con dos iguales.",
+     "preguntas": [
+      "2017-046",
+      "2016-031"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El error alcalino aparece en medio muy básico.",
+     "preguntas": [
+      "2014-038"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial de unión líquida cambia la lectura de pH si la muestra difiere del tampón de calibración.",
+     "preguntas": [
+      "2019-202"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ruido persistente suele venir de un bloqueo en el puente salino.",
+     "preguntas": [
+      "2018-131"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El conductímetro se calibra con KCl.",
+     "preguntas": [
+      "2026-148"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Al valorar cloruro con plata, el pAg del punto de equivalencia no depende de la concentración de cloruro.",
+     "preguntas": [
+      "2014-037"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Electrodo de fluoruro",
+     "puntos": [
+      "Su membrana es de LaF₃ dopado con Eu²⁺. A pH bajo se forma HF; a pH alto interfiere el OH⁻.",
+      "El tampón TISAB fija la fuerza iónica y el pH, y libera el F⁻ de sus complejos."
+     ]
+    },
+    {
+     "titulo": "Sondas de gases",
+     "puntos": [
+      "La de CO₂ y la de NH₃ miden el cambio de pH de una disolución interna tras una membrana permeable."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué ion mide la valinomicina?",
+     "r": "K⁺."
+    },
+    {
+     "p": "¿En qué intervalo de pH se mide fluoruro?",
+     "r": "Entre 5 y 8."
+    },
+    {
+     "p": "¿Con qué se calibra un conductímetro?",
+     "r": "Con KCl."
+    },
+    {
+     "p": "¿Pasa corriente en potenciometría?",
+     "r": "No."
+    },
+    {
+     "p": "¿De qué es la membrana del electrodo de fluoruro?",
+     "r": "De LaF₃."
+    },
+    {
+     "p": "¿Qué electrodos de referencia son los habituales?",
+     "r": "Calomelanos y Ag/AgCl."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-20",
+   "nombre": "Voltamperometría, polarografía y redisolución",
+   "resumen": "Técnicas con barrido de potencial y su régimen de difusión.",
+   "hechos": [
+    {
+     "texto": "La polarografía es voltamperometría con electrodo de mercurio.",
+     "preguntas": [
+      "2015-032",
+      "2014-024"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la polarografía, la corriente está controlada por la difusión.",
+     "preguntas": [
+      "2023-004"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El oxígeno se elimina porque produce dos ondas polarográficas.",
+     "preguntas": [
+      "2016-051"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el barrido lineal, el potencial varía de forma lineal con el tiempo, en régimen de difusión pura.",
+     "preguntas": [
+      "2016-056",
+      "2014-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial de semipico se relaciona con el de semionda.",
+     "preguntas": [
+      "2017-064"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La voltamperometría cíclica es la más útil para estudiar mecanismos de electrodo. No se agita la disolución.",
+     "preguntas": [
+      "2020-006",
+      "2019-208",
+      "2015-073"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En las cronotécnicas tampoco se agita.",
+     "preguntas": [
+      "2017-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La polarografía normal de impulsos aplica el impulso al final de la vida de la gota.",
+     "preguntas": [
+      "2019-206"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La redisolución anódica tiene una electrodeposición previa. Sirve para metales, que luego se oxidan.",
+     "preguntas": [
+      "2014-052",
+      "2014-050"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la redisolución catódica, el electrodo actúa como ánodo durante la preconcentración.",
+     "preguntas": [
+      "2019-203"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El paso común de estos métodos es la redisolución por barrido de potencial.",
+     "preguntas": [
+      "2016-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En la redisolución potenciométrica se registra el potencial frente al tiempo.",
+     "preguntas": [
+      "2018-042"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrolito soporte da la conductividad adecuada.",
+     "preguntas": [
+      "2014-034"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La corriente residual suma una parte faradaica y otra capacitiva.",
+     "preguntas": [
+      "2018-044"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El potencial óhmico es el voltaje necesario para que pase corriente por la celda.",
+     "preguntas": [
+      "2016-048"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En un potenciostato, la electrólisis ocurre entre el electrodo de trabajo y el auxiliar.",
+     "preguntas": [
+      "2019-201",
+      "2017-063"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un microelectrodo da respuestas en estado estacionario.",
+     "preguntas": [
+      "2014-059"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Voltamperometría cíclica",
+     "puntos": [
+      "Proceso reversible: separación de picos de 59/n mV y cociente de corrientes igual a 1.",
+      "Randles-Sevcik: la corriente de pico crece con la raíz de la velocidad de barrido."
+     ]
+    },
+    {
+     "titulo": "Mercurio y redisolución",
+     "puntos": [
+      "El mercurio tiene un sobrepotencial alto para el hidrógeno y su superficie se renueva; no sirve a potenciales muy positivos.",
+      "La preconcentración explica los límites de detección tan bajos de la redisolución."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué electrodo usa la polarografía?",
+     "r": "El de gotas de mercurio."
+    },
+    {
+     "p": "¿Por qué se quita el oxígeno?",
+     "r": "Porque da dos ondas de reducción."
+    },
+    {
+     "p": "¿Qué técnica conviene para estudiar mecanismos?",
+     "r": "La voltamperometría cíclica."
+    },
+    {
+     "p": "¿Qué analitos mide la redisolución anódica?",
+     "r": "Metales."
+    },
+    {
+     "p": "¿Entre qué electrodos pasa la corriente en un potenciostato?",
+     "r": "Entre el de trabajo y el auxiliar."
+    },
+    {
+     "p": "¿Se agita en voltamperometría cíclica?",
+     "r": "No."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-21",
+   "nombre": "Amperometría, sensor de Clark y biosensores",
+   "resumen": "Medidas de corriente a potencial fijo y su uso en sensores.",
+   "hechos": [
+    {
+     "texto": "La amperometría mide la corriente de una reacción electroquímica.",
+     "preguntas": [
+      "2024-156"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El electrodo de Clark mide oxígeno por amperometría.",
+     "preguntas": [
+      "2025-119",
+      "2015-053",
+      "2016-038",
+      "2017-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Tiene un cátodo de platino y un electrolito interno.",
+     "preguntas": [
+      "2019-192",
+      "2018-041"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Un biosensor tiene un receptor biológico y un transductor.",
+     "preguntas": [
+      "2015-049"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El transductor convierte el proceso en una señal medible.",
+     "preguntas": [
+      "2017-073",
+      "2026-089"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "En el sensor amperométrico de glucosa, el oxígeno es un reactivo necesario.",
+     "preguntas": [
+      "2018-030"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una valoración amperométrica usa dos indicadores iguales con una diferencia de potencial constante.",
+     "preguntas": [
+      "2017-056",
+      "2016-036"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La culombimetría a potencial controlado exige una eficacia de corriente del 100 %.",
+     "preguntas": [
+      "2017-058"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La electrogravimetría deposita el analito en un macroelectrodo.",
+     "preguntas": [
+      "2016-052",
+      "2019-198"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El análisis por inyección en flujo da picos cuya altura depende de la concentración.",
+     "preguntas": [
+      "2015-067"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Sensor de Clark",
+     "puntos": [
+      "El O₂ cruza una membrana de teflón y se reduce en el cátodo, a unos −0,6 V frente a Ag/AgCl."
+     ]
+    },
+    {
+     "titulo": "Sensor de glucosa",
+     "puntos": [
+      "La glucosa oxidasa da gluconolactona y H₂O₂; se mide el H₂O₂ formado o el O₂ gastado.",
+      "En la segunda generación, un mediador como el ferroceno sustituye al oxígeno."
+     ]
+    },
+    {
+     "titulo": "Comparación",
+     "puntos": [
+      "Potenciometría: i = 0, mide potencial. Amperometría: E fijo, mide corriente. Culombimetría: mide carga."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué mide el electrodo de Clark?",
+     "r": "Oxígeno, por amperometría."
+    },
+    {
+     "p": "¿Qué partes tiene un biosensor?",
+     "r": "Receptor y transductor."
+    },
+    {
+     "p": "¿Qué enzima usa el sensor de glucosa?",
+     "r": "La glucosa oxidasa."
+    },
+    {
+     "p": "¿Qué se mide en culombimetría?",
+     "r": "La carga."
+    },
+    {
+     "p": "¿Qué electrodo se necesita en electrogravimetría?",
+     "r": "Un macroelectrodo."
+    },
+    {
+     "p": "¿De qué material es el cátodo de Clark?",
+     "r": "De platino."
+    }
+   ]
+  },
+  {
+   "id": "tecnicas-22",
+   "nombre": "Rayos X, análisis térmico, dispersión de luz y otras técnicas",
+   "resumen": "Preguntas sueltas de caracterización de materiales y de componentes de instrumentos.",
+   "hechos": [
+    {
+     "texto": "La difracción de rayos X es la interferencia constructiva de los rayos dispersados por los átomos de un cristal.",
+     "preguntas": [
+      "2019-147"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Da información sobre las distancias entre átomos. No se basa en radiación secundaria generada en la muestra.",
+     "preguntas": [
+      "2026-138",
+      "2026-139"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El hidrógeno es el átomo que menos dispersa los rayos X.",
+     "preguntas": [
+      "2023-119"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La termogravimetría registra la masa frente a la temperatura. Permite hallar el agua de hidratación.",
+     "preguntas": [
+      "2022-097",
+      "2025-070"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La nefelometría y la turbidimetría miden la luz dispersada por una suspensión.",
+     "preguntas": [
+      "2023-023",
+      "2014-165"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La elección entre ellas depende del tamaño de partícula y de la longitud de onda.",
+     "preguntas": [
+      "2015-057"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El dicroísmo circular estudia cromóforos ópticamente activos y la estructura secundaria de proteínas.",
+     "preguntas": [
+      "2015-069",
+      "2024-160"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La microscopía electrónica no identifica los grupos funcionales de la superficie.",
+     "preguntas": [
+      "2026-026"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los materiales piezoeléctricos convierten energía eléctrica en mecánica y al revés.",
+     "preguntas": [
+      "2018-062"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La osmolalidad de suero u orina se mide por crioscopía.",
+     "preguntas": [
+      "2025-209"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Los enzimoinmunoanálisis usan enzimas para detectar y cuantificar reacciones inmunológicas.",
+     "preguntas": [
+      "2017-181"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "La PCR en tiempo real cuantifica el ARNm.",
+     "preguntas": [
+      "2026-172"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El bombeo es la excitación de la especie activa de un láser. La refracción no interviene en su funcionamiento.",
+     "preguntas": [
+      "2025-153",
+      "2020-020"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "El ruido térmico no depende de la intensidad de corriente.",
+     "preguntas": [
+      "2021-124"
+     ],
+     "nota": ""
+    },
+    {
+     "texto": "Una fuente de tensión continua por sí sola no crea un campo magnético.",
+     "preguntas": [
+      "2026-140"
+     ],
+     "nota": ""
+    }
+   ],
+   "diagrama": "",
+   "desarrollo": [
+    {
+     "titulo": "Rayos X",
+     "puntos": [
+      "Ley de Bragg: nλ = 2d·sen θ. Más electrones en el átomo, más dispersión.",
+      "La fluorescencia de rayos X sí mide radiación emitida por la muestra: identifica elementos."
+     ]
+    },
+    {
+     "titulo": "Análisis térmico y luz",
+     "puntos": [
+      "Termogravimetría: masa. Calorimetría diferencial de barrido: flujo de calor (fusión, transición vítrea).",
+      "Turbidimetría: luz transmitida, a 0°. Nefelometría: luz dispersada, en ángulo, mejor para suspensiones diluidas.",
+      "Láser: bombeo, inversión de población, emisión estimulada y amplificación."
+     ]
+    }
+   ],
+   "novedades": [],
+   "tarjetas": [
+    {
+     "p": "¿Qué mide la termogravimetría?",
+     "r": "La masa frente a la temperatura."
+    },
+    {
+     "p": "¿Qué ley rige la difracción de rayos X?",
+     "r": "La de Bragg."
+    },
+    {
+     "p": "¿Qué informa el dicroísmo circular de una proteína?",
+     "r": "De su estructura secundaria."
+    },
+    {
+     "p": "¿Con qué se mide la osmolalidad?",
+     "r": "Con un crioscopio."
+    },
+    {
+     "p": "¿Qué es el bombeo de un láser?",
+     "r": "La excitación de su especie activa."
+    },
+    {
+     "p": "¿Qué diferencia a la nefelometría de la turbidimetría?",
+     "r": "Mide la luz dispersada en ángulo, no la transmitida."
+    }
+   ]
+  }
+ ],
+ "asignacion": {
+  "2022-099": "tecnicas-01",
+  "2023-015": "tecnicas-01",
+  "2026-088": "tecnicas-01",
+  "2021-114": "tecnicas-01",
+  "2019-209": "tecnicas-01",
+  "2017-061": "tecnicas-01",
+  "2024-158": "tecnicas-01",
+  "2016-072": "tecnicas-01",
+  "2025-210": "tecnicas-01",
+  "2019-181": "tecnicas-02",
+  "2021-109": "tecnicas-02",
+  "2023-013": "tecnicas-02",
+  "2018-037": "tecnicas-02",
+  "2016-039": "tecnicas-02",
+  "2015-034": "tecnicas-02",
+  "2026-112": "tecnicas-02",
+  "2022-104": "tecnicas-02",
+  "2022-096": "tecnicas-02",
+  "2017-036": "tecnicas-02",
+  "2022-119": "tecnicas-02",
+  "2020-014": "tecnicas-02",
+  "2024-126": "tecnicas-02",
+  "2026-119": "tecnicas-02",
+  "2024-134": "tecnicas-02",
+  "2016-059": "tecnicas-02",
+  "2014-041": "tecnicas-02",
+  "2025-122": "tecnicas-02",
+  "2022-082": "tecnicas-03",
+  "2019-182": "tecnicas-03",
+  "2025-126": "tecnicas-03",
+  "2014-130": "tecnicas-03",
+  "2025-117": "tecnicas-03",
+  "2023-012": "tecnicas-03",
+  "2023-020": "tecnicas-03",
+  "2016-065": "tecnicas-03",
+  "2021-126": "tecnicas-03",
+  "2020-005": "tecnicas-03",
+  "2024-136": "tecnicas-03",
+  "2025-132": "tecnicas-03",
+  "2024-122": "tecnicas-03",
+  "2015-040": "tecnicas-03",
+  "2014-068": "tecnicas-03",
+  "2014-065": "tecnicas-03",
+  "2020-017": "tecnicas-03",
+  "2026-121": "tecnicas-03",
+  "2023-036": "tecnicas-04",
+  "2018-036": "tecnicas-04",
+  "2019-189": "tecnicas-04",
+  "2017-037": "tecnicas-04",
+  "2026-122": "tecnicas-04",
+  "2018-017": "tecnicas-04",
+  "2014-049": "tecnicas-04",
+  "2023-014": "tecnicas-04",
+  "2020-013": "tecnicas-04",
+  "2017-076": "tecnicas-04",
+  "2024-129": "tecnicas-04",
+  "2021-121": "tecnicas-04",
+  "2022-102": "tecnicas-04",
+  "2023-150": "tecnicas-04",
+  "2023-010": "tecnicas-04",
+  "2016-228": "tecnicas-04",
+  "2023-008": "tecnicas-04",
+  "2025-135": "tecnicas-04",
+  "2014-064": "tecnicas-05",
+  "2017-054": "tecnicas-05",
+  "2019-193": "tecnicas-05",
+  "2023-021": "tecnicas-05",
+  "2021-140": "tecnicas-05",
+  "2020-022": "tecnicas-05",
+  "2026-093": "tecnicas-05",
+  "2019-197": "tecnicas-05",
+  "2017-049": "tecnicas-05",
+  "2016-074": "tecnicas-05",
+  "2022-089": "tecnicas-05",
+  "2022-088": "tecnicas-05",
+  "2015-031": "tecnicas-05",
+  "2014-060": "tecnicas-05",
+  "2025-127": "tecnicas-05",
+  "2021-116": "tecnicas-05",
+  "2019-176": "tecnicas-05",
+  "2023-027": "tecnicas-05",
+  "2024-120": "tecnicas-05",
+  "2017-051": "tecnicas-06",
+  "2017-234": "tecnicas-06",
+  "2025-136": "tecnicas-06",
+  "2022-117": "tecnicas-06",
+  "2018-024": "tecnicas-06",
+  "2017-072": "tecnicas-06",
+  "2021-118": "tecnicas-06",
+  "2025-148": "tecnicas-06",
+  "2024-157": "tecnicas-06",
+  "2015-037": "tecnicas-06",
+  "2018-026": "tecnicas-06",
+  "2016-050": "tecnicas-06",
+  "2022-111": "tecnicas-06",
+  "2016-046": "tecnicas-06",
+  "2019-212": "tecnicas-06",
+  "2025-120": "tecnicas-06",
+  "2024-152": "tecnicas-06",
+  "2015-048": "tecnicas-06",
+  "2015-074": "tecnicas-06",
+  "2017-044": "tecnicas-06",
+  "2021-134": "tecnicas-06",
+  "2022-113": "tecnicas-07",
+  "2019-196": "tecnicas-07",
+  "2021-139": "tecnicas-07",
+  "2015-064": "tecnicas-07",
+  "2014-053": "tecnicas-07",
+  "2020-024": "tecnicas-07",
+  "2021-138": "tecnicas-07",
+  "2017-078": "tecnicas-07",
+  "2016-073": "tecnicas-07",
+  "2019-204": "tecnicas-07",
+  "2017-060": "tecnicas-07",
+  "2014-045": "tecnicas-07",
+  "2024-125": "tecnicas-07",
+  "2018-014": "tecnicas-07",
+  "2020-035": "tecnicas-07",
+  "2026-125": "tecnicas-07",
+  "2025-114": "tecnicas-07",
+  "2017-229": "tecnicas-08",
+  "2019-194": "tecnicas-08",
+  "2021-136": "tecnicas-08",
+  "2023-039": "tecnicas-08",
+  "2024-131": "tecnicas-08",
+  "2017-050": "tecnicas-08",
+  "2014-042": "tecnicas-08",
+  "2016-066": "tecnicas-08",
+  "2019-179": "tecnicas-08",
+  "2017-039": "tecnicas-08",
+  "2020-008": "tecnicas-08",
+  "2018-038": "tecnicas-08",
+  "2014-023": "tecnicas-08",
+  "2022-112": "tecnicas-08",
+  "2023-205": "tecnicas-08",
+  "2015-044": "tecnicas-08",
+  "2025-142": "tecnicas-08",
+  "2014-066": "tecnicas-08",
+  "2016-053": "tecnicas-08",
+  "2022-092": "tecnicas-09",
+  "2020-177": "tecnicas-09",
+  "2018-163": "tecnicas-09",
+  "2016-030": "tecnicas-09",
+  "2017-055": "tecnicas-09",
+  "2016-061": "tecnicas-09",
+  "2025-152": "tecnicas-09",
+  "2021-024": "tecnicas-09",
+  "2023-173": "tecnicas-09",
+  "2017-041": "tecnicas-10",
+  "2017-052": "tecnicas-10",
+  "2026-111": "tecnicas-10",
+  "2017-040": "tecnicas-10",
+  "2026-110": "tecnicas-10",
+  "2020-002": "tecnicas-10",
+  "2024-144": "tecnicas-10",
+  "2021-108": "tecnicas-10",
+  "2024-128": "tecnicas-10",
+  "2014-044": "tecnicas-10",
+  "2025-115": "tecnicas-11",
+  "2025-150": "tecnicas-11",
+  "2021-111": "tecnicas-11",
+  "2025-124": "tecnicas-11",
+  "2018-025": "tecnicas-11",
+  "2020-018": "tecnicas-11",
+  "2019-185": "tecnicas-11",
+  "2025-128": "tecnicas-11",
+  "2021-120": "tecnicas-11",
+  "2019-216": "tecnicas-11",
+  "2017-042": "tecnicas-11",
+  "2023-034": "tecnicas-11",
+  "2021-129": "tecnicas-11",
+  "2018-022": "tecnicas-11",
+  "2026-149": "tecnicas-11",
+  "2015-056": "tecnicas-11",
+  "2022-108": "tecnicas-11",
+  "2025-155": "tecnicas-11",
+  "2020-003": "tecnicas-11",
+  "2016-043": "tecnicas-11",
+  "2025-204": "tecnicas-11",
+  "2015-038": "tecnicas-11",
+  "2023-171": "tecnicas-11",
+  "2016-117": "tecnicas-11",
+  "2017-012": "tecnicas-11",
+  "2021-017": "tecnicas-11",
+  "2017-043": "tecnicas-12",
+  "2022-094": "tecnicas-12",
+  "2023-207": "tecnicas-12",
+  "2021-128": "tecnicas-12",
+  "2014-125": "tecnicas-12",
+  "2018-010": "tecnicas-12",
+  "2019-178": "tecnicas-12",
+  "2014-057": "tecnicas-12",
+  "2014-039": "tecnicas-12",
+  "2019-161": "tecnicas-12",
+  "2015-058": "tecnicas-12",
+  "2025-130": "tecnicas-12",
+  "2026-136": "tecnicas-12",
+  "2026-156": "tecnicas-12",
+  "2015-042": "tecnicas-12",
+  "2026-203": "tecnicas-12",
+  "2019-183": "tecnicas-13",
+  "2021-163": "tecnicas-13",
+  "2025-179": "tecnicas-13",
+  "2023-097": "tecnicas-13",
+  "2025-192": "tecnicas-13",
+  "2017-112": "tecnicas-13",
+  "2019-184": "tecnicas-13",
+  "2016-067": "tecnicas-13",
+  "2017-113": "tecnicas-13",
+  "2016-113": "tecnicas-13",
+  "2023-011": "tecnicas-13",
+  "2023-035": "tecnicas-13",
+  "2014-062": "tecnicas-13",
+  "2025-125": "tecnicas-13",
+  "2014-051": "tecnicas-13",
+  "2024-135": "tecnicas-13",
+  "2025-175": "tecnicas-13",
+  "2026-118": "tecnicas-14",
+  "2022-093": "tecnicas-14",
+  "2024-111": "tecnicas-14",
+  "2023-124": "tecnicas-14",
+  "2021-167": "tecnicas-14",
+  "2024-203": "tecnicas-14",
+  "2017-094": "tecnicas-14",
+  "2017-102": "tecnicas-14",
+  "2018-105": "tecnicas-14",
+  "2015-077": "tecnicas-14",
+  "2018-028": "tecnicas-15",
+  "2025-129": "tecnicas-15",
+  "2014-070": "tecnicas-15",
+  "2024-153": "tecnicas-15",
+  "2017-069": "tecnicas-15",
+  "2024-124": "tecnicas-15",
+  "2014-063": "tecnicas-15",
+  "2019-159": "tecnicas-15",
+  "2021-115": "tecnicas-15",
+  "2026-126": "tecnicas-15",
+  "2018-007": "tecnicas-15",
+  "2016-064": "tecnicas-15",
+  "2014-043": "tecnicas-15",
+  "2019-215": "tecnicas-15",
+  "2015-046": "tecnicas-15",
+  "2018-001": "tecnicas-16",
+  "2019-195": "tecnicas-16",
+  "2014-031": "tecnicas-16",
+  "2016-034": "tecnicas-16",
+  "2024-133": "tecnicas-16",
+  "2015-036": "tecnicas-16",
+  "2016-071": "tecnicas-16",
+  "2021-132": "tecnicas-16",
+  "2022-103": "tecnicas-16",
+  "2024-148": "tecnicas-16",
+  "2026-113": "tecnicas-16",
+  "2022-098": "tecnicas-16",
+  "2023-026": "tecnicas-16",
+  "2015-033": "tecnicas-16",
+  "2023-032": "tecnicas-16",
+  "2025-149": "tecnicas-16",
+  "2015-062": "tecnicas-16",
+  "2018-027": "tecnicas-17",
+  "2021-106": "tecnicas-17",
+  "2019-121": "tecnicas-17",
+  "2020-176": "tecnicas-17",
+  "2024-127": "tecnicas-17",
+  "2019-214": "tecnicas-17",
+  "2025-137": "tecnicas-17",
+  "2020-007": "tecnicas-17",
+  "2025-121": "tecnicas-17",
+  "2026-114": "tecnicas-17",
+  "2023-018": "tecnicas-17",
+  "2026-096": "tecnicas-17",
+  "2016-033": "tecnicas-17",
+  "2015-110": "tecnicas-17",
+  "2020-021": "tecnicas-17",
+  "2018-012": "tecnicas-17",
+  "2019-213": "tecnicas-17",
+  "2022-166": "tecnicas-17",
+  "2019-186": "tecnicas-18",
+  "2017-080": "tecnicas-18",
+  "2017-079": "tecnicas-18",
+  "2022-116": "tecnicas-18",
+  "2015-229": "tecnicas-18",
+  "2019-191": "tecnicas-18",
+  "2019-225": "tecnicas-18",
+  "2026-097": "tecnicas-18",
+  "2024-149": "tecnicas-18",
+  "2016-058": "tecnicas-18",
+  "2020-023": "tecnicas-18",
+  "2016-035": "tecnicas-18",
+  "2021-133": "tecnicas-18",
+  "2014-056": "tecnicas-18",
+  "2014-046": "tecnicas-18",
+  "2016-055": "tecnicas-18",
+  "2023-017": "tecnicas-18",
+  "2021-117": "tecnicas-18",
+  "2026-087": "tecnicas-19",
+  "2023-038": "tecnicas-19",
+  "2021-131": "tecnicas-19",
+  "2018-031": "tecnicas-19",
+  "2024-150": "tecnicas-19",
+  "2014-036": "tecnicas-19",
+  "2016-157": "tecnicas-19",
+  "2024-123": "tecnicas-19",
+  "2016-060": "tecnicas-19",
+  "2019-200": "tecnicas-19",
+  "2019-199": "tecnicas-19",
+  "2025-146": "tecnicas-19",
+  "2025-145": "tecnicas-19",
+  "2014-058": "tecnicas-19",
+  "2017-046": "tecnicas-19",
+  "2016-031": "tecnicas-19",
+  "2014-038": "tecnicas-19",
+  "2019-202": "tecnicas-19",
+  "2018-131": "tecnicas-19",
+  "2026-148": "tecnicas-19",
+  "2014-037": "tecnicas-19",
+  "2015-032": "tecnicas-20",
+  "2014-024": "tecnicas-20",
+  "2023-004": "tecnicas-20",
+  "2016-051": "tecnicas-20",
+  "2016-056": "tecnicas-20",
+  "2014-048": "tecnicas-20",
+  "2017-064": "tecnicas-20",
+  "2020-006": "tecnicas-20",
+  "2019-208": "tecnicas-20",
+  "2015-073": "tecnicas-20",
+  "2017-062": "tecnicas-20",
+  "2019-206": "tecnicas-20",
+  "2014-052": "tecnicas-20",
+  "2014-050": "tecnicas-20",
+  "2019-203": "tecnicas-20",
+  "2016-057": "tecnicas-20",
+  "2018-042": "tecnicas-20",
+  "2014-034": "tecnicas-20",
+  "2018-044": "tecnicas-20",
+  "2016-048": "tecnicas-20",
+  "2019-201": "tecnicas-20",
+  "2017-063": "tecnicas-20",
+  "2014-059": "tecnicas-20",
+  "2024-156": "tecnicas-21",
+  "2025-119": "tecnicas-21",
+  "2015-053": "tecnicas-21",
+  "2016-038": "tecnicas-21",
+  "2017-057": "tecnicas-21",
+  "2019-192": "tecnicas-21",
+  "2018-041": "tecnicas-21",
+  "2015-049": "tecnicas-21",
+  "2017-073": "tecnicas-21",
+  "2026-089": "tecnicas-21",
+  "2018-030": "tecnicas-21",
+  "2017-056": "tecnicas-21",
+  "2016-036": "tecnicas-21",
+  "2017-058": "tecnicas-21",
+  "2016-052": "tecnicas-21",
+  "2019-198": "tecnicas-21",
+  "2015-067": "tecnicas-21",
+  "2019-147": "tecnicas-22",
+  "2026-138": "tecnicas-22",
+  "2026-139": "tecnicas-22",
+  "2023-119": "tecnicas-22",
+  "2022-097": "tecnicas-22",
+  "2025-070": "tecnicas-22",
+  "2023-023": "tecnicas-22",
+  "2014-165": "tecnicas-22",
+  "2015-057": "tecnicas-22",
+  "2015-069": "tecnicas-22",
+  "2024-160": "tecnicas-22",
+  "2026-026": "tecnicas-22",
+  "2018-062": "tecnicas-22",
+  "2025-209": "tecnicas-22",
+  "2017-181": "tecnicas-22",
+  "2026-172": "tecnicas-22",
+  "2025-153": "tecnicas-22",
+  "2020-020": "tecnicas-22",
+  "2021-124": "tecnicas-22",
+  "2026-140": "tecnicas-22"
+ }
+}

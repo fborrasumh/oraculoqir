@@ -1,0 +1,254 @@
+@tecnicas-01|Molécula|Acceso a los poros|Salida|Uso
+a1=Grande; a2=Intermedia; a3=Pequeña
+b1=Excluida, K = 0; b2=Acceso parcial; b3=Acceso total, K = 1
+c1=Sale primero; c2=Sale entre ambas; c3=Sale al final
+d1=Volumen de exclusión; d2=Calibrar con log M; d3=Desalado
+a1>b1 queda 6; a2>b2 tiene 6; a3>b3 tiene 6
+b1>c1 por eso 1; b2>c2 según su K 6; b3>c3 por eso 2
+c1>d1 marca el 3; c2>d2 permite 9; c3>d3 permite separar sales en el 10
+T Variantes|Fase móvil|Muestra
+r Filtración en gel|Acuosa|Proteínas|8
+r Permeación en gel|Orgánica|Polímeros|8
+@tecnicas-02|Modalidad|Fases|Se retiene más|Para eluir antes
+a1=Fase inversa; a2=Fase normal; a3=Adsorción en sílice
+b1=Estacionaria no polar, C18; b2=Estacionaria polar
+c1=Soluto hidrófobo; c2=Soluto polar
+d1=Más metanol o acetonitrilo; d2=Disolvente más polar
+a1>b1 usa 1,10; a2>b2 usa 2,11; a3>b2 usa 11
+b1>c1 retiene al 3; b2>c2 retiene al 2
+c1>d1 se eluye con 4,10; c2>d2 se eluye con 5
+a1>d1 se acelera con 4; a3>d2 se acelera con 5
+T Fase normal e inversa|Fase estacionaria|Fase móvil
+r Normal|Polar|Poco polar|2
+r Inversa|No polar|Polar|1
+@tecnicas-03|Elemento|Elección|Efecto|Precio o uso
+a1=Fase móvil; a2=Tamaño de partícula; a3=Precolumna; a4=Detector
+b1=Isocrática; b2=Gradiente; b3=Partícula pequeña; b4=Partícula mayor; b5=Índice de refracción
+c1=Composición constante; c2=Cambia la fuerza eluyente; c3=Más eficacia; c4=Respuesta universal
+d1=Más presión; d2=Protege la columna; d3=Incompatible con gradiente
+a1>b1 puede ser 1; a1>b2 puede ser 2; a2>b3 mejora con 3; a3>b4 lleva 5; a4>b5 puede ser 12
+b1>c1 mantiene 1; b2>c2 en ella 2; b3>c3 da 3; b5>c4 da 13
+c3>d1 pero exige 3; b4>d2 así 5; c4>d3 pero es 13
+T Elución|Fase móvil
+r Isocrática|Composición constante|1
+r Gradiente|Composición variable|2
+@tecnicas-04|Modalidad|Fase o medio|Mecanismo|Aplicación
+a1=Intercambio catiónico; a2=Intercambio aniónico; a3=Afinidad; a4=Quiral; a5=Fluidos supercríticos
+b1=Grupos sulfónicos; b2=Aminas cuaternarias; b3=Ligando específico; b4=Agente quiral; b5=CO₂
+c1=Equilibrio iónico; c2=Reconocimiento; c3=Retención según la presión
+d1=Metales y aminoácidos; d2=Aniones con conductividad; d3=Proteínas; d4=Enantiómeros
+a1>b1 usa 2; a2>b2 usa 3; a3>b3 usa 8; a4>b4 usa 9; a5>b5 usa 10
+b1>c1 separa por 1; b2>c1 separa por 1; b3>c2 separa por 8; b5>c3 permite controlar la 11
+b1>d1 separa 2,7; b2>d2 separa 3,6; c2>d3 purifica 8; b4>d4 separa 9
+T Cambiadores de iones|Grupo|Separa
+r Catiónico fuerte|Sulfónico|Cationes|2,12
+r Aniónico fuerte|Amonio cuaternario|Aniones|3,12
+@tecnicas-05|Magnitud|Se define por|Término|Mejora con
+a1=Factor de retención k; a2=Selectividad α; a3=Altura de plato H; a4=Resolución
+b1=Tiempos de retención y muerto; b2=Cociente de retenciones; b3=σ²/L; b4=Van Deemter
+c1=Eddy, A; c2=Difusión longitudinal, B/u; c3=Transferencia de masa, C·u
+d1=Partícula uniforme o columna abierta; d2=Velocidad alta; d3=Velocidad baja; d4=Columna más larga
+a1>b1 relaciona 12; a2>b2 es el 4,12; a3>b3 vale 9; a3>b4 se describe con 7; a4>b2 depende del 14
+b4>c1 suma 6; b4>c2 suma 8; b4>c3 suma 6
+c1>d1 se reduce con 16; c2>d2 se reduce con 7; c3>d3 se reduce con 7; a4>d4 crece despacio con 15
+T Ecuación de van Deemter|Origen
+r A|Difusión de Eddy|6
+r B/u|Difusión longitudinal|8
+r C·u|Transferencia de masa|6
+@tecnicas-06|Variable|Elección|Efecto|Cuándo
+a1=Horno; a2=Muestra no volátil; a3=Inyección; a4=Columna
+b1=Más temperatura; b2=Derivatización; b3=Split; b4=Splitless; b5=Capilar WCOT
+c1=Menor tiempo de retención; c2=Compuesto volátil; c3=Entra solo una parte; c4=Más resolución
+d1=Muestras concentradas; d2=Trazas; d3=Fase líquida en la pared
+a1>b1 se programa con 3,4; a2>b2 necesita 5; a3>b3 puede ser 11; a3>b4 puede ser 15; a4>b5 mejor 6
+b1>c1 da 3; b2>c2 da un 5; b3>c3 hace que 11; b5>c4 da 6
+c3>d1 conviene en 15; b4>d2 conviene en 15; b5>d3 tiene la 6
+T Inyección en cromatografía de gases|Uso
+r Split|Muestras concentradas|11,15
+r Splitless|Trazas|15
+r Espacio de cabeza|Volátiles en un vial cerrado|12
+@tecnicas-07|Detector|Fundamento|Responde a|Rasgo
+a1=Conductividad térmica; a2=Ionización de llama; a3=Captura electrónica; a4=Termoiónico
+b1=Filamento caliente; b2=Llama de hidrógeno y aire; b3=Fuente beta de ⁶³Ni
+c1=Cualquier compuesto; c2=Compuestos orgánicos; c3=Halogenados, como los PCB; c4=Nitrógeno y fósforo
+d1=Universal, no destructivo; d2=Destructivo, de flujo másico; d3=Selectivo
+a1>b1 usa un 2; a2>b2 usa una 3; a3>b3 usa una 7,13; a4>c4 responde a 10
+b1>c1 detecta 1; b2>c2 ioniza 12; b3>c3 detecta 5,6
+c1>d1 es 1,14; c2>d2 es 4; c3>d3 es 7; c4>d3 es 10
+T Detectores de gases|Alcance|¿Destruye la muestra?
+r Conductividad térmica|Universal|No|1,14
+r Ionización de llama|Orgánicos|Sí|4,12
+r Captura electrónica|Halogenados|No|5,14
+@tecnicas-08|Causa|Fenómeno|Modalidad|Resultado
+a1=Silanoles ionizados a pH alto; a2=Voltaje; a3=Surfactante; a4=Gradiente de pH
+b1=Flujo electroosmótico; b2=Migración según carga y tamaño; b3=Micelas
+c1=Electroforesis de zona; c2=Micelar; c3=Isoelectroenfoque capilar
+d1=Cationes primero, aniones al final; d2=Separa neutros; d3=Separa por punto isoeléctrico; d4=Perfil plano
+a1>b1 generan el 13; a2>b2 provoca la 11; a3>b3 forma 7; a4>c3 define el 8
+b1>c1 arrastra todo en 3; b2>c1 separa en 6; b3>c2 definen la 7
+b1>d4 da un 4; c1>d1 da 3; c2>d2 en ella 7; c3>d3 en él 8
+T Inyección en el capilar|Se aplica
+r Hidrodinámica|Diferencia de presión|5
+r Electrocinética|Diferencia de potencial|5
+@tecnicas-09|Técnica|Agente|Principio|Se separa por
+a1=SDS-PAGE; a2=Isoelectroenfoque; a3=Electroforesis 2D; a4=Western blot
+b1=SDS; b2=Gradiente de pH; b3=Reductor de disulfuros; b4=Anticuerpos
+c1=Carga constante por masa; c2=Se detiene en carga neta cero
+d1=Masa molecular; d2=Punto isoeléctrico; d3=Detección específica
+a1>b1 usa 2; a1>b3 suele usar un 7; a2>b2 usa 3; a4>b4 usa 10
+b1>c1 da 2; b2>c2 cada proteína 3
+c1>d1 por eso 1; c2>d2 por eso 3; a3>d2 primero por 8; a3>d1 después por 8; b4>d3 permiten la 10
+T Electroforesis de proteínas|Separa por
+r SDS-PAGE|Masa|1
+r Isoelectroenfoque|Punto isoeléctrico|3
+r 2D|Punto isoeléctrico y después masa|8
+@tecnicas-10|Muestra|Técnica|Agente|Ventaja
+a1=Líquido con analito diluido; a2=Sólido con metales; a3=Sólido con orgánicos; a4=Mezcla con macromoléculas
+b1=Extracción en fase sólida; b2=Microextracción en fase sólida; b3=Digestión con microondas; b4=Extracción acelerada; b5=Diálisis
+c1=Cartucho adsorbente; c2=Temperatura y presión altas; c3=Membrana según tamaño
+d1=Preconcentra; d2=Sin disolventes; d3=Más rápida que Soxhlet
+a1>b1 se trata con 2; a1>b2 se trata con 3; a2>b3 se trata con 5; a3>b4 se trata con 7; a4>b5 se separa con 8
+b1>c1 usa un 2; b4>c2 usa 7; b5>c3 usa 8
+b2>d2 trabaja 3; b2>d1 además 3; b3>d3 es 6
+T Pasos de la extracción en fase sólida|Función
+r Acondicionar|Activar el relleno|1,11
+r Lavar|Quitar interferencias|1
+r Eluir|Recuperar el analito|1
+@tecnicas-11|Zona|Fuente|Componente|Medida
+a1=Ultravioleta; a2=Visible; a3=Cualquier zona
+b1=Deuterio; b2=Wolframio; b3=Monocromador
+c1=Cubeta de cuarzo; c2=Cubeta de vidrio o plástico; c3=Red de difracción
+d1=Absorbancia; d2=Mejor resolución con más surcos; d3=Ley de Beer
+a1>b1 usa 6; a2>b2 usa 18; a3>b3 necesita 8
+b1>c1 se combina con 7; b2>c2 se combina con 7; b3>c3 lleva 8
+c3>d2 da 9; b3>d3 permite cumplir la 3; d1>d3 cumple 2
+T Fuentes y cubetas|Lámpara|Cubeta
+r Ultravioleta|Deuterio|Cuarzo|6,7
+r Visible|Wolframio|Vidrio o plástico|7,18
+@tecnicas-12|Excitación|Estado|Emisión|Influye
+a1=Luz; a2=Reacción química
+b1=Singulete excitado; b2=Triplete excitado
+c1=Fluorescencia; c2=Fosforescencia; c3=Quimioluminiscencia
+d1=Rigidez la favorece; d2=Oxígeno la apaga; d3=Es más lenta; d4=No necesita lámpara
+a1>b1 lleva al 8; a2>c3 origina la 7; b1>b2 pasa a 8
+b1>c1 emite por 1,8; b2>c2 emite por 8
+c1>d1 la 2; c1>d2 el 4; c2>d3 y 8; c3>d4 porque 7
+T Factores de la fluorescencia|Efecto
+r Rigidez y baja temperatura|La aumentan|2,11
+r Oxígeno y átomos pesados|La reducen|4,12
+@tecnicas-13|Técnica|Condición|Rasgo del equipo|Aplicación
+a1=Infrarrojo; a2=Raman
+b1=Cambia el momento dipolar; b2=Cambia la polarizabilidad
+c1=Interferómetro, sin red; c2=Fuente globar; c3=Detector piroeléctrico; c4=Excitación visible
+d1=Identificar C=O; d2=Huella dactilar; d3=Muestras acuosas; d4=Tensión simétrica del CO₂
+a1>b1 exige que 1; a2>b2 exige que 15; a1>c1 con Fourier usa 7; a1>c2 usa 9; a1>c3 usa 8; a2>c4 usa 11
+a1>d1 permite 6,14; a1>d2 aprovecha la 4; a2>d3 admite 17; b2>d4 la cumple 2
+T Bandas de C=O|cm⁻¹
+r Cloruro de ácido|1800|14
+r Éster|1735|14
+r Cetona|1715|14
+r Amida|1650|6,14
+@tecnicas-14|Núcleo|Propiedad|Parámetro|Información
+a1=¹H; a2=¹³C; a3=Núcleo con todo par; a4=¹⁹F y ³¹P
+b1=Espín distinto de cero; b2=Espín cero; b3=Baja abundancia, 1,1 %
+c1=Desplazamiento químico; c2=Acoplamiento J; c3=Sin señal
+d1=Entorno molecular; d2=Protones vecinos; d3=Tipos de carbono
+a1>b1 tiene 1; a4>b1 tienen 1; a2>b1 tiene 1; a3>b2 tiene 2; a2>b3 tiene 14
+b1>c1 da 3; b1>c2 da 5; b2>c3 queda 2
+c1>d1 informa del 3; c2>d2 informa de los 6; c1>d3 distingue 9,13
+T Desplazamientos de ¹³C|ppm
+r Alifático|0-50|13
+r Aromático y C=C|100-150|13
+r C=O de cetona|190-220|13
+@tecnicas-15|Componente|Elección|Problema|Solución
+a1=Fuente; a2=Atomizador; a3=Analito volátil; a4=Fondo
+b1=Cátodo hueco; b2=Llama; b3=Cámara de grafito; b4=Vapor frío
+c1=Ionización; c2=Pérdida en la carbonización; c3=Absorción molecular
+d1=Añadir cesio; d2=Modificador de matriz; d3=Corrector Zeeman; d4=Mercurio
+a1>b1 es de 1; a2>b2 puede ser 3; a2>b3 puede ser 2; a3>b4 se mide con 4
+b2>c1 sufre 5; b3>c2 sufre 9; a4>c3 se debe a 8
+c1>d1 se corrige con 5; c2>d2 se evita con 9; c3>d3 se corrige con 8; b4>d4 sirve para 4
+T Atomizadores|Uso
+r Llama|Rutina|3
+r Cámara de grafito|Más sensibilidad|2
+r Vapor frío|Mercurio|4
+@tecnicas-16|Elemento del equipo|Función|Problema|Corrección
+a1=Argón; a2=Nebulizador; a3=Plasma; a4=Espectrómetro de masas
+b1=Gas inerte y monoatómico; b2=Forma el aerosol; b3=Ioniza a 6000-10000 K; b4=Separa por masa
+c1=ArO⁺ sobre el ⁵⁶Fe⁺; c2=Isóbaros; c3=Cloro poco ionizado
+d1=Celda de colisión; d2=Germanio como patrón interno
+a1>b1 es un 1; a2>b2 inicia la 3; a3>b3 llega a 15; a4>b4 mide según 5
+b1>c1 aporta 6; b3>c3 deja al 8,17; b4>c2 no distingue 5
+c1>d1 se elimina con 14; c2>d1 se reduce con 14; a4>d2 para cobre usa 7
+T Interferencias en ICP-MS|Ejemplo
+r Isobárica|⁴⁰Ar⁺ con ⁴⁰Ca⁺|5,13
+r Poliatómica|ArO⁺ con ⁵⁶Fe⁺|6,13
+@tecnicas-17|Fuente|Condiciones|Tipo|Aplicación
+a1=Impacto electrónico; a2=Ionización química; a3=Electrospray; a4=MALDI
+b1=Electrones de 70 eV; b2=Gas reactivo; b3=Presión atmosférica; b4=Láser y matriz
+c1=Dura, muchos fragmentos; c2=Blanda
+d1=Bibliotecas de espectros; d2=Moléculas polares en disolución; d3=Proteínas grandes; d4=Ion molecular visible
+a1>b1 usa 11; a2>b2 usa 3; a3>b3 trabaja a 4; a4>b4 usa 6
+b1>c1 es 11; b2>c2 es 11; b3>c2 es 11; b4>c2 es 11
+c1>d1 permite usar 11; c2>d4 deja el 1; a3>d2 conviene a 5; a4>d3 conviene a 6
+T Patrón isotópico|M : M+2
+r Un cloro|3:1|14
+r Un bromo|1:1|14
+@tecnicas-18|Analizador|Principio|Rasgo|Combinación
+a1=Cuadrupolo; a2=Trampa de iones; a3=Tiempo de vuelo; a4=Orbitrap
+b1=Cuatro cilindros paralelos; b2=Almacena y expulsa por m/z; b3=Los ligeros llegan antes
+c1=Filtro de masas; c2=Muy sensible; c3=Intervalo de masas enorme; c4=Máxima resolución
+d1=Triple cuadrupolo, MRM; d2=MALDI
+a1>b1 tiene 2; a2>b2 es la que 4; a3>b3 se basa en que 10; a4>c4 tiene 11
+b1>c1 actúan de 1,2; b2>c2 y es 5; b3>c3 tiene un 10
+c1>d1 en serie forma el 12,13; c3>d2 encaja con 10
+T Analizadores de masas|Cómo separa
+r Cuadrupolo|Campo entre cuatro cilindros|2
+r Trampa de iones|Expulsión por m/z creciente|4
+r Tiempo de vuelo|Velocidad de llegada|10
+@tecnicas-19|Electrodo|Membrana o sal|Responde a|Condición
+a1=De vidrio; a2=De fluoruro; a3=De potasio; a4=De calcio; a5=De plata; a6=Sonda de gases
+b1=Vidrio; b2=LaF₃; b3=Valinomicina; b4=AgCl; b5=Membrana permeable
+c1=pH; c2=F⁻; c3=K⁺; c4=Cl⁻; c5=CO₂ y NH₃; c6=Ca²⁺
+d1=Falla en medio muy básico; d2=pH entre 5 y 8
+a1>b1 usa 1; a2>b2 usa 16; a3>b3 usa 3; a5>b4 con cloruro forma 7; a6>b5 usa 6,18; a4>c6 mide 4
+b1>c1 mide 1; b2>c2 mide 2; b3>c3 mide 3; b4>c4 permite medir 7; b5>c5 deja pasar 18
+c1>d1 pero 11; c2>d2 exige 2
+T Electrodos selectivos|Elemento clave
+r Fluoruro|LaF₃|16
+r Potasio|Valinomicina|3
+r pH|Vidrio|1
+@tecnicas-20|Técnica|Etapa o señal|Régimen|Uso
+a1=Polarografía; a2=Voltamperometría cíclica; a3=Redisolución anódica; a4=Redisolución catódica
+b1=Gota de mercurio; b2=Barrido de ida y vuelta; b3=Depósito previo por reducción; b4=Depósito previo por oxidación
+c1=Difusión; c2=Sin agitar; c3=Barrido de redisolución
+d1=Mecanismos de electrodo; d2=Trazas de metales; d3=Oxígeno eliminado antes
+a1>b1 usa 1; a2>b2 aplica un 18; a3>b3 empieza con 9; a4>b4 empieza con 10
+b1>c1 controlada por 2; b2>c2 se hace 6; b3>c3 sigue con 11; b4>c3 sigue con 11
+a1>d3 exige 3; c2>d1 permite estudiar 6; c3>d2 alcanza 9,21
+T Redisolución voltamperométrica|Preconcentración|Medida
+r Anódica|Reducción y depósito|Oxidación|9
+r Catódica|El electrodo actúa como ánodo|Reducción|10
+@tecnicas-21|Dispositivo|Elemento|Reacción o proceso|Señal
+a1=Electrodo de Clark; a2=Sensor de glucosa; a3=Celda culombimétrica; a4=Electrogravimetría
+b1=Cátodo de platino; b2=Glucosa oxidasa; b3=Eficacia de corriente del 100 %; b4=Macroelectrodo
+c1=Reducción del O₂; c2=Gasto de O₂ y formación de H₂O₂; c3=Electrólisis completa; c4=Depósito sólido
+d1=Corriente; d2=Carga; d3=Masa
+a1>b1 tiene 3; a2>b2 usa 12; a3>b3 exige 8; a4>b4 exige 9
+b1>c1 produce la 11; b2>c2 produce 12; b3>c3 asegura la 8; b4>c4 recibe un 9
+c1>d1 se mide como 2; c2>d1 se mide como 6,12; c3>d2 se mide como 14; c4>d3 se mide como 9
+T Técnicas electroanalíticas|Se fija|Se mide
+r Potenciometría|Corriente nula|Potencial|14
+r Amperometría|Potencial|Corriente|14
+r Culombimetría|—|Carga|14
+@tecnicas-22|Técnica|Mide|Principio|Información
+a1=Difracción de rayos X; a2=Termogravimetría; a3=Nefelometría; a4=Turbidimetría; a5=Dicroísmo circular; a6=Crioscopía
+b1=Ángulos de difracción; b2=Masa; b3=Luz dispersada en ángulo; b4=Luz transmitida; b5=Absorción de luz polarizada circular
+c1=Ley de Bragg; c2=Calentamiento controlado; c3=Partículas en suspensión
+d1=Distancias entre átomos; d2=Agua de hidratación; d3=Estructura secundaria; d4=Osmolalidad
+a1>b1 mide 1; a2>b2 mide 4; a3>b3 mide 19; a4>b4 mide 19; a5>b5 mide 7; a6>d4 mide 10
+b1>c1 cumplen la 16; b2>c2 cambia con 4; b3>c3 la causan 5; b4>c3 la reducen 5
+c1>d1 da las 2,16; c2>d2 permite hallar 4; b5>d3 informa de la 7
+T Análisis térmico|Mide
+r Termogravimetría|Masa|18
+r Calorimetría diferencial de barrido|Flujo de calor|18
